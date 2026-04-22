@@ -2,18 +2,18 @@ command: ["python", "-m", "uvicorn", "main:app", "--host", "0.0.0.0", "--port", 
 
 env:
   - name: DATABRICKS_HOST
-    value: "https://dbc-7a10f30f-c823.cloud.databricks.com"
+    value: "https://{}.cloud.databricks.com"
   - name: DATABRICKS_SQL_HTTP_PATH
-    value: "/sql/1.0/warehouses/63eeffc83ea4ed5a"
+    value: "/sql/1.0/warehouses/{}"
   - name: DATABRICKS_CATALOG
-    value: "zeb_capital_markets_demo"
+    value: "{}"
   - name: DATABRICKS_SCHEMA
-    value: "capital_markets_schema"
+    value: "{}"
   - name: DATABRICKS_SERVING_ENDPOINT
-    valueFrom: "DATABRICKS_SERVING_ENDPOINT"
+    value: "DATABRICKS_SERVING_ENDPOINT"
   - name: RFQ_INTELLIGENCE_GENIE_SPACE_ID
-    value: "01f12c2aca731a8ebfc05cefe9bbffa7"
+    value: "{}"
   - name: LLM_ENDPOINT_URL
-    value: "https://dbc-7a10f30f-c823.cloud.databricks.com/serving-endpoints"
+    value: ""
   - name: LOG_LEVEL
     value: "INFO"
