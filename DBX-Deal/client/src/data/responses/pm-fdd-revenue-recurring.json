@@ -1,0 +1,96 @@
+{
+  "id": "pm-fdd-revenue-recurring",
+  "matchKeywords": ["recurring revenue", "churn", "retention", "subscription", "contract", "renewal", "ARR", "MRR"],
+  "matchThreshold": 0.3,
+  "summary": "Salesforce Inc.'s revenue base is **highly recurring**: 87.5% of LTM revenue ($90.8M of $103.8M) comes from subscription contracts, with an additional 8.2% from recurring professional services engagements and 4.3% from one-time implementation/training fees. **Net revenue retention (NRR) is 108%**, indicating strong expansion within the existing customer base. Gross logo churn is 8.2% annually, but **net dollar churn is negative** (i.e., expansion exceeds contraction). Median contract term is 24 months with 92% renewal rates on contracts up for renewal in the LTM period. The top 5 customers represent 22% of ARR, and no single customer exceeds 6.1%. The revenue base is well-diversified and demonstrably sticky.",
+  "detailedAnalysis": "## Revenue Composition — LTM Breakdown\n\n| Revenue Type | LTM Revenue ($M) | % of Total | Recurring? | Growth YoY |\n|-------------|------------------|-----------|------------|------------|\n| SaaS Subscription | 82.4 | 79.4% | Yes — contractual | 29.5% |\n| Platform Usage/Overage | 8.4 | 8.1% | Yes — recurring but variable | 18.2% |\n| Recurring Professional Services | 8.5 | 8.2% | Mostly — retainer-based | 14.0% |\n| Implementation & Onboarding | 3.2 | 3.1% | No — one-time | 8.5% |\n| Training & Certification | 1.3 | 1.2% | No — one-time | 5.2% |\n| **Total Revenue** | **$103.8M** | **100%** | | **25.8%** |\n\n**Truly recurring revenue** (subscription + platform usage): **$90.8M (87.5%)** — this is the figure that should be used for ARR-based valuation methodologies.\n\n{{cit:cit-pm-fdd-rr-1}}\n\n## Retention Metrics — Cohort Analysis\n\n### Net Revenue Retention (NRR)\n\n| Period | Beginning ARR ($M) | Expansion ($M) | Contraction ($M) | Churn ($M) | Ending ARR ($M) | NRR |\n|--------|-------------------|----------------|------------------|------------|-----------------|-----|\n| FY2023 Cohort | 52.8 | 8.9 | (2.1) | (3.8) | 55.8 | 106% |\n| FY2024 Cohort | 68.4 | 12.6 | (2.8) | (4.4) | 73.8 | 108% |\n| LTM Cohort | 84.2 | 15.1 | (3.2) | (5.3) | 90.8 | 108% |\n\n{{cit:cit-pm-fdd-rr-2}}\n\n### Logo Retention\n\n| Period | Beginning Logos | New Logos | Churned Logos | Ending Logos | Logo Retention Rate |\n|--------|----------------|----------|---------------|-------------|--------------------|\n| FY2023 | 680 | 142 | 58 | 764 | 91.5% |\n| FY2024 | 764 | 168 | 66 | 866 | 91.4% |\n| LTM | 866 | 185 | 71 | 980 | 91.8% |\n\nLogo churn is running at **8.2% annually**, which is within the acceptable range for a mid-market B2B SaaS platform (industry median: 8-12%). Importantly, churned logos tend to be smaller accounts — the average ARR of a churned customer is $75K vs. the overall average of $93K.\n\n## Contract Terms & Structure\n\n| Contract Characteristic | Detail |\n|------------------------|--------|\n| Median contract length | 24 months |\n| Annual contracts | 35% of customer base |\n| Multi-year contracts (2-3 years) | 58% of customer base |\n| Month-to-month | 7% of customer base |\n| Average annual price escalator | 3-5% (contractual) |\n| Auto-renewal clause | 78% of contracts |\n| Termination for convenience | 15% of contracts (enterprise tier only) |\n| Weighted avg. remaining contract term | 14.2 months |\n\n{{cit:cit-pm-fdd-rr-3}}\n\n## Renewal Rate Analysis\n\nIn the LTM period, $38.2M of ARR came up for renewal:\n\n| Outcome | ARR ($M) | % of Renewals |\n|---------|---------|---------------|\n| Renewed at same or higher rate | 31.4 | 82.2% |\n| Renewed with contraction | 3.6 | 9.4% |\n| Churned (did not renew) | 3.2 | 8.4% |\n| **Total Up for Renewal** | **$38.2M** | **100%** |\n| **Renewal Rate (dollar-weighted)** | | **91.6%** |\n\nOf the $3.2M in churned ARR, the primary reasons were: business closure/M&A (38%), competitive displacement (28%), budget cuts (22%), and product dissatisfaction (12%).\n\n## Customer Concentration\n\n| Metric | Value |\n|--------|-------|\n| Total customers | 980 |\n| Top 1 customer % of ARR | 6.1% |\n| Top 5 customers % of ARR | 22.0% |\n| Top 10 customers % of ARR | 33.5% |\n| Top 20 customers % of ARR | 44.8% |\n| Average ARR per customer | $93K |\n| Median ARR per customer | $62K |\n\n{{cit:cit-pm-fdd-rr-4}}\n\nCustomer concentration is **moderate and manageable**. The top customer at 6.1% is a 3-year contract with auto-renewal (expiry December 2027). No single customer loss would materially impair the business, and the top 10 customers have an average tenure of 4.2 years.\n\n## Cohort Revenue Retention — Vintage Analysis\n\nThe following shows how each annual customer cohort retains and expands over time:\n\n| Cohort Year | Year 1 ARR ($M) | Year 2 Retention | Year 3 Retention | Year 4 Retention |\n|------------|----------------|-----------------|-----------------|------------------|\n| 2021 | 8.2 | 104% | 108% | 110% |\n| 2022 | 11.5 | 106% | 112% | — |\n| 2023 | 14.8 | 107% | — | — |\n| 2024 | 18.6 | 109% | — | — |\n\nCohort retention is **improving over time**, suggesting the product is becoming stickier and expansion motions (upsell/cross-sell) are becoming more effective. The 2024 cohort shows the highest Year 1 retention at 109%. {{cit:cit-pm-fdd-rr-5}}\n\n## Risk Assessment — Revenue Durability\n\n| Risk Factor | Assessment | Mitigation |\n|------------|-----------|------------|\n| Single-product dependency | Medium — 70% of ARR from core platform | Product roadmap includes 2 new modules for 2026 |\n| Competitive displacement | Low — 28% of churn is competitive | Strong NPS (52) and switching costs |\n| Pricing pressure | Low — 3-5% contractual escalators | Value-based pricing with clear ROI |\n| Economic sensitivity | Medium — discretionary IT budget | 78% auto-renewal reduces decision points |\n| Contract concentration risk | Low-Medium — top customer at 6.1% | Diversified across 980 customers |",
+  "citations": [
+    {
+      "id": "cit-pm-fdd-rr-1",
+      "documentId": "pm-doc-revenue-detail",
+      "documentName": "Revenue Detail by Customer, Product, Geography",
+      "shortName": "Revenue Detail",
+      "page": 3,
+      "section": "Revenue by Type",
+      "exactQuote": "LTM subscription revenue totaled $82.4 million (79.4% of total), with platform usage fees contributing an additional $8.4 million (8.1%). Professional services, implementation, and training revenues accounted for the remaining $13.0 million (12.5%).",
+      "label": "[Revenue Detail, p.3]"
+    },
+    {
+      "id": "cit-pm-fdd-rr-2",
+      "documentId": "pm-doc-revenue-detail",
+      "documentName": "Revenue Detail by Customer, Product, Geography",
+      "shortName": "Revenue Detail",
+      "page": 8,
+      "section": "Cohort Retention Analysis",
+      "exactQuote": "LTM net revenue retention rate was 108%, with $15.1 million in expansion revenue partially offset by $3.2 million in contraction and $5.3 million in gross churn. The NRR trend has improved from 106% in FY2023 to 108% in the current LTM period.",
+      "label": "[Revenue Detail, p.8]"
+    },
+    {
+      "id": "cit-pm-fdd-rr-3",
+      "documentId": "pm-doc-revenue-detail",
+      "documentName": "Revenue Detail by Customer, Product, Geography",
+      "shortName": "Revenue Detail",
+      "page": 12,
+      "section": "Contract Terms Summary",
+      "exactQuote": "58% of the customer base is on multi-year contracts (2-3 year terms), with 35% on annual contracts and 7% on month-to-month arrangements. 78% of all contracts contain auto-renewal provisions with 3-5% annual price escalators.",
+      "label": "[Revenue Detail, p.12]"
+    },
+    {
+      "id": "cit-pm-fdd-rr-4",
+      "documentId": "pm-doc-revenue-detail",
+      "documentName": "Revenue Detail by Customer, Product, Geography",
+      "shortName": "Revenue Detail",
+      "page": 15,
+      "section": "Customer Concentration",
+      "exactQuote": "The top 5 customers represent 22.0% of current ARR, with the largest single customer accounting for 6.1% ($5.5M ARR). Top 10 customers represent 33.5% of ARR with an average tenure of 4.2 years.",
+      "label": "[Revenue Detail, p.15]"
+    },
+    {
+      "id": "cit-pm-fdd-rr-5",
+      "documentId": "pm-doc-qoe-report",
+      "documentName": "Quality of Earnings (QoE) Report",
+      "shortName": "QoE Report",
+      "page": 18,
+      "section": "Revenue Quality Assessment",
+      "exactQuote": "Cohort vintage analysis demonstrates improving retention dynamics, with the FY2024 cohort achieving 109% Year 1 net retention compared to 104% for the FY2021 cohort. This trend supports the sustainability of the company's 108% blended NRR.",
+      "label": "[QoE Report, p.18]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "Net Revenue Retention (NRR) — LTM",
+      "steps": "- Beginning-of-period ARR (existing customers): $84.2M\n- Expansion revenue: +$15.1M\n- Contraction: −$3.2M\n- Gross churn: −$5.3M\n- End-of-period ARR (same customers): $90.8M\n- NRR = $90.8M / $84.2M",
+      "result": "**108% net revenue retention — expansion exceeds churn by $6.6M**"
+    },
+    {
+      "title": "Customer Concentration — Top 5 & Top 10",
+      "steps": "- Total ARR: $90.8M across 980 customers\n- Top 5 customers ARR: $20.0M\n- Top 10 customers ARR: $30.4M\n- Top 5 concentration: $20.0M / $90.8M\n- Top 10 concentration: $30.4M / $90.8M",
+      "result": "**Top 5: 22.0% of ARR, Top 10: 33.5% of ARR — moderate concentration within acceptable PE thresholds**"
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "cit-pm-fdd-rr-2",
+      "text": "LTM net revenue retention rate was 108%, with $15.1 million in expansion revenue partially offset by $3.2 million in contraction and $5.3 million in gross churn.",
+      "context": "Core retention metric demonstrating the stickiness and expansion dynamics of the subscription revenue base."
+    },
+    {
+      "citationId": "cit-pm-fdd-rr-4",
+      "text": "The top 5 customers represent 22.0% of current ARR, with the largest single customer accounting for 6.1%.",
+      "context": "Customer concentration data confirming the revenue base is reasonably diversified with no excessive single-customer dependency."
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "Revenue composition and retention metrics are derived from granular customer-level data in the revenue detail schedules, cross-validated against the QoE report. Contract term analysis is based on a review of the company's billing system data and sample contract review.",
+  "assumptions": [
+    "Net revenue retention is calculated on a trailing 12-month basis using beginning-of-period ARR for existing customers only",
+    "Platform usage/overage revenue is classified as recurring based on historical consistency (coefficient of variation < 15%)",
+    "Logo churn count includes customers who fully terminated; customers who reduced to $0 but retained an active contract are excluded",
+    "Customer concentration percentages are based on current ARR, not LTM recognized revenue"
+  ],
+  "relatedQuestions": [
+    "What is the quality of earnings — how does cash conversion compare to accrual revenue?",
+    "What is normalized, sustainable EBITDA after adjusting for revenue quality?",
+    "Are there aggressive accounting practices in revenue recognition?"
+  ]
+}

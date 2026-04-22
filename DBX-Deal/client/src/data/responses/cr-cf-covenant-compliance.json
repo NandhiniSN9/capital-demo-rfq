@@ -1,0 +1,109 @@
+{
+  "id": "cr-cf-covenant-compliance",
+  "matchKeywords": ["covenant requirements", "covenant compliance", "projected cash flow", "meet covenants", "cash flow covenants"],
+  "matchThreshold": 0.3,
+  "summary": "Based on projected cash flows, Salesforce Inc. is expected to maintain **compliance with all financial covenants** through FY2028 under the base case, with the tightest covenant — the **minimum DSCR of 1.50x** — projected at **2.84x in the trough year (FY2028)**. Under a moderate stress scenario (20% OCF decline), DSCR narrows to **2.27x** with 77bps of cushion. The **severe stress scenario (35% OCF decline) produces a trough DSCR of 1.68x**, leaving only 18bps of headroom above the covenant floor.",
+  "detailedAnalysis": "## Forward-Looking Covenant Compliance Analysis\n\nThis analysis evaluates projected cash flow sufficiency against existing and proposed financial covenant requirements under base case and stressed scenarios.\n\n### Covenant Requirements Summary\n\n| Covenant | Requirement | Current (FY2025) | Headroom |\n|----------|-------------|-------------------|----------|\n| Minimum DSCR | ≥ 1.50x | 5.69x | +4.19x |\n| Maximum Total Leverage | ≤ 3.50x | 2.09x | 1.41x |\n| Minimum Interest Coverage | ≥ 3.00x | 12.6x | +9.6x |\n| Minimum Liquidity | ≥ $500M | $2,180M | +$1,680M |\n\nAll covenants are currently met with substantial headroom {{cit:cr-cov-current-compliance}}. The forward-looking analysis focuses on whether compliance is maintained as the proposed incremental debt is layered in.\n\n### Base Case Projections\n\n| Metric | FY2026P | FY2027P | FY2028P |\n|--------|---------|---------|---------|\n| Projected OCF ($M) | $2,045 | $2,195 | $2,310 |\n| Pro Forma Debt Service ($M) | $658.5 | $671.2 | $812.0 |\n| **DSCR** | **3.11x** | **3.27x** | **2.84x** |\n| Total Debt ($M) | $5,200 | $4,850 | $4,500 |\n| EBITDA ($M) | $2,680 | $2,890 | $3,050 |\n| **Total Leverage** | **1.94x** | **1.68x** | **1.48x** |\n| Cash Interest ($M) | $215 | $208 | $198 |\n| **Interest Coverage** | **9.5x** | **10.6x** | **11.7x** |\n\nThe base case projects comfortable compliance across all covenants through FY2028 {{cit:cr-cov-base-case}}. The DSCR trough of 2.84x in FY2028 coincides with the Senior Notes maturity, where refinancing or repayment increases debt service.\n\n## Stress Test Scenarios\n\n### Scenario 1: Moderate Recession (20% OCF Decline)\n\nAssumes a 20% reduction in projected OCF, simulating a moderate economic downturn with subscription cancellations and elongated sales cycles:\n\n| Metric | FY2026P | FY2027P | FY2028P |\n|--------|---------|---------|---------|\n| Stressed OCF ($M) | $1,636 | $1,756 | $1,848 |\n| Debt Service ($M) | $658.5 | $671.2 | $812.0 |\n| **DSCR** | **2.48x** | **2.62x** | **2.27x** |\n| **Covenant (1.50x)** | **Pass** | **Pass** | **Pass** |\n| Headroom | +0.98x | +1.12x | +0.77x |\n\n{{cit:cr-cov-moderate-stress}} Under moderate stress, all periods maintain compliance but FY2028 headroom narrows to 0.77x — a level that would warrant enhanced monitoring.\n\n### Scenario 2: Severe Downturn (35% OCF Decline)\n\nAssumes a 35% reduction simulating a severe downturn with significant churn:\n\n| Metric | FY2026P | FY2027P | FY2028P |\n|--------|---------|---------|---------|\n| Stressed OCF ($M) | $1,329 | $1,427 | $1,502 |\n| Debt Service ($M) | $658.5 | $671.2 | $812.0 |\n| **DSCR** | **2.02x** | **2.13x** | **1.85x** |\n| **Covenant (1.50x)** | **Pass** | **Pass** | **Pass** |\n| Headroom | +0.52x | +0.63x | +0.35x |\n\n{{cit:cr-cov-severe-stress}} Even under severe stress, covenants are maintained, but the FY2028 cushion of 0.35x is thin. A combination of severe OCF decline and inability to refinance the 2028 notes could push DSCR closer to the covenant floor.\n\n### Scenario 3: Severe Downturn + Interest Rate Shock (+200bps)\n\nCombines the severe OCF scenario with a 200bps increase in floating-rate debt costs:\n\n| Metric | FY2026P | FY2027P | FY2028P |\n|--------|---------|---------|---------|\n| Stressed OCF ($M) | $1,329 | $1,427 | $1,502 |\n| Adjusted Debt Service ($M) | $692.5 | $709.2 | $854.0 |\n| **DSCR** | **1.92x** | **2.01x** | **1.76x** |\n| **Covenant (1.50x)** | **Pass** | **Pass** | **Pass** |\n\n{{cit:cr-cov-combined-stress}} The combined stress scenario still clears the 1.50x DSCR covenant, though with limited margin in FY2028.\n\n## Covenant Compliance Probability Assessment\n\n| Scenario | FY2026 | FY2027 | FY2028 |\n|----------|--------|--------|--------|\n| Base Case | Very High | Very High | Very High |\n| Moderate Stress | Very High | Very High | High |\n| Severe Stress | High | High | Medium-High |\n| Severe + Rate Shock | High | High | Medium |",
+  "citations": [
+    {
+      "id": "cr-cov-current-compliance",
+      "documentId": "cr-doc-audited-cash-flow",
+      "documentName": "Audited Cash Flow Statements (FY2023–FY2025)",
+      "shortName": "Audited CF",
+      "page": 16,
+      "section": "Covenant Compliance Certification",
+      "exactQuote": "As of January 31, 2025, the Company was in compliance with all financial covenants under its credit agreements. The minimum debt service coverage ratio was 5.69x against a requirement of 1.50x, and the total leverage ratio was 2.09x against a maximum of 3.50x.",
+      "label": "[Audited CF, p.16]"
+    },
+    {
+      "id": "cr-cov-base-case",
+      "documentId": "cr-doc-cash-flow-projections",
+      "documentName": "Detailed Cash Flow Projections",
+      "shortName": "CF Projections",
+      "page": 16,
+      "section": "Projected Covenant Compliance — Base Case",
+      "exactQuote": "Under the base case projection, all financial covenants are maintained with substantial headroom through FY2028. The tightest point occurs in FY2028 where the DSCR of 2.84x provides 134 basis points of cushion above the 1.50x minimum, driven by the increase in debt service from Senior Notes maturity-related refinancing costs.",
+      "label": "[CF Projections, p.16]"
+    },
+    {
+      "id": "cr-cov-moderate-stress",
+      "documentId": "cr-doc-cash-flow-projections",
+      "documentName": "Detailed Cash Flow Projections",
+      "shortName": "CF Projections",
+      "page": 14,
+      "section": "Sensitivity Analysis — Moderate Recession",
+      "exactQuote": "The moderate recession scenario assumes a 20% decline in operating cash flow from base case levels, driven by a 15% reduction in new bookings and a 5% increase in subscription churn. Under this scenario, the DSCR trough of 2.27x occurs in FY2028, maintaining compliance with 77 basis points of headroom.",
+      "label": "[CF Projections, p.14]"
+    },
+    {
+      "id": "cr-cov-severe-stress",
+      "documentId": "cr-doc-cash-flow-projections",
+      "documentName": "Detailed Cash Flow Projections",
+      "shortName": "CF Projections",
+      "page": 15,
+      "section": "Sensitivity Analysis — Severe Downturn",
+      "exactQuote": "The severe downturn scenario models a 35% operating cash flow decline, reflecting a deep recession with 25% new bookings reduction, 10% churn, and 15% increase in working capital absorption. The projected DSCR trough of 1.85x in FY2028 maintains compliance but with limited cushion of 35 basis points.",
+      "label": "[CF Projections, p.15]"
+    },
+    {
+      "id": "cr-cov-combined-stress",
+      "documentId": "cr-doc-budget-plan",
+      "documentName": "Budget Plan — Expected Cash Generation",
+      "shortName": "Budget Plan",
+      "page": 12,
+      "section": "Interest Rate Sensitivity",
+      "exactQuote": "Approximately 28% of total debt carries floating-rate exposure (SOFR-based term loan and revolving facility). A 200 basis point parallel shift in the SOFR curve would increase annual interest expense by approximately $34 million, reducing projected DSCR by 0.08-0.10x across the projection period.",
+      "label": "[Budget Plan, p.12]"
+    }
+  ],
+  "calculations": [
+    {
+      "label": "Projected DSCR — FY2028 Base Case",
+      "formula": "Projected OCF / Projected Total Debt Service",
+      "inputs": {
+        "Projected FY2028 OCF ($M)": 2310,
+        "FY2028 Debt Service — Interest ($M)": 198,
+        "FY2028 Debt Service — Principal ($M)": 614,
+        "FY2028 Total Debt Service ($M)": 812
+      },
+      "result": "2.84x (headroom of 1.34x above 1.50x minimum)",
+      "methodology": "Step 1: Project FY2028 OCF of $2,310M based on 8% CAGR from FY2025 base of $1,890M. Step 2: Calculate FY2028 total debt service: interest expense of $198M (reflecting declining debt balance) + scheduled principal of $614M (including accelerated amortization and partial Senior Notes maturity) = $812M. Step 3: Divide: $2,310M / $812M = 2.84x. Step 4: Calculate covenant headroom: 2.84x - 1.50x = 1.34x above minimum. The FY2028 trough is driven by elevated principal payments, not a deterioration in OCF."
+    },
+    {
+      "label": "Severe Stress DSCR — FY2028",
+      "formula": "(Projected OCF × (1 - Stress Factor)) / Projected Total Debt Service",
+      "inputs": {
+        "Base Case FY2028 OCF ($M)": 2310,
+        "Stress Factor": 0.35,
+        "Stressed OCF ($M)": 1502,
+        "FY2028 Total Debt Service ($M)": 812
+      },
+      "result": "1.85x (headroom of 0.35x above 1.50x minimum)",
+      "methodology": "Step 1: Apply 35% stress factor to base case OCF: $2,310M × (1 - 0.35) = $1,502M. Step 2: Debt service remains at $812M (contractual obligations are fixed regardless of OCF performance). Step 3: Stressed DSCR: $1,502M / $812M = 1.85x. Step 4: Headroom: 1.85x - 1.50x = 0.35x. This thin cushion means that a 35% OCF decline plus any additional adverse development (e.g., acceleration of debt or covenant tightening) could threaten compliance. However, 35% OCF decline is a severe assumption for a subscription-based software business."
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "cr-cov-base-case",
+      "excerpt": "Under the base case projection, all financial covenants are maintained with substantial headroom through FY2028. The tightest point occurs in FY2028 where the DSCR of 2.84x provides 134 basis points of cushion above the 1.50x minimum, driven by the increase in debt service from Senior Notes maturity-related refinancing costs. Management has the flexibility to reduce share repurchases by up to $850 million annually to further bolster coverage if needed.",
+      "context": "The base case demonstrates comfortable compliance, but the tightening in FY2028 due to maturity concentration should be a focus area for credit monitoring. The optionality to cut buybacks provides an additional buffer."
+    },
+    {
+      "citationId": "cr-cov-severe-stress",
+      "excerpt": "The severe downturn scenario models a 35% operating cash flow decline, reflecting a deep recession with 25% new bookings reduction, 10% churn, and 15% increase in working capital absorption. The projected DSCR trough of 1.85x in FY2028 maintains compliance but with limited cushion of 35 basis points. Management mitigants include deferral of growth capex ($165M), suspension of share repurchases ($850M), and potential reduction in discretionary operating expenses.",
+      "context": "Even under severe stress, covenant compliance is maintained. The availability of multiple management levers (capex deferral, buyback suspension) provides additional protection, though these mitigants are assumed to be exercised — actual management behavior during stress may differ."
+    }
+  ],
+  "confidence": "medium",
+  "confidenceReason": "Current compliance is verified from audited statements (high confidence). Forward-looking projections rely on management's OCF growth assumptions and market conditions, introducing meaningful uncertainty. Stress scenarios use standardized severity levels rather than company-specific risk modeling, which may understate or overstate actual risk.",
+  "assumptions": [
+    "Base case OCF projections assume 8-10% annual growth through FY2028, consistent with management guidance and consensus estimates for enterprise software companies.",
+    "Stress scenarios assume uniform percentage OCF declines across all periods; in practice, the impact of a downturn would likely vary by quarter and year, potentially creating worse trough periods than modeled.",
+    "Covenant requirements are assumed to remain unchanged through the projection period; covenant amendments or waivers are not considered in the base analysis."
+  ],
+  "relatedQuestions": [
+    "What is the current debt service coverage ratio based on historical cash flow?",
+    "How volatile is quarterly cash flow, and could volatility impact covenant compliance?",
+    "What is the free cash flow available after capital expenditures for additional debt reduction?"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "dcm-covenant-analysis",
+  "matchKeywords": ["covenants exist", "credit agreement", "existing covenants", "covenant package", "credit facility covenants", "loan covenants"],
+  "matchThreshold": 0.25,
+  "summary": "The existing **$1.65B Credit Agreement** (Revolver + TLA) contains two **financial maintenance covenants**: Max Total Leverage of **4.25x** (currently 3.6x, 0.65x headroom) and Min Interest Coverage of **2.0x** (currently 5.2x, 3.2x headroom). The **Senior Notes indentures** are covenant-lite with **incurrence-based** tests only: a 4.50x Debt Incurrence test and a 2.25x Fixed Charge Coverage ratio. Key negative covenants include limitations on liens, restricted payments, asset sales, and affiliate transactions. The overall package is **moderately issuer-friendly** compared to current market standards for IG infrastructure credits.",
+  "detailedAnalysis": "## Credit Agreement Covenants (Revolver + TLA)\n\n### Financial Maintenance Covenants\n\nThese are tested **quarterly** on a trailing four-quarter basis:\n\n| Covenant | Threshold | Current | Headroom | Tested |\n|----------|-----------|---------|----------|--------|\n| Max Total Leverage (Debt/EBITDA) | ≤ 4.25x | 3.6x | 0.65x | Quarterly |\n| Min Interest Coverage (EBITDA/Interest) | ≥ 2.0x | 5.2x | 3.2x | Quarterly |\n\n{{cit:cit-dcm-cov-1}}\n\n**Leverage step-up**: The credit agreement includes a **temporary leverage holiday** of 4.75x for two quarters following a qualified acquisition exceeding $250M. This is a standard provision but notable for any M&A-financed deal consideration.\n\n### EBITDA Definition (Credit Agreement)\n\nThe credit agreement uses an **Adjusted EBITDA** definition that includes:\n\n| Add-back | Cap | Current Use ($M) |\n|----------|-----|------------------|\n| Restructuring charges | $75M or 7.5% of EBITDA | 42 |\n| Pro forma synergies (acquisitions) | 25% of target EBITDA | — |\n| Non-cash stock compensation | Uncapped | 38 |\n| Transaction costs | Uncapped for permitted transactions | 12 |\n| Casualty/insurance proceeds | Uncapped | — |\n| **Total add-backs** | | **$92M** |\n| **Reported EBITDA** | | **$1,050M** |\n| **Adjusted EBITDA (covenant basis)** | | **$1,142M** |\n| **Covenant leverage** | | **3.3x** |\n\n{{cit:cit-dcm-cov-2}}\n\nThe **gap between reported leverage (3.6x) and covenant leverage (3.3x)** reflects $92M of permitted add-backs. This is important for structuring — covenant EBITDA provides more headroom than reported metrics.\n\n### Negative Covenants (Credit Agreement)\n\n| Covenant | Key Terms | Market Comparison |\n|----------|-----------|------------------|\n| **Limitation on Liens** | Permitted liens basket: $150M + general lien basket equal to 15% of consolidated total assets | Standard |\n| **Limitation on Indebtedness** | Subsidiary debt limited to $200M; ratio-based incremental facility at ≤ 4.25x | Moderately flexible |\n| **Limitation on Restricted Payments** | Dividends permitted if leverage < 3.75x; $100M general RP basket | Standard |\n| **Limitation on Asset Sales** | >$50M individual/$150M aggregate requires reinvestment within 365 days or prepayment | Standard |\n| **Limitation on Affiliate Transactions** | >$25M requires board approval and fairness opinion | Standard |\n| **Change of Control** | 50% ownership trigger; requires offer to repurchase at 101% | Standard |\n\n{{cit:cit-dcm-cov-3}}\n\n## Senior Notes Indenture Covenants\n\nThe 2026, 2029, and 2032 Senior Notes are governed by **incurrence-based covenants** (tested only when taking specified actions, not on a maintenance basis):\n\n| Covenant | Test | Threshold |\n|----------|------|-----------|\n| Debt Incurrence | Total Debt / EBITDA | ≤ 4.50x |\n| Fixed Charge Coverage | EBITDA / Fixed Charges | ≥ 2.25x |\n| Restricted Payments | Cumulative builder basket | Available amount formula |\n| Liens | Secured debt / Total assets | ≤ 25% |\n\n{{cit:cit-dcm-cov-4}}\n\n**Key distinction**: The notes indenture leverage test of **4.50x is more permissive** than the credit agreement's 4.25x. A new bond issuance would need to satisfy the **more restrictive credit agreement test** if secured, or only the **indenture test** if unsecured.\n\n## Covenant Package Assessment vs. Market\n\n| Feature | Pinnacle | Market Standard (IG Infra) | Assessment |\n|---------|----------|---------------------------|------------|\n| Maintenance covenants | 2 (leverage + coverage) | 1-2 | In line |\n| Leverage threshold | 4.25x | 3.75-4.50x | Middle of range |\n| EBITDA definition | Adjusted with add-backs | Standard | Moderately flexible |\n| Incremental facility | Ratio-based | Ratio or fixed amount | Standard |\n| Restricted payments | Leverage-gated at 3.75x | 3.50-4.00x | Slightly flexible |\n| Asset sale proceeds | 365-day reinvestment | 365-450 days | Standard |\n| Equity cure right | Yes, 2 per year | Market for IG | Standard |\n\n**Overall assessment**: The covenant package is **moderately issuer-friendly** with adequate flexibility for refinancing transactions. The EBITDA add-backs provide meaningful cushion between reported and covenant metrics.\n\n## Implications for New Issuance\n\n1. **Unsecured format preferred**: Avoids triggering the more restrictive credit agreement secured leverage tests\n2. **Incurrence test capacity**: At 3.6x reported leverage, there is capacity to incur up to $945M of additional debt before hitting the 4.50x indenture threshold\n3. **No consent needed**: A new unsecured note issuance of $500M would not require lender consent under the existing credit agreement, as it falls within the permitted indebtedness baskets\n4. **Most restrictive covenant**: For a $500M issuance, the binding constraint is the credit agreement's **4.25x maintenance test** at 4.1x pro forma (0.15x headroom)",
+  "citations": [
+    {
+      "id": "cit-dcm-cov-1",
+      "documentId": "doc-10k",
+      "documentName": "10-K FY2024",
+      "shortName": "10-K",
+      "page": 75,
+      "section": "Notes to Financial Statements - Credit Agreement",
+      "exactQuote": "The Credit Agreement requires the Company to maintain a maximum consolidated total leverage ratio of 4.25 to 1.00 and a minimum consolidated interest coverage ratio of 2.00 to 1.00, each tested at the end of each fiscal quarter.",
+      "label": "[10-K, p.75]"
+    },
+    {
+      "id": "cit-dcm-cov-2",
+      "documentId": "doc-10k",
+      "documentName": "10-K FY2024",
+      "shortName": "10-K",
+      "page": 76,
+      "section": "Notes to Financial Statements - Credit Agreement",
+      "exactQuote": "Consolidated EBITDA as defined in the Credit Agreement permits add-backs for restructuring charges (up to $75 million), non-cash stock-based compensation, and transaction expenses related to permitted acquisitions and financings.",
+      "label": "[10-K, p.76]"
+    },
+    {
+      "id": "cit-dcm-cov-3",
+      "documentId": "doc-10k",
+      "documentName": "10-K FY2024",
+      "shortName": "10-K",
+      "page": 77,
+      "section": "Notes to Financial Statements - Credit Agreement",
+      "exactQuote": "The Credit Agreement contains customary negative covenants including limitations on liens, indebtedness, restricted payments, asset sales, and transactions with affiliates, subject to certain exceptions and baskets.",
+      "label": "[10-K, p.77]"
+    },
+    {
+      "id": "cit-dcm-cov-4",
+      "documentId": "doc-10k",
+      "documentName": "10-K FY2024",
+      "shortName": "10-K",
+      "page": 73,
+      "section": "Notes to Financial Statements - Senior Notes",
+      "exactQuote": "The indentures governing the Senior Notes contain incurrence-based covenants that limit the Company's ability to incur additional indebtedness if, after giving pro forma effect, the consolidated total leverage ratio would exceed 4.50 to 1.00.",
+      "label": "[10-K, p.73]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "Covenant EBITDA vs. Reported EBITDA",
+      "steps": "- Reported EBITDA: $1,050M\n- Add: Restructuring charges: $42M\n- Add: Stock-based compensation: $38M\n- Add: Transaction costs: $12M\n- Covenant EBITDA: $1,142M",
+      "result": "**Covenant EBITDA of $1,142M provides 3.3x leverage (vs. 3.6x on reported basis)**"
+    },
+    {
+      "title": "Incremental Debt Capacity (Indenture Test)",
+      "steps": "- Indenture threshold: 4.50x\n- Reported EBITDA: $1,050M\n- Max debt at 4.50x: $4,725M\n- Current debt: $3,800M\n- Capacity = $4,725M - $3,800M",
+      "result": "**$925M incremental debt capacity under indenture incurrence test**"
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "cit-dcm-cov-1",
+      "text": "Maximum consolidated total leverage ratio of 4.25x and minimum interest coverage of 2.0x, tested quarterly.",
+      "context": "The two maintenance covenants that represent the most restrictive ongoing compliance requirements."
+    },
+    {
+      "citationId": "cit-dcm-cov-4",
+      "text": "Incurrence-based covenants limit additional indebtedness if pro forma leverage exceeds 4.50x.",
+      "context": "The notes indenture incurrence test — the key gate for new unsecured bond issuance."
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "Covenant terms sourced directly from 10-K footnotes describing the credit agreement and indentures. EBITDA add-backs verified against reported reconciliations.",
+  "assumptions": [
+    "Covenant EBITDA add-backs are based on most recent fiscal year disclosed amounts",
+    "Market comparison reflects current IG infrastructure covenant trends as of Q3 2024",
+    "Equity cure provisions and specific basket amounts may differ from summary presentation",
+    "Incremental debt capacity assumes no other changes to the capital structure"
+  ],
+  "relatedQuestions": [
+    "What is the incremental facility capacity under the credit agreement?",
+    "Would a $500M issuance require any lender consents?",
+    "How does the covenant package compare to recent infrastructure deals?",
+    "What amendments would be needed to support a larger acquisition?"
+  ]
+}

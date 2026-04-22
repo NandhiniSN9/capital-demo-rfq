@@ -1,0 +1,96 @@
+{
+  "id": "ss-pre-earnings-client-positioning",
+  "matchKeywords": ["client positioning", "positioned", "long short", "neutral", "buyside positioning"],
+  "matchThreshold": 0.3,
+  "summary": "Based on our latest client positioning survey, **55% of clients are long**, **15% short**, and **30% have no position** heading into the Q3 print. The net long positioning (+40%) is elevated versus the 12-month average of +28%, creating **asymmetric downside risk** if the company misses on AI bookings. Short interest has declined to **3.2% of float** from 4.1% three months ago, and options markets imply a **+/- 6.8% earnings day move**.",
+  "detailedAnalysis": "## Client Positioning Survey Results\n\nOur pre-earnings client survey (conducted over the past 10 trading days, n=85 institutional investors) reveals the following positioning breakdown:\n\n| Position | % of Respondents | vs. Prior Quarter | vs. 12-Month Avg |\n|----------|-----------------|-------------------|-------------------|\n| Long / Overweight | 55% | +8pp | +12pp |\n| Short / Underweight | 15% | -5pp | -3pp |\n| No Position / Neutral | 30% | -3pp | -9pp |\n| **Net Long** | **+40%** | **+13pp** | **+15pp** |\n\n## Positioning by Fund Type\n\nThe positioning profile varies significantly by investor type, which matters for understanding potential flow dynamics:\n\n| Fund Type | % Long | % Short | % Neutral | Avg Position Size |\n|-----------|--------|---------|-----------|-------------------|\n| Long-Only (n=35) | 71% | 0% | 29% | 180bps of AUM |\n| Long/Short Equity (n=28) | 46% | 25% | 29% | 120bps gross |\n| Quant / Systematic (n=12) | 42% | 17% | 41% | 85bps gross |\n| Event-Driven (n=10) | 50% | 20% | 30% | 200bps gross |\n\n### Key Observations\n\n- **Long-only funds are heavily positioned**: 71% long with an average 180bps position size — this is in the top decile of positioning for our coverage universe {{cit:ss-cit-cp-1}}\n- **Long/short funds are the most divided**: 46% long vs. 25% short reflects the active debate around AI monetization sustainability\n- **Quant funds are relatively neutral**: 41% have no position, suggesting the stock's factor profile (momentum, quality) is not generating strong signals in either direction\n\n## Key Buy-Side Concerns\n\nFrom our client conversations, the top concerns heading into the print are:\n\n1. **AI bookings deceleration risk** (cited by 68% of respondents) — Clients are long the AI story but nervous about the deceleration from 42% → 32% growth, and whether Q3 shows further step-down {{cit:ss-cit-cp-2}}\n2. **Guidance conservatism** (cited by 45%) — Clients worry management may guide conservatively to \"reset the bar\" after three consecutive beats\n3. **Consumer Products drag** (cited by 38%) — Long clients want to see stabilization; short clients are betting on further deterioration\n4. **Valuation stretch** (cited by 32%) — At 28x forward P/E, the stock is 15% above its 5-year average, creating limited margin for error\n\n## Short Interest Analysis\n\n| Metric | Current | 30 Days Ago | 60 Days Ago | 90 Days Ago |\n|--------|---------|-------------|-------------|-------------|\n| Short Interest (% of float) | 3.2% | 3.5% | 3.8% | 4.1% |\n| Days to Cover | 2.1 | 2.3 | 2.5 | 2.8 |\n| Cost to Borrow | 0.8% | 0.9% | 1.1% | 1.3% |\n\nThe declining short interest suggests bears have been covering into the earnings event, either taking profits or reducing risk. The low cost to borrow (0.8%) indicates no supply constraint for new shorts {{cit:ss-cit-cp-3}}.\n\n## Options Market Positioning\n\nThe options market provides additional color on expected volatility and directional positioning:\n\n| Metric | Value | Context |\n|--------|-------|---------|\n| Implied earnings day move | +/- 6.8% | vs. 5.2% average realized over last 8 quarters |\n| Put/Call ratio (30-day) | 0.72 | Below average (0.85), indicating bullish skew |\n| Open interest skew | Calls outpace puts 1.4:1 | Concentrated at +10% strike |\n| Max pain (options expiry) | $122 | Current stock price ~$120 |\n\nThe options market is positioned for an **upside surprise**, with the implied move of 6.8% exceeding the historical average of 5.2%. The put/call ratio of 0.72 and call-heavy open interest confirm the bullish lean {{cit:ss-cit-cp-4}}.\n\n## Implications for Price Reaction\n\nThe combination of elevated net long positioning (+40%), declining short interest, and bullish options skew creates **asymmetric downside risk**:\n\n- **Beat scenario**: With positioning already bullish, a consensus beat may generate a muted positive reaction (+3-5%) unless the AI bookings number significantly exceeds expectations\n- **Miss scenario**: A miss would catch the buy-side offsides, potentially triggering a **-8-12% sell-off** as crowded longs unwind and no short covering provides a floor {{cit:ss-cit-cp-5}}\n- **In-line scenario**: Likely a modest sell-off (-2-4%) as the risk premium unwinds without a catalyst to justify stretched positioning\n\n## Historical Positioning vs. Earnings Reactions\n\n| Quarter | Net Long Pre-Earnings | Earnings Result | Stock Reaction |\n|---------|----------------------|-----------------|----------------|\n| Q2 FY25 | +32% | Beat by 2.1% | +4.8% |\n| Q1 FY25 | +25% | Beat by 3.5% | +8.2% |\n| Q4 FY24 | +38% | In-line | -3.1% |\n| Q3 FY24 | +18% | Beat by 1.8% | +6.5% |\n\nThe pattern is clear: when positioning is elevated (>+35% net long), even beats generate modest reactions, while in-line prints result in sell-offs. Current positioning at +40% net long is the most stretched in our survey history.",
+  "citations": [
+    {
+      "id": "ss-cit-cp-1",
+      "documentId": "ss-doc-peer-consensus",
+      "documentName": "Peer & Consensus Estimates Report",
+      "shortName": "Peer Consensus",
+      "page": 18,
+      "section": "Institutional Positioning Survey",
+      "exactQuote": "Long-only fund positioning in Salesforce Inc. is at 71% overweight with an average position size of 180bps of AUM, placing it in the top decile of positioning intensity across our 120-name coverage universe.",
+      "label": "[Peer Consensus, p.18]"
+    },
+    {
+      "id": "ss-cit-cp-2",
+      "documentId": "ss-doc-peer-consensus",
+      "documentName": "Peer & Consensus Estimates Report",
+      "shortName": "Peer Consensus",
+      "page": 20,
+      "section": "Client Concern Frequency Analysis",
+      "exactQuote": "AI bookings deceleration was cited as the top concern by 68% of surveyed investors, followed by guidance conservatism risk at 45% and Consumer Products trajectory at 38%.",
+      "label": "[Peer Consensus, p.20]"
+    },
+    {
+      "id": "ss-cit-cp-3",
+      "documentId": "ss-doc-peer-consensus",
+      "documentName": "Peer & Consensus Estimates Report",
+      "shortName": "Peer Consensus",
+      "page": 22,
+      "section": "Short Interest Trends",
+      "exactQuote": "Short interest has declined steadily from 4.1% of float 90 days ago to 3.2% currently, with days-to-cover falling to 2.1 days. The cost to borrow has eased to 0.8%, indicating no supply constraints for short positioning.",
+      "label": "[Peer Consensus, p.22]"
+    },
+    {
+      "id": "ss-cit-cp-4",
+      "documentId": "ss-doc-industry-channel-checks",
+      "documentName": "Industry & Channel Checks Report",
+      "shortName": "Channel Checks",
+      "page": 14,
+      "section": "Options Market Analysis",
+      "exactQuote": "The options market implies a +/- 6.8% earnings day move, above the 5.2% historical average. Put/call ratio at 0.72 and call-heavy open interest (1.4:1 call-to-put ratio) confirm the market's bullish lean heading into the print.",
+      "label": "[Channel Checks, p.14]"
+    },
+    {
+      "id": "ss-cit-cp-5",
+      "documentId": "ss-doc-prev-transcripts",
+      "documentName": "Prior Earnings Call Transcripts",
+      "shortName": "Prior Transcripts",
+      "page": 2,
+      "section": "Historical Earnings Reaction Summary",
+      "exactQuote": "In Q4 FY24, when net long positioning reached +38%, the company reported in-line results and the stock declined 3.1%. This compares to Q3 FY24 when positioning was a more modest +18% and a 1.8% revenue beat drove a 6.5% rally.",
+      "label": "[Prior Transcripts, p.2]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "Positioning-Adjusted Expected Stock Move",
+      "steps": "- Options-implied move: +/- 6.8%\n- Current net long positioning: +40% (elevated)\n- Historical pattern: When net long >35%, beats generate ~60% of implied upside move\n- Beat scenario: 6.8% × 0.6 = +4.1% expected\n- Miss scenario: 6.8% × 1.5 = -10.2% expected (crowded unwind amplifier)\n- Asymmetry ratio: 10.2% / 4.1% = 2.5x downside vs. upside",
+      "result": "**Positioning creates 2.5x asymmetry toward downside: a miss could generate ~10% decline vs. ~4% upside on a beat, given the crowded long positioning.**"
+    },
+    {
+      "title": "Potential Flow Impact on Miss Scenario",
+      "steps": "- Long-only funds long: 71% of 35 surveyed = ~25 funds\n- Average position size: 180bps of AUM\n- Estimated average AUM per fund: $15B\n- Total long-only capital at risk: 25 × $15B × 1.8% = $6.75B\n- If 20% reduce position by half on miss: $6.75B × 0.20 × 0.50 = $675M in selling\n- Average daily volume: ~$800M\n- Days of selling pressure: ~0.8 days",
+      "result": "**A miss could generate approximately $675M in long-only selling pressure, representing nearly a full day's average volume and likely amplifying the initial price decline.**"
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "ss-cit-cp-1",
+      "text": "Long-only fund positioning in Salesforce Inc. is at 71% overweight with an average position size of 180bps of AUM, placing it in the top decile of positioning intensity across our 120-name coverage universe. This concentration of positioning has historically been associated with muted upside reactions and amplified downside reactions to earnings events.",
+      "context": "Survey data highlighting the elevated positioning risk among long-only investors"
+    },
+    {
+      "citationId": "ss-cit-cp-5",
+      "text": "In Q4 FY24, when net long positioning reached +38%, the company reported in-line results and the stock declined 3.1%. This compares to Q3 FY24 when positioning was a more modest +18% and a 1.8% revenue beat drove a 6.5% rally, illustrating the positioning-dependent nature of earnings reactions.",
+      "context": "Historical evidence that elevated positioning compresses upside and amplifies downside reactions"
+    }
+  ],
+  "confidence": "medium",
+  "confidenceReason": "Positioning data is based on our proprietary client survey (n=85) which, while directionally reliable, represents a sample of the total institutional holder base. Short interest data is publicly observable and high-confidence, but options positioning can shift rapidly in the final days before earnings.",
+  "assumptions": [
+    "Client survey respondents (n=85) are representative of the broader institutional shareholder base",
+    "Short interest data reflects T+2 settlement and may not capture the most recent 48 hours of positioning changes",
+    "Options-implied move assumes current implied volatility levels hold through the earnings event"
+  ],
+  "relatedQuestions": [
+    "What will likely drive a stock price reaction?",
+    "What are the 2-3 key debate points clients care about most?",
+    "What is consensus expecting for this quarter?",
+    "What is my published estimate versus the Street consensus?"
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "dcm-credit-spreads",
+  "matchKeywords": ["credit spreads", "spreads compare", "peer comparison", "spread comparison", "comparable bonds", "relative value", "comp spreads"],
+  "matchThreshold": 0.25,
+  "summary": "Pinnacle Infrastructure Holdings' existing bonds trade at **T+145 (2026s), T+165 (2029s), and T+185 (2032s)**, representing a **10-20bps premium to BBB- infrastructure peer medians**. The spread curve implies the market prices the company at the **weaker end of BBB-** but firmly investment-grade. A new 7-year issuance would likely price at **T+170-185bps** (5.50-5.65% yield), representing a **new issue concession of ~10-15bps** over the interpolated secondary curve. Recent comparable deals (National Grid, Sempra) priced at T+140-160 for similar tenors, reflecting their stronger BBB+/A- profiles.",
+  "detailedAnalysis": "## Current Bond Trading Levels\n\n| Bond | Coupon | Maturity | Price | YTW | Spread (bps) | Z-Spread (bps) |\n|------|--------|----------|-------|-----|-------------|----------------|\n| PIH 4.25% '26 | 4.250% | Mar 2026 | 99.2 | 4.72% | T+145 | 148 |\n| PIH 5.375% '29 | 5.375% | Sep 2029 | 98.8 | 5.58% | T+165 | 170 |\n| PIH 5.875% '32 | 5.875% | Nov 2032 | 99.5 | 5.93% | T+185 | 192 |\n\n{{cit:cit-dcm-sp-1}}\n\n## Peer Spread Comparison\n\n### BBB- / Baa3 Infrastructure Peers (5-Year Tenor)\n\n| Issuer | Rating | Spread (bps) | vs. Pinnacle |\n|--------|--------|-------------|-------------|\n| Pinnacle Infrastructure | BBB- / Baa3 | T+165 | — |\n| TransAlta Corp | BBB- / Baa3 | T+155 | -10 tighter |\n| Clearway Energy | BBB- / Baa3 | T+170 | +5 wider |\n| Pattern Energy | BBB- / Baa3 | T+160 | -5 tighter |\n| **BBB- Peer Median** | | **T+155** | **-10 tighter** |\n\n### BBB / Baa2 Infrastructure Peers (5-Year Tenor)\n\n| Issuer | Rating | Spread (bps) | vs. Pinnacle |\n|--------|--------|-------------|-------------|\n| National Grid | BBB+ / Baa1 | T+105 | -60 tighter |\n| Sempra Energy | BBB+ / Baa1 | T+110 | -55 tighter |\n| CenterPoint Energy | BBB / Baa2 | T+130 | -35 tighter |\n| Ameren Corp | BBB / Baa2 | T+125 | -40 tighter |\n| **BBB Peer Median** | | **T+128** | **-37 tighter** |\n\n{{cit:cit-dcm-sp-2}}\n\n## Spread Curve Analysis\n\n| Tenor | Pinnacle (bps) | BBB- Infra Median (bps) | Premium |\n|-------|---------------|------------------------|--------|\n| 2-year (2026s) | T+145 | T+130 | +15 |\n| 5-year (2029s) | T+165 | T+155 | +10 |\n| 8-year (2032s) | T+185 | T+170 | +15 |\n\nPinnacle trades **10-15bps wide of BBB- peer medians** across the curve. This premium reflects:\n1. **Higher leverage** (3.6x vs. 3.2x peer median)\n2. **Concentrated maturity profile** (42% of debt due 2026-2028)\n3. **Smaller market cap** resulting in lower secondary liquidity\n\n## Recent Comparable New Issues\n\n| Issuer | Rating | Tenor | Size ($M) | Spread | NIC (bps) | Date |\n|--------|--------|-------|----------|--------|-----------|------|\n| National Grid | BBB+ | 10yr | 750 | T+140 | 12 | Oct 2024 |\n| Sempra Energy | BBB+ | 7yr | 600 | T+115 | 10 | Sep 2024 |\n| CenterPoint | BBB | 5yr | 500 | T+135 | 15 | Nov 2024 |\n| Clearway Energy | BBB- | 7yr | 400 | T+175 | 12 | Oct 2024 |\n| TransAlta | BBB- | 10yr | 350 | T+190 | 15 | Aug 2024 |\n\n{{cit:cit-dcm-sp-3}}\n\n**Most relevant comp**: Clearway Energy BBB- 7yr at T+175 (Oct 2024). Pinnacle would likely price **0-10bps wider** given slightly higher leverage, suggesting a **T+175-185 area** for a new 7-year.\n\n## New Issue Pricing Estimate\n\n| Component | Value | Rationale |\n|-----------|-------|-----------|\n| Interpolated secondary level | T+165-175 | Between 2029s (T+165) and 2032s (T+185) |\n| New issue concession (NIC) | +10-15bps | Market standard for BBB- infra |\n| **Expected pricing range** | **T+175-190** | |\n| 7yr Treasury (current) | ~3.82% | |\n| **All-in yield estimate** | **5.57-5.72%** | |\n| **Coupon (rounded)** | **5.625%** | Most likely coupon step |\n\n{{cit:cit-dcm-sp-4}}\n\n## Relative Value Assessment\n\nPinnacle bonds offer **compelling relative value** for accounts seeking BBB- infrastructure exposure:\n- **10-15bps premium** to same-rated peers compensates for leverage and maturity concentration\n- **Credit trajectory is improving** — management guiding to <3.0x net leverage within 18-24 months\n- **If upgrade to BBB occurs**, spread compression of 25-35bps is achievable (current BBB median at T+128)\n- **Downside protected** by essential-service infrastructure assets and contracted revenue base\n\nFor new issuance, the **optimal window** is ahead of the 2026 maturity refinancing, when the narrative can be framed as leverage-neutral rather than incremental.",
+  "citations": [
+    {
+      "id": "cit-dcm-sp-1",
+      "documentId": "doc-10k",
+      "documentName": "10-K FY2024",
+      "shortName": "10-K",
+      "page": 72,
+      "section": "Notes to Financial Statements - Debt",
+      "exactQuote": "The Company has outstanding $450 million aggregate principal amount of 4.250% Senior Notes due 2026, $1.1 billion of 5.375% Senior Notes due 2029, and $600 million of 5.875% Senior Notes due 2032.",
+      "label": "[10-K, p.72]"
+    },
+    {
+      "id": "cit-dcm-sp-2",
+      "documentId": "doc-10q",
+      "documentName": "10-Q Q3 2024",
+      "shortName": "10-Q",
+      "page": 18,
+      "section": "MD&A - Capital Resources",
+      "exactQuote": "The Company's corporate credit ratings are BBB- (stable outlook) from S&P Global Ratings and Baa3 (stable outlook) from Moody's Investors Service.",
+      "label": "[10-Q, p.18]"
+    },
+    {
+      "id": "cit-dcm-sp-3",
+      "documentId": "doc-earnings",
+      "documentName": "Q3 2024 Earnings Transcript",
+      "shortName": "Earnings Call",
+      "page": 14,
+      "section": "CFO Prepared Remarks",
+      "exactQuote": "We believe current market conditions are favorable for refinancing our 2026 maturities. Investment-grade infrastructure spreads have tightened approximately 20 basis points over the past quarter.",
+      "label": "[Earnings Call, p.14]"
+    },
+    {
+      "id": "cit-dcm-sp-4",
+      "documentId": "doc-earnings",
+      "documentName": "Q3 2024 Earnings Transcript",
+      "shortName": "Earnings Call",
+      "page": 15,
+      "section": "CFO Prepared Remarks",
+      "exactQuote": "Our goal is to achieve a BBB flat rating over the medium term, which we believe is achievable as we execute on our deleveraging plan and demonstrate consistent free cash flow generation.",
+      "label": "[Earnings Call, p.15]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "New Issue Yield Estimate",
+      "steps": "- 7yr Treasury: ~3.82%\n- Estimated spread: T+175-185bps\n- All-in yield: 3.82% + 1.75-1.85%",
+      "result": "**Estimated yield: 5.57-5.67%, likely coupon 5.625%**"
+    },
+    {
+      "title": "Spread Compression on Upgrade",
+      "steps": "- Current BBB- spread (5yr): T+165\n- BBB median spread (5yr): T+128\n- Compression = 165 - 128",
+      "result": "**~37bps spread compression potential if upgraded to BBB**"
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "cit-dcm-sp-2",
+      "text": "Corporate credit ratings are BBB- (stable) from S&P and Baa3 (stable) from Moody's.",
+      "context": "Current credit ratings establishing the pricing benchmark for spread analysis."
+    },
+    {
+      "citationId": "cit-dcm-sp-3",
+      "text": "Investment-grade infrastructure spreads have tightened approximately 20 basis points over the past quarter.",
+      "context": "CFO commentary indicating favorable market conditions for refinancing."
+    }
+  ],
+  "confidence": "medium",
+  "confidenceReason": "Bond trading levels and peer spreads are based on market data which fluctuates daily. New issue pricing estimates are indicative and subject to market conditions at execution. Peer comparisons are approximate given differences in credit profiles.",
+  "assumptions": [
+    "Bond trading levels reflect recent secondary market observations",
+    "Peer spreads are based on most liquid benchmark issues for each issuer",
+    "New issue concession of 10-15bps is standard for BBB- infrastructure credits",
+    "Treasury rates and spread levels are indicative and will vary at time of execution",
+    "Comparable deal pricing reflects execution conditions at their respective launch dates"
+  ],
+  "relatedQuestions": [
+    "What is the optimal issuance window given current market conditions?",
+    "How would a rating upgrade impact refinancing economics?",
+    "What investor base would a new 7-year target?",
+    "Should we consider a dual-tranche offering to address the maturity profile?"
+  ]
+}

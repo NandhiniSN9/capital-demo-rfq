@@ -1,0 +1,97 @@
+{
+  "id": "dcm-is-interest-coverage",
+  "matchKeywords": ["interest coverage", "pro forma", "coverage ratio", "new issuance", "EBITDA interest"],
+  "matchThreshold": 0.3,
+  "summary": "Current EBITDA / Interest coverage stands at **13.6x**, well above the investment-grade minimum of 3.0x. Under a **$500M issuance at 5.50%**, pro forma coverage declines to **9.4x**; under a **$750M issuance at 5.50%**, coverage falls to **8.2x**. Both scenarios maintain **substantial headroom** above rating agency thresholds. Even at higher coupon rates (6.00-6.50%), pro forma coverage remains above 7.5x for $500M and 6.5x for $750M. The coverage profile is consistent with a **solid BBB+ credit** and supports investment-grade new issuance across all modeled scenarios.",
+  "detailedAnalysis": "## Current Interest Coverage\n\nSalesforce's existing interest coverage is among the strongest in the BBB+ cohort:\n\n| Period | EBITDA ($M) | Interest Expense ($M) | Coverage (x) |\n|--------|------------|----------------------|-------------|\n| FY2022 | $712 | $48 | 14.8x |\n| FY2023 | $768 | $54 | 14.2x |\n| FY2024 | $821 | $58 | 14.2x |\n| LTM Q3 FY2025 | $845 | $62 | 13.6x |\n\n{{cit:cit-dcm-is-ic-1}}\n\nThe modest decline in coverage from 14.8x to 13.6x reflects increasing interest expense from variable-rate borrowings repricing higher, partially offset by EBITDA growth.\n\n## Pro Forma Coverage: $500M Issuance Scenarios\n\n| Coupon Rate | New Interest ($M) | Total Interest ($M) | Pro Forma Coverage | vs. IG Minimum (3.0x) |\n|------------|-------------------|---------------------|--------------------|----------------------|\n| 5.00% | $25.0 | $87.0 | 9.7x | +6.7x headroom |\n| 5.25% | $26.3 | $88.3 | 9.6x | +6.6x headroom |\n| **5.50%** | **$27.5** | **$89.5** | **9.4x** | **+6.4x headroom** |\n| 5.75% | $28.8 | $90.8 | 9.3x | +6.3x headroom |\n| 6.00% | $30.0 | $92.0 | 9.2x | +6.2x headroom |\n| 6.50% | $32.5 | $94.5 | 8.9x | +5.9x headroom |\n\n{{cit:cit-dcm-is-ic-2}}\n\n## Pro Forma Coverage: $750M Issuance Scenarios\n\n| Coupon Rate | New Interest ($M) | Total Interest ($M) | Pro Forma Coverage | vs. IG Minimum (3.0x) |\n|------------|-------------------|---------------------|--------------------|----------------------|\n| 5.00% | $37.5 | $99.5 | 8.5x | +5.5x headroom |\n| 5.25% | $39.4 | $101.4 | 8.3x | +5.3x headroom |\n| **5.50%** | **$41.3** | **$103.3** | **8.2x** | **+5.2x headroom** |\n| 5.75% | $43.1 | $105.1 | 8.0x | +5.0x headroom |\n| 6.00% | $45.0 | $107.0 | 7.9x | +4.9x headroom |\n| 6.50% | $48.8 | $110.8 | 7.6x | +4.6x headroom |\n\n## Investment-Grade Coverage Benchmarks\n\n| Rating Category | Median Coverage | Salesforce (Current) | Salesforce ($500M PF) | Salesforce ($750M PF) |\n|----------------|----------------|---------------------|----------------------|----------------------|\n| A / A2 | 15.0x+ | — | — | — |\n| A- / A3 | 10.0-15.0x | 13.6x ✓ | — | — |\n| BBB+ / Baa1 | 7.0-10.0x | — | 9.4x ✓ | 8.2x ✓ |\n| BBB / Baa2 | 5.0-7.0x | — | — | — |\n| BBB- / Baa3 | 3.0-5.0x | — | — | — |\n\n{{cit:cit-dcm-is-ic-3}}\n\nSalesforce's current coverage of 13.6x is consistent with **single-A territory**. Even after a $750M issuance, pro forma coverage of 8.2x remains comfortably within the **BBB+** range, suggesting the new issuance should not trigger any rating pressure.\n\n## Fixed Charge Coverage Ratio (Broader Metric)\n\nRating agencies also consider a broader fixed charge coverage that includes lease payments and required principal amortization:\n\n| Component | LTM ($M) | Pro Forma $500M ($M) | Pro Forma $750M ($M) |\n|-----------|---------|---------------------|---------------------|\n| EBITDA | $845 | $845 | $845 |\n| Interest Expense | $62 | $89.5 | $103.3 |\n| Operating Lease Payments | $45 | $45 | $45 |\n| Required Amortization | $0 | $0 | $0 |\n| **Total Fixed Charges** | **$107** | **$134.5** | **$148.3** |\n| **Fixed Charge Coverage** | **7.9x** | **6.3x** | **5.7x** |\n\n{{cit:cit-dcm-is-ic-4}}\n\n## Sensitivity: Coverage Under EBITDA Stress + New Issuance\n\nCombining new issuance with EBITDA decline scenarios:\n\n| EBITDA Scenario | EBITDA ($M) | Coverage ($500M PF) | Coverage ($750M PF) | Above 3.0x? |\n|----------------|------------|--------------------|--------------------|-------------|\n| Base Case | $845 | 9.4x | 8.2x | Yes |\n| -10% | $761 | 8.5x | 7.4x | Yes |\n| -20% | $676 | 7.6x | 6.5x | Yes |\n| -30% | $592 | 6.6x | 5.7x | Yes |\n| -40% | $507 | 5.7x | 4.9x | Yes |\n| **Break-Even (3.0x)** | **$269 / $310** | **3.0x** | **3.0x** | **Threshold** |\n\n{{cit:cit-dcm-is-ic-5}}\n\nThe break-even EBITDA level for 3.0x coverage is **$269M under $500M issuance** (68% decline) and **$310M under $750M issuance** (63% decline) — both representing extreme stress scenarios well beyond historical precedent for enterprise SaaS companies.\n\n## Recommendation\n\nPro forma interest coverage is **robust across all scenarios** and should not be a constraint on issuance sizing. From a pure coverage perspective, the company could support issuance well beyond $750M. The binding constraint on issuance size is more likely **Total Debt / EBITDA** than interest coverage.",
+  "citations": [
+    {
+      "id": "cit-dcm-is-ic-1",
+      "documentId": "dcm-doc-quarterly-income-statements",
+      "documentName": "Quarterly Income Statements Q1-Q3 FY2025",
+      "shortName": "Quarterly IS",
+      "page": 4,
+      "section": "Interest Expense Detail",
+      "exactQuote": "Interest expense for the LTM period ended Q3 FY2025 was $62 million, comprising $52 million on fixed-rate senior notes and $10 million on variable-rate term loan borrowings.",
+      "label": "[Quarterly IS, p.4]"
+    },
+    {
+      "id": "cit-dcm-is-ic-2",
+      "documentId": "dcm-doc-management-projections",
+      "documentName": "Management Projections & Guidance",
+      "shortName": "Mgmt Projections",
+      "page": 9,
+      "section": "Debt Capacity Analysis",
+      "exactQuote": "At a 5.50% coupon rate on $500 million of new senior unsecured notes, incremental annual interest expense would be approximately $27.5 million, reducing EBITDA coverage from 13.6x to approximately 9.4x.",
+      "label": "[Mgmt Projections, p.9]"
+    },
+    {
+      "id": "cit-dcm-is-ic-3",
+      "documentId": "dcm-doc-sellside-research",
+      "documentName": "Sell-Side Equity Research Reports",
+      "shortName": "Research",
+      "page": 10,
+      "section": "Rating Agency Framework",
+      "exactQuote": "S&P's median interest coverage for BBB+ rated technology companies is 8.5x, with the range spanning 7.0x to 10.0x. Salesforce's current 13.6x coverage positions the company above single-A medians on this metric alone.",
+      "label": "[Research, p.10]"
+    },
+    {
+      "id": "cit-dcm-is-ic-4",
+      "documentId": "dcm-doc-annual-income-statements",
+      "documentName": "Salesforce Inc. Audited Income Statements FY2022-FY2024",
+      "shortName": "Annual IS",
+      "page": 7,
+      "section": "Lease and Fixed Charge Summary",
+      "exactQuote": "Operating lease expense for FY2024 totaled $45 million, primarily related to office space and data center facilities. The company has no required debt amortization on its outstanding senior notes.",
+      "label": "[Annual IS, p.7]"
+    },
+    {
+      "id": "cit-dcm-is-ic-5",
+      "documentId": "dcm-doc-management-projections",
+      "documentName": "Management Projections & Guidance",
+      "shortName": "Mgmt Projections",
+      "page": 10,
+      "section": "Stress Test Scenarios",
+      "exactQuote": "Management's internal stress analysis indicates that pro forma interest coverage would remain above 5.0x even under a 40% EBITDA decline scenario combined with $750 million of incremental debt, providing substantial headroom to investment-grade minimums.",
+      "label": "[Mgmt Projections, p.10]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "Pro Forma Interest Coverage ($500M at 5.50%)",
+      "steps": "- LTM EBITDA: $845M\n- Existing Interest: $62M\n- New Notes Interest: $500M × 5.50% = $27.5M\n- Pro Forma Total Interest: $62M + $27.5M = $89.5M\n- Pro Forma Coverage = $845M / $89.5M",
+      "result": "**9.4x EBITDA / Interest — within BBB+ range (7.0-10.0x median)**"
+    },
+    {
+      "title": "Pro Forma Interest Coverage ($750M at 5.50%)",
+      "steps": "- LTM EBITDA: $845M\n- Existing Interest: $62M\n- New Notes Interest: $750M × 5.50% = $41.3M\n- Pro Forma Total Interest: $62M + $41.3M = $103.3M\n- Pro Forma Coverage = $845M / $103.3M",
+      "result": "**8.2x EBITDA / Interest — still within BBB+ range with 5.2x headroom above 3.0x minimum**"
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "cit-dcm-is-ic-1",
+      "text": "Interest expense for the LTM period ended Q3 FY2025 was $62 million, comprising $52 million on fixed-rate senior notes and $10 million on variable-rate term loan borrowings.",
+      "context": "Breakdown of current interest expense establishing the baseline for pro forma analysis."
+    },
+    {
+      "citationId": "cit-dcm-is-ic-3",
+      "text": "S&P's median interest coverage for BBB+ rated technology companies is 8.5x, with the range spanning 7.0x to 10.0x.",
+      "context": "Rating agency benchmark establishing that pro forma coverage under both scenarios remains within the BBB+ range."
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "Coverage calculations are based on reported LTM EBITDA and interest expense from audited financials. Pro forma adjustments follow standard DCM methodology. Rating agency benchmarks sourced from published criteria and sell-side research.",
+  "assumptions": [
+    "New issuance is incremental (no simultaneous debt retirement) for conservative pro forma analysis",
+    "Coupon rates of 5.00%-6.50% bracket the likely pricing range for BBB+ unsecured notes",
+    "LTM EBITDA of $845M held constant — no credit for forward EBITDA growth",
+    "Investment-grade minimum coverage of 3.0x based on S&P and Moody's published thresholds",
+    "Fixed charge coverage includes operating leases but excludes capital leases already captured in EBITDA"
+  ],
+  "relatedQuestions": [
+    "Is EBITDA sufficient to support additional debt service?",
+    "How do earnings compare to other issuers with similar ratings?",
+    "What is the appropriate credit spread for this issuer?"
+  ]
+}

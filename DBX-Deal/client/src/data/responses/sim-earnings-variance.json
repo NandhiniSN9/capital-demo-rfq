@@ -1,0 +1,96 @@
+{
+  "id": "sim-earnings-variance",
+  "matchKeywords": ["variance", "drove", "organic growth", "acquisitions", "fx effects", "what drove"],
+  "matchThreshold": 0.3,
+  "summary": "The $30M revenue beat was primarily driven by **organic growth of $35M**, partially offset by a **$15M FX headwind** from a stronger U.S. dollar, with an additional **$10M contribution from the Datalytics acquisition** completed in Q1. Organic growth was concentrated in Enterprise Solutions, reflecting strong upsell and cross-sell activity.",
+  "detailedAnalysis": "## Revenue Beat Decomposition\n\nThe $30M revenue beat versus consensus ($1.15B actual vs. $1.12B expected) can be decomposed into three primary components {{cit:cit-var-1}}:\n\n| Component | Impact ($M) | % of Beat | Commentary |\n|-----------|------------|-----------|------------|\n| Organic Growth | +$35M | 117% | Driven by Enterprise Solutions upsell |\n| FX Headwind | -$15M | (50%) | USD strength vs. EUR, GBP, JPY |\n| Acquisition (Datalytics) | +$10M | 33% | Closed Q1; first full quarter contribution |\n| **Net Revenue Beat** | **+$30M** | **100%** | |\n\n## Organic Growth Analysis\n\nOrganic revenue growth of $35M above consensus was driven by several factors {{cit:cit-var-2}}:\n\n- **Enterprise Solutions upsell**: +$22M from existing enterprise clients expanding usage of the AI analytics platform, with average contract values increasing 15% YoY\n- **New logo wins**: +$8M from 47 new enterprise clients signed in Q3, up from 38 in Q2\n- **Professional Services expansion**: +$5M from increased implementation and consulting engagement tied to new platform deployments\n\n## FX Impact Detail\n\nCurrency headwinds reduced revenue by $15M relative to constant-currency expectations {{cit:cit-var-3}}:\n\n| Currency Pair | Impact ($M) | Avg. Rate Q3 | Prior Year Rate |\n|--------------|------------|--------------|----------------|\n| USD/EUR | -$7M | 1.08 | 1.02 |\n| USD/GBP | -$4M | 1.24 | 1.18 |\n| USD/JPY | -$3M | 148.5 | 144.2 |\n| Other | -$1M | Various | Various |\n| **Total FX** | **-$15M** | | |\n\nOn a constant-currency basis, total revenue growth would have been **16% YoY** versus the 14% reported growth {{cit:cit-var-1}}.\n\n## Acquisition Contribution\n\nThe Datalytics acquisition, completed in Q1 FY2024 for $180M, contributed $10M in Q3 revenue {{cit:cit-var-4}}. This was the first full quarter of contribution and was slightly above the $8M management had guided. The acquisition is performing ahead of plan:\n\n- **Revenue synergies** are materializing faster than expected as Datalytics' real-time analytics capabilities are being bundled with Enterprise Solutions\n- **Client retention** post-acquisition remains above 95%\n\n## Revenue Bridge: Consensus to Actual\n\n```\nConsensus Revenue          $1,120M\n  + Organic upside           +$35M\n  - FX headwind              -$15M\n  + Acquisition contribution +$10M\n                           --------\nActual Revenue             $1,150M\n```\n\n## Implications for Forward Estimates\n\nThe organic strength is the most significant signal for future quarters. The $35M organic beat suggests underlying demand is accelerating, which supports the raised full-year guidance {{cit:cit-var-5}}. FX headwinds are expected to moderate in Q4 as the dollar has softened in recent weeks.",
+  "citations": [
+    {
+      "id": "cit-var-1",
+      "documentId": "sim-doc-8k",
+      "documentName": "Form 8-K Current Report",
+      "shortName": "8-K",
+      "page": 3,
+      "section": "Item 2.02 - Revenue Discussion",
+      "exactQuote": "On a constant-currency basis, revenue grew approximately 16% year-over-year. Foreign exchange fluctuations negatively impacted reported revenue by approximately $15 million during the quarter.",
+      "label": "[8-K, p.3]"
+    },
+    {
+      "id": "cit-var-2",
+      "documentId": "sim-doc-earnings-slides",
+      "documentName": "Q3 FY2024 Earnings Presentation",
+      "shortName": "Earnings Slides",
+      "page": 12,
+      "section": "Organic Growth Drivers",
+      "exactQuote": "Organic revenue growth was driven by a 15% increase in average enterprise contract values, 47 new enterprise logos in Q3, and expanding professional services engagements tied to platform deployments.",
+      "label": "[Earnings Slides, p.12]"
+    },
+    {
+      "id": "cit-var-3",
+      "documentId": "sim-doc-earnings-slides",
+      "documentName": "Q3 FY2024 Earnings Presentation",
+      "shortName": "Earnings Slides",
+      "page": 14,
+      "section": "FX Impact Analysis",
+      "exactQuote": "Currency headwinds of approximately $15 million were concentrated in EUR ($7M), GBP ($4M), and JPY ($3M), reflecting the stronger U.S. dollar relative to the prior-year period.",
+      "label": "[Earnings Slides, p.14]"
+    },
+    {
+      "id": "cit-var-4",
+      "documentId": "sim-doc-8k",
+      "documentName": "Form 8-K Current Report",
+      "shortName": "8-K",
+      "page": 6,
+      "section": "Acquisition Update",
+      "exactQuote": "The Datalytics acquisition contributed approximately $10 million in revenue during Q3, its first full quarter of contribution, exceeding our initial integration plan estimate of $8 million.",
+      "label": "[8-K, p.6]"
+    },
+    {
+      "id": "cit-var-5",
+      "documentId": "sim-doc-earnings-slides",
+      "documentName": "Q3 FY2024 Earnings Presentation",
+      "shortName": "Earnings Slides",
+      "page": 22,
+      "section": "Forward Outlook",
+      "exactQuote": "The strength of organic demand trends, particularly in Enterprise Solutions, provides confidence in our raised full-year guidance and supports our view that underlying growth is accelerating.",
+      "label": "[Earnings Slides, p.22]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "Revenue Bridge: Consensus to Actual",
+      "steps": "- Consensus Revenue: $1,120M\n- Organic Growth Upside: +$35M\n- FX Headwind: -$15M\n- Acquisition Contribution: +$10M\n- Actual Revenue: $1,120M + $35M - $15M + $10M = $1,150M",
+      "result": "**$30M net revenue beat, with organic growth accounting for 117% of the total variance**"
+    },
+    {
+      "title": "Constant Currency Growth Rate",
+      "steps": "- Reported Revenue: $1,150M\n- Add back FX headwind: $1,150M + $15M = $1,165M (constant currency)\n- Prior Year Q3 Revenue: $1,008M\n- Constant Currency Growth = ($1,165M - $1,008M) / $1,008M = 15.6%",
+      "result": "**~16% constant-currency revenue growth vs. 14% reported growth**"
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "cit-var-1",
+      "text": "On a constant-currency basis, revenue grew approximately 16% year-over-year. Foreign exchange fluctuations negatively impacted reported revenue by approximately $15 million during the quarter.",
+      "context": "From the 8-K filing quantifying the FX impact on reported revenue and providing the constant-currency growth rate."
+    },
+    {
+      "citationId": "cit-var-2",
+      "text": "Organic revenue growth was driven by a 15% increase in average enterprise contract values, 47 new enterprise logos in Q3, and expanding professional services engagements tied to platform deployments.",
+      "context": "From the earnings presentation slide deck breaking down the components of organic growth for the quarter."
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "Revenue decomposition is based on company-disclosed FX impacts and acquisition contributions in the 8-K and earnings slides, with organic growth derived as the residual.",
+  "assumptions": [
+    "Organic growth is calculated as total revenue beat minus identified FX impacts and acquisition contributions",
+    "FX impacts are based on management's disclosed constant-currency adjustments and may differ from independent calculations",
+    "The Datalytics acquisition contribution is as reported by management and assumes no material purchase accounting adjustments in Q3"
+  ],
+  "relatedQuestions": [
+    "Did revenue and EPS beat, meet, or miss consensus?",
+    "Are margins expanding or compressing, and why?",
+    "How sustainable is the organic growth trajectory into FY2025?",
+    "What is the expected FX impact for Q4 given recent dollar movements?"
+  ]
+}

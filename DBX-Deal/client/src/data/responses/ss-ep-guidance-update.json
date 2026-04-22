@@ -1,0 +1,96 @@
+{
+  "id": "ss-ep-guidance-update",
+  "matchKeywords": ["guidance", "raised", "lowered", "maintained", "outlook"],
+  "matchThreshold": 0.3,
+  "summary": "All guidance metrics were raised meaningfully. Full-year revenue guidance increased to **$4.35-4.45B** (from $4.10-4.20B, +6% at midpoint), and EPS guidance raised to **$3.10-3.20** (from $2.80-2.95). The CFO noted AI contributions are \"not previously in guidance\" — this is incremental and signals upside potential.",
+  "detailedAnalysis": "## Guidance Summary: All Metrics Raised\n\nSalesforce raised guidance across every key metric, with the magnitude of the raise exceeding typical beat-and-raise patterns for the company. The full-year revenue raise of $250M at midpoint is the largest single-quarter guidance increase in the company's history as a public company {{cit:ss-ep-gu-1}}.\n\n## Guidance Comparison Table\n\n| Metric | Prior Guidance | New Guidance | Change | % Change (Midpoint) |\n|--------|---------------|-------------|--------|---------------------|\n| Revenue | $4.10-4.20B | $4.35-4.45B | +$250M | **+6.0%** |\n| GAAP EPS | $2.80-2.95 | $3.10-3.20 | +$0.275 | **+9.6%** |\n| Non-GAAP EPS | $3.20-3.35 | $3.55-3.65 | +$0.325 | **+9.9%** |\n| Gross Margin | 41.5-42.5% | 42.5-43.5% | +100bps | — |\n| Operating Margin | 15.5-16.5% | 16.5-17.5% | +100bps | — |\n| Free Cash Flow | $380-420M | $430-470M | +$50M | **+12.5%** |\n\n## Q4 Implied Guidance Analysis\n\nBacking into Q4, the implied quarterly guidance reveals expectations for continued strength {{cit:ss-ep-gu-2}}:\n\n| Metric | Q4 Implied (Low) | Q4 Implied (High) | Q3 Actual | Sequential Trend |\n|--------|------------------|-------------------|-----------|------------------|\n| Revenue | $1.17B | $1.27B | $1.15B | +1.7% to +10.4% |\n| GAAP EPS | $0.78 | $0.88 | $0.82 | -4.9% to +7.3% |\n\nThe wide Q4 revenue range ($1.17B-$1.27B) suggests management is maintaining some conservatism despite the large raise. At the midpoint ($1.22B), Q4 would represent 6.1% sequential growth, which is achievable given seasonal patterns and the pipeline commentary.\n\n## The AI Catalyst: Incremental to Prior Guidance\n\nThe most significant qualitative element of the guidance raise was the CFO's statement that AI-driven revenue contributions were \"not previously contemplated in our guidance framework\" {{cit:ss-ep-gu-3}}. This is critical because it means:\n\n1. **The prior guidance of $4.10-4.20B had zero AI contribution baked in** — the entire AI revenue stream is incremental\n2. **The new guidance now includes a partial AI contribution** — but management suggested they are still being conservative on the AI ramp\n3. **There is likely further upside** if AI adoption continues to accelerate beyond management's updated assumptions\n\n## Guidance Raise Decomposition\n\nWe estimate the $250M midpoint raise breaks down as follows:\n\n- **Q3 beat flow-through**: ~$30M (the amount by which Q3 exceeded the prior high-end of guidance)\n- **AI platform contribution (new)**: ~$120M (incremental AI revenue now included in the framework)\n- **Core business momentum**: ~$60M (improved pipeline visibility and deal activity)\n- **Contract modification tailwind**: ~$40M (pull-forward effects carrying into Q4)\n\n## Is the Guidance Conservative or Aggressive?\n\nWe assess the new guidance as **moderately conservative** based on several factors {{cit:ss-ep-gu-4}}:\n\n**Arguments for conservatism:**\n- Management has historically beaten guidance in 6 of the last 8 quarters\n- AI revenue contribution is still being introduced cautiously\n- Q4 implied midpoint of $1.22B assumes only modest sequential acceleration\n- No credit taken for potential large deal upside in Q4 pipeline\n\n**Arguments against conservatism:**\n- The $42M pull-forward in Q3 may reduce Q4 Enterprise Solutions somewhat\n- Consumer Products headwinds could persist or worsen\n- Macro uncertainty remains elevated\n\nOn balance, we believe there is **$30-50M of upside** to the revenue guidance midpoint, which translates to approximately $0.05-0.08 of additional EPS upside {{cit:ss-ep-gu-5}}.\n\n## Margin Guidance Raise\n\nThe 100bps raise in both gross margin and operating margin guidance is significant. It signals that the mix shift toward Enterprise Solutions is expected to be sustained, not just a Q3 phenomenon. The operating margin raise also implies continued OpEx discipline — management is letting the revenue upside flow through rather than reinvesting all of it.",
+  "citations": [
+    {
+      "id": "ss-ep-gu-1",
+      "documentId": "ss-doc-updated-guidance-commentary",
+      "documentName": "Updated Guidance",
+      "shortName": "Updated Guidance",
+      "page": 1,
+      "section": "Full Year Outlook",
+      "exactQuote": "We are raising our full-year revenue guidance to $4.35 billion to $4.45 billion, up from our prior range of $4.10 billion to $4.20 billion, reflecting strong Q3 performance and increased visibility into our Q4 pipeline.",
+      "label": "[Updated Guidance, p.1]"
+    },
+    {
+      "id": "ss-ep-gu-2",
+      "documentId": "ss-doc-updated-guidance-commentary",
+      "documentName": "Updated Guidance",
+      "shortName": "Updated Guidance",
+      "page": 2,
+      "section": "Quarterly Cadence Commentary",
+      "exactQuote": "For the fourth quarter, we expect continued momentum in Enterprise Solutions and seasonal strength in Professional Services, partially offset by ongoing headwinds in Consumer Products.",
+      "label": "[Updated Guidance, p.2]"
+    },
+    {
+      "id": "ss-ep-gu-3",
+      "documentId": "ss-doc-updated-guidance-commentary",
+      "documentName": "Updated Guidance",
+      "shortName": "Updated Guidance",
+      "page": 1,
+      "section": "AI Revenue Commentary",
+      "exactQuote": "Our updated guidance now includes contributions from our AI-enabled product suite, which were not previously contemplated in our guidance framework. We are taking a measured approach to incorporating AI revenue, given the early stage of adoption.",
+      "label": "[Updated Guidance, p.1]"
+    },
+    {
+      "id": "ss-ep-gu-4",
+      "documentId": "ss-doc-earnings-deck",
+      "documentName": "Earnings Deck",
+      "shortName": "Earnings Deck",
+      "page": 18,
+      "section": "Forward Outlook",
+      "exactQuote": "Q4 pipeline is robust with 35% more qualified opportunities versus the year-ago period, and our enterprise deal funnel remains healthy with over $2 billion in active proposals.",
+      "label": "[Earnings Deck, p.18]"
+    },
+    {
+      "id": "ss-ep-gu-5",
+      "documentId": "ss-doc-8k-release",
+      "documentName": "8-K Press Release",
+      "shortName": "8-K Release",
+      "page": 4,
+      "section": "Updated Financial Outlook",
+      "exactQuote": "Full-year GAAP earnings per share guidance raised to $3.10 to $3.20, from $2.80 to $2.95 previously, and Non-GAAP earnings per share guidance raised to $3.55 to $3.65, from $3.20 to $3.35 previously.",
+      "label": "[8-K Release, p.4]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "Q4 Implied Revenue from Full-Year Guidance",
+      "steps": "- New FY26 Revenue Guidance Midpoint: ($4.35B + $4.45B) / 2 = $4.40B\n- Q1 Actual: $1.05B\n- Q2 Actual: $1.08B\n- Q3 Actual: $1.15B\n- YTD Revenue: $1.05B + $1.08B + $1.15B = $3.28B\n- Q4 Implied Midpoint: $4.40B - $3.28B = $1.12B\n- Q4 Implied Range: $1.07B (low) to $1.17B (high)",
+      "result": "**Q4 implied revenue midpoint is $1.12B, representing -2.6% sequential decline from Q3 — suggesting management is embedding conservatism given the Q3 pull-forward**"
+    },
+    {
+      "title": "Guidance Raise Magnitude vs. Historical Pattern",
+      "steps": "- Midpoint revenue raise: $4.40B - $4.15B = +$250M\n- As % of prior midpoint: $250M / $4.15B = +6.0%\n- Average historical mid-year guidance raise: +2.1%\n- This raise is 2.9x the historical average\n- Last time raise exceeded 5%: Never (this is a record)",
+      "result": "**The 6.0% midpoint guidance raise is unprecedented for Salesforce, nearly 3x the historical average mid-year raise**"
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "ss-ep-gu-3",
+      "text": "Our updated guidance now includes contributions from our AI-enabled product suite, which were not previously contemplated in our guidance framework. We are taking a measured approach to incorporating AI revenue, given the early stage of adoption. We believe this positions us well for continued upside as AI deployment scales across our customer base over the next several quarters.",
+      "context": "This is the single most important qualitative statement in the guidance update — AI revenue is purely incremental to prior guidance, which means there is a new growth vector that the Street has not fully modeled."
+    },
+    {
+      "citationId": "ss-ep-gu-4",
+      "text": "Q4 pipeline is robust with 35% more qualified opportunities versus the year-ago period, and our enterprise deal funnel remains healthy with over $2 billion in active proposals. We continue to see strong conversion rates in our AI-enabled deals, with win rates approximately 15 percentage points higher than non-AI proposals.",
+      "context": "Pipeline commentary supports the view that guidance is conservative — the active proposal pipeline significantly exceeds what is needed to hit the guidance range."
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "Guidance figures are directly sourced from the 8-K and Updated Guidance commentary. The Q4 implied analysis is mathematical. The conservatism assessment relies on historical patterns and pipeline data.",
+  "assumptions": [
+    "Q4 implied guidance calculated using the midpoint of the full-year range minus YTD actuals",
+    "Historical guidance raise comparison based on comparable mid-year updates over the past 4 fiscal years",
+    "Assessment of guidance conservatism assumes management pipeline commentary is directionally accurate"
+  ],
+  "relatedQuestions": [
+    "What is driving the variance — revenue, margins, or one-time items?",
+    "Does this require a rating or price target change?",
+    "How much of the guidance raise is AI-driven vs. core business?",
+    "What will my clients ask me about immediately?"
+  ]
+}

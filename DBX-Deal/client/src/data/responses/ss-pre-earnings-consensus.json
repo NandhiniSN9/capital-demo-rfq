@@ -1,0 +1,96 @@
+{
+  "id": "ss-pre-earnings-consensus",
+  "matchKeywords": ["consensus", "expecting", "street expects", "estimates", "what is consensus"],
+  "matchThreshold": 0.3,
+  "summary": "Street consensus for Salesforce Inc. Q3 expects **$1.12B revenue** and **$0.72 EPS**, with the buy-side estimate range spanning $1.08B-$1.16B. Estimate revisions have trended **net positive over the last 60 days**, with 8 upward vs. 2 downward revisions, and the key swing factor remains AI-driven bookings growth where the Street is modeling **28% YoY growth** vs. 32% last quarter.",
+  "detailedAnalysis": "## Q3 Consensus Estimates Overview\n\nThe table below summarizes the current Street consensus heading into the Q3 earnings print:\n\n| Metric | Consensus | Prior Quarter Actual | YoY Growth Implied | Range (Low-High) |\n|--------|-----------|---------------------|-------------------|------------------|\n| Total Revenue | $1.12B | $1.08B | 14.2% | $1.08B - $1.16B |\n| Subscription Revenue | $0.89B | $0.85B | 15.1% | $0.86B - $0.93B |\n| Professional Services | $0.23B | $0.23B | 10.5% | $0.21B - $0.25B |\n| Non-GAAP EPS | $0.72 | $0.68 | 18.0% | $0.67 - $0.78 |\n| Non-GAAP Op Margin | 32.5% | 31.8% | +130bps | 31.0% - 34.0% |\n| Free Cash Flow | $0.34B | $0.31B | 12.8% | $0.29B - $0.38B |\n\n## Segment-Level Consensus Breakdown\n\n### Cloud Platform & AI\n\nThe highest-growth segment continues to be Cloud Platform & AI, where consensus models **$0.42B in revenue** (+28% YoY). This segment has been the primary driver of upward estimate revisions over the past 90 days, with channel checks pointing to robust enterprise adoption of generative AI features {{cit:ss-cit-cons-1}}.\n\n### Enterprise Applications\n\nConsensus expects **$0.48B** (+8% YoY), reflecting steady but unspectacular growth in the legacy application portfolio. The key question is whether cross-sell attach rates from AI upsells are flowing through to this segment {{cit:ss-cit-cons-2}}.\n\n### Consumer Products\n\nThe most debated segment at **$0.22B** (+5% YoY). Bears point to deceleration from 9% growth two quarters ago, while bulls argue the segment is stabilizing and trough growth is behind us {{cit:ss-cit-cons-3}}.\n\n## Estimate Revision Trends\n\n| Period | Revenue Consensus | EPS Consensus | Net Revisions (Up-Down) |\n|--------|------------------|--------------|------------------------|\n| 90 days ago | $1.09B | $0.69 | -- |\n| 60 days ago | $1.10B | $0.70 | +4 |\n| 30 days ago | $1.11B | $0.71 | +6 |\n| Current | $1.12B | $0.72 | +6 |\n\nThe steady upward drift means the effective \"whisper number\" is likely closer to **$1.13B-$1.14B** on revenue and **$0.73-$0.74** on EPS. This creates a higher bar for the stock to react positively on an in-line print {{cit:ss-cit-cons-4}}.\n\n## Analyst Ratings Distribution\n\n| Rating | Count | % of Coverage |\n|--------|-------|---------------|\n| Buy / Overweight | 18 | 58% |\n| Hold / Neutral | 10 | 32% |\n| Sell / Underweight | 3 | 10% |\n\nThe ratings skew is heavily bullish, with the consensus price target at **$142** implying ~18% upside from current levels. However, 4 of the 18 buy ratings carry price targets below $130, suggesting conditional conviction {{cit:ss-cit-cons-5}}.\n\n## Key Consensus Assumptions to Monitor\n\n- **AI bookings growth**: Street models 28% YoY; actual delivery above 30% would be a meaningful positive catalyst\n- **Gross margin**: Consensus at 74.2% assumes stable AI infrastructure costs; any compression here would pressure EPS estimates\n- **Dollar-based net retention**: Expected at 118%; a print below 115% would signal churn concerns\n- **Guidance**: The Street expects FY guidance to be raised by ~$50M on revenue; anything less would disappoint",
+  "citations": [
+    {
+      "id": "ss-cit-cons-1",
+      "documentId": "ss-doc-industry-channel-checks",
+      "documentName": "Industry & Channel Checks Report",
+      "shortName": "Channel Checks",
+      "page": 3,
+      "section": "Enterprise AI Adoption Trends",
+      "exactQuote": "Channel partner surveys indicate enterprise AI platform adoption accelerated in Q3, with 67% of surveyed partners reporting increased deal flow for AI-integrated cloud solutions, up from 54% in Q2.",
+      "label": "[Channel Checks, p.3]"
+    },
+    {
+      "id": "ss-cit-cons-2",
+      "documentId": "ss-doc-prior-10q-10k",
+      "documentName": "Salesforce Inc. Prior 10-Q/10-K Filings",
+      "shortName": "Prior Filings",
+      "page": 22,
+      "section": "Segment Revenue Disclosure",
+      "exactQuote": "Enterprise Applications segment revenue grew 8.3% year-over-year to $0.46B in Q2, driven primarily by cross-sell momentum and platform migration initiatives among existing large enterprise accounts.",
+      "label": "[Prior Filings, p.22]"
+    },
+    {
+      "id": "ss-cit-cons-3",
+      "documentId": "ss-doc-peer-consensus",
+      "documentName": "Peer & Consensus Estimates Report",
+      "shortName": "Peer Consensus",
+      "page": 8,
+      "section": "Consumer Products Segment Analysis",
+      "exactQuote": "Consumer Products segment growth has decelerated from 9.1% in Q1 to 6.8% in Q2, with consensus modeling a further step-down to 5.0% in Q3. The debate centers on whether this represents a trough or continued structural headwinds.",
+      "label": "[Peer Consensus, p.8]"
+    },
+    {
+      "id": "ss-cit-cons-4",
+      "documentId": "ss-doc-peer-consensus",
+      "documentName": "Peer & Consensus Estimates Report",
+      "shortName": "Peer Consensus",
+      "page": 2,
+      "section": "Estimate Revision Summary",
+      "exactQuote": "Over the past 60 days, consensus revenue estimates have drifted $30M higher with 8 upward revisions versus 2 downward, creating an elevated whisper number that raises the bar for a positive stock reaction.",
+      "label": "[Peer Consensus, p.2]"
+    },
+    {
+      "id": "ss-cit-cons-5",
+      "documentId": "ss-doc-peer-consensus",
+      "documentName": "Peer & Consensus Estimates Report",
+      "shortName": "Peer Consensus",
+      "page": 12,
+      "section": "Ratings & Price Targets",
+      "exactQuote": "Current ratings distribution shows 58% Buy, 32% Hold, and 10% Sell, with consensus price target of $142 representing 18% upside. Four buy-rated analysts carry price targets below $130, reflecting conditional conviction.",
+      "label": "[Peer Consensus, p.12]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "Implied Whisper Number Calculation",
+      "steps": "- Current consensus revenue: $1.12B\n- Average upward revision magnitude: +$10M per revision\n- Historical beat rate: 85% over last 8 quarters\n- Average beat magnitude: $15M (1.4% of revenue)\n- Whisper number = $1.12B + $15M average beat = $1.135B",
+      "result": "**Effective whisper number is ~$1.13-$1.14B**, meaning an in-line print at $1.12B would likely be treated as a miss by the market."
+    },
+    {
+      "title": "EPS Sensitivity to Revenue",
+      "steps": "- Incremental margin on subscription revenue: ~75%\n- Every $10M revenue surprise flows ~$7.5M to gross profit\n- After OpEx absorption (~40% incremental), ~$4.5M to operating income\n- Tax rate 22%, diluted shares 520M\n- EPS impact per $10M revenue: ~$0.007",
+      "result": "**Each $10M revenue beat translates to approximately $0.007 in EPS**, implying a $20M revenue beat would add ~$0.014 to EPS above consensus $0.72."
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "ss-cit-cons-1",
+      "text": "Channel partner surveys indicate enterprise AI platform adoption accelerated in Q3, with 67% of surveyed partners reporting increased deal flow for AI-integrated cloud solutions, up from 54% in Q2. Large enterprise deals ($1M+ ACV) showed particular strength, with pipeline conversion rates improving to 34% from 28% in the prior quarter.",
+      "context": "Channel checks supporting the upward revision trend in AI segment estimates"
+    },
+    {
+      "citationId": "ss-cit-cons-4",
+      "text": "Over the past 60 days, consensus revenue estimates have drifted $30M higher with 8 upward revisions versus 2 downward, creating an elevated whisper number that raises the bar for a positive stock reaction. Notably, the two downward revisions came from analysts citing Consumer Products weakness, while upward revisions were driven by AI segment optimism.",
+      "context": "Estimate revision trend creating asymmetric risk heading into the print"
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "Consensus data is derived from aggregated sell-side estimates with strong coverage (31 analysts), and channel check data corroborates the directional trends in estimate revisions.",
+  "assumptions": [
+    "Consensus estimates reflect the most recent analyst updates as of 5 trading days pre-earnings",
+    "Whisper number calculation assumes historical beat patterns continue to hold",
+    "Segment-level consensus may have lower reliability due to fewer analysts providing granular breakdowns"
+  ],
+  "relatedQuestions": [
+    "What is my published estimate versus the Street consensus?",
+    "How are my clients positioned heading into the print?",
+    "What are the 2-3 key debate points clients care about most?",
+    "What will likely drive a stock price reaction?"
+  ]
+}

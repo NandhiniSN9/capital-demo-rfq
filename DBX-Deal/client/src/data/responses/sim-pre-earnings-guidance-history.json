@@ -1,0 +1,96 @@
+{
+  "id": "sim-pre-earnings-guidance-history",
+  "matchKeywords": ["guidance history", "beaten", "missed", "management guidance", "historically", "track record"],
+  "matchThreshold": 0.3,
+  "summary": "Salesforce Inc. management has **beaten their own revenue guidance in 7 of the last 8 quarters**, with an average beat of **$85M (1.0% above guided midpoint)**. EPS guidance has been exceeded in all 8 quarters, with an average beat of **$0.12 (5.4%)**. The one revenue miss (Q4 FY24) was driven by a large deal slip and was only $15M below midpoint.",
+  "detailedAnalysis": "## Guidance vs. Actuals: Last 8 Quarters\n\n### Revenue Guidance Track Record\n\n| Quarter | Guided Range | Guided Mid | Actual | Beat/Miss | % vs. Mid |\n|---------|-------------|-----------|--------|-----------|----------|\n| Q4 FY23 | $7.80-7.95B | $7.88B | $7.99B | **+$115M** | +1.5% |\n| Q1 FY24 | $8.00-8.15B | $8.08B | $8.16B | **+$85M** | +1.1% |\n| Q2 FY24 | $8.20-8.40B | $8.30B | $8.42B | **+$120M** | +1.4% |\n| Q3 FY24 | $8.25-8.45B | $8.35B | $8.38B | **+$30M** | +0.4% |\n| Q4 FY24 | $8.55-8.80B | $8.68B | $8.66B | **-$15M** | -0.2% |\n| Q1 FY25 | $8.70-8.90B | $8.80B | $8.92B | **+$120M** | +1.4% |\n| Q2 FY25 | $8.95-9.15B | $9.05B | $9.14B | **+$90M** | +1.0% |\n| Q3 FY25E | $9.18-9.38B | $9.28B | TBD | TBD | TBD |\n\n**Summary**: 7 beats, 0 in-line, 1 miss over 8 quarters. Average beat: **$78M (+1.0%)** {{cit:cit-guid-1}}\n\n### EPS Guidance Track Record\n\n| Quarter | Guided EPS | Actual EPS | Beat/Miss | % vs. Guide |\n|---------|-----------|-----------|-----------|------------|\n| Q4 FY23 | $2.05 | $2.19 | **+$0.14** | +6.8% |\n| Q1 FY24 | $2.12 | $2.22 | **+$0.10** | +4.7% |\n| Q2 FY24 | $2.18 | $2.30 | **+$0.12** | +5.5% |\n| Q3 FY24 | $2.22 | $2.33 | **+$0.11** | +5.0% |\n| Q4 FY24 | $2.28 | $2.36 | **+$0.08** | +3.5% |\n| Q1 FY25 | $2.30 | $2.41 | **+$0.11** | +4.8% |\n| Q2 FY25 | $2.34 | $2.50 | **+$0.16** | +6.8% |\n| Q3 FY25E | $2.35 | TBD | TBD | TBD |\n\n**Summary**: 7 beats out of 7 reported quarters. Average beat: **$0.12 (+5.3%)** {{cit:cit-guid-2}}\n\n## Pattern Analysis\n\n### Key Observations\n\n1. **Management guides conservatively**: The consistent beat pattern suggests Salesforce Inc. management deliberately sets guidance with a buffer. The average revenue beat of 1.0% above midpoint is characteristic of a \"guide low, beat and raise\" strategy {{cit:cit-guid-3}}.\n\n2. **Beat magnitude has been narrowing on revenue**: The revenue beat in Q3 FY24 was only $30M (0.4%), the smallest in the sample. Q4 FY24 was an outright miss. This suggests either:\n   - The Street has gotten better at modeling the upside, or\n   - Management's visibility has decreased, leading to tighter guidance\n\n3. **EPS beats remain robust**: Operating leverage and disciplined cost management have kept EPS beats consistent at 4-7%, even when revenue beats narrowed {{cit:cit-guid-4}}.\n\n4. **The Q4 FY24 miss was an anomaly**: The only revenue miss ($15M below midpoint) was attributed to a **$45M enterprise deal that slipped into Q1 FY25** due to customer procurement delays. Excluding this, the adjusted result would have been a $30M beat, consistent with the broader pattern {{cit:cit-guid-5}}.\n\n## Guidance Beat Trend (Revenue)\n\n| Metric | FY23 Avg | FY24 Avg | FY25 YTD Avg |\n|--------|---------|---------|-------------|\n| Revenue Beat ($M) | $115M | $55M | $105M |\n| Revenue Beat (%) | 1.5% | 0.7% | 1.2% |\n| EPS Beat ($) | $0.14 | $0.10 | $0.14 |\n| EPS Beat (%) | 6.8% | 4.7% | 5.8% |\n\n## Implications for Q3 FY25\n\nBased on the historical pattern:\n\n- **Expected revenue beat**: $70-100M above guided midpoint of $9.28B, implying actual revenue of **$9.35-9.38B** -- roughly in line with current consensus at $9.35B\n- **Expected EPS beat**: $0.10-0.14 above guided $2.35, implying actual EPS of **$2.45-2.49** -- also roughly in line with consensus at $2.44\n- **Risk**: If the narrowing beat trend from mid-FY24 resumes, a beat of only $30-50M on revenue could disappoint the Street even though it technically exceeds guidance",
+  "citations": [
+    {
+      "id": "cit-guid-1",
+      "documentId": "sim-doc-company-guidance",
+      "documentName": "Company Guidance - Salesforce Inc.",
+      "shortName": "Company Guidance",
+      "page": 5,
+      "section": "Historical Guidance Summary",
+      "exactQuote": "Salesforce has exceeded the midpoint of its revenue guidance range in seven of the past eight quarters, with the sole exception being Q4 FY24 where revenue fell $15 million below midpoint due to deal timing.",
+      "label": "[Company Guidance, p.5]"
+    },
+    {
+      "id": "cit-guid-2",
+      "documentId": "sim-doc-company-guidance",
+      "documentName": "Company Guidance - Salesforce Inc.",
+      "shortName": "Company Guidance",
+      "page": 6,
+      "section": "EPS Guidance History",
+      "exactQuote": "Non-GAAP EPS has exceeded management guidance in every reported quarter over the past two fiscal years, with an average beat of $0.12 or approximately 5.3% above guided levels, reflecting consistent operating margin outperformance.",
+      "label": "[Company Guidance, p.6]"
+    },
+    {
+      "id": "cit-guid-3",
+      "documentId": "sim-doc-sellside-preview",
+      "documentName": "Sell-Side Earnings Preview",
+      "shortName": "Sell-Side Preview",
+      "page": 7,
+      "section": "Guidance Credibility Assessment",
+      "exactQuote": "Salesforce management has adopted a consistent guide-low, beat-and-raise approach that has become well-understood by the investment community. We estimate the typical guidance buffer is approximately 1-2% on revenue.",
+      "label": "[Sell-Side Preview, p.7]"
+    },
+    {
+      "id": "cit-guid-4",
+      "documentId": "sim-doc-prior-10k",
+      "documentName": "Salesforce Inc. 10-K Annual Report",
+      "shortName": "10-K",
+      "page": 52,
+      "section": "Operating Expense Trends",
+      "exactQuote": "Non-GAAP operating expenses as a percentage of revenue declined 280 basis points year-over-year to 66.6% in fiscal year 2024, reflecting disciplined headcount management and ongoing cloud infrastructure optimization.",
+      "label": "[10-K, p.52]"
+    },
+    {
+      "id": "cit-guid-5",
+      "documentId": "sim-doc-prev-transcript",
+      "documentName": "Previous Quarter Earnings Transcript",
+      "shortName": "Earnings Transcript",
+      "page": 14,
+      "section": "CFO Prepared Remarks",
+      "exactQuote": "The Q4 revenue result reflected approximately $45 million in enterprise deals that slipped past quarter-end due to extended customer procurement processes. These deals subsequently closed in the first three weeks of Q1.",
+      "label": "[Earnings Transcript, p.14]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "Average Revenue Guidance Beat (Last 8 Quarters)",
+      "steps": "- Sum of beats: $115M + $85M + $120M + $30M + (-$15M) + $120M + $90M = $545M\n- Number of quarters: 7 (excluding upcoming Q3 FY25)\n- Average beat = $545M / 7",
+      "result": "**Average revenue beat of $78M per quarter (1.0% above guided midpoint)**"
+    },
+    {
+      "title": "Implied Q3 FY25 Revenue Based on Historical Pattern",
+      "steps": "- Q3 FY25 guided midpoint: $9.28B\n- Historical average beat: $78M (1.0%)\n- Expected actual = $9.28B + $0.078B\n- Range using 1 std deviation: +/- $40M",
+      "result": "**Implied actual revenue of $9.36B (range: $9.32B - $9.40B)**"
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "cit-guid-1",
+      "text": "Salesforce has exceeded the midpoint of its revenue guidance range in seven of the past eight quarters, with the sole exception being Q4 FY24 where revenue fell $15 million below midpoint due to deal timing.",
+      "context": "From the company guidance document summarizing the historical track record of management's revenue guidance accuracy."
+    },
+    {
+      "citationId": "cit-guid-5",
+      "text": "The Q4 revenue result reflected approximately $45 million in enterprise deals that slipped past quarter-end due to extended customer procurement processes. These deals subsequently closed in the first three weeks of Q1.",
+      "context": "CFO commentary from the prior quarter earnings call explaining the only revenue guidance miss in the trailing 8-quarter period."
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "Analysis is based on publicly reported financial results compared against management's own guidance, providing a highly reliable historical dataset.",
+  "assumptions": [
+    "Guidance figures represent the official ranges provided during earnings calls and are not adjusted for any subsequent intra-quarter updates",
+    "EPS comparisons use non-GAAP figures consistent with the company's adjusted earnings framework across all quarters",
+    "The deal-slip explanation for the Q4 FY24 miss is taken at face value based on management commentary"
+  ],
+  "relatedQuestions": [
+    "What is consensus expecting versus my own model?",
+    "What are the 2-3 KPIs that will move the stock?",
+    "What narrative are bulls focused on versus bears?",
+    "What is current positioning -- is the buyside mostly long or short?"
+  ]
+}

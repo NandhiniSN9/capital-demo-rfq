@@ -1,0 +1,99 @@
+{
+  "id": "cr-cov-definitions",
+  "matchKeywords": ["covenant definitions", "specific covenants", "what covenants", "financial covenants", "covenant structure"],
+  "matchThreshold": 0.3,
+  "summary": "The Salesforce Inc. credit agreement contains **four financial maintenance covenants**: a Maximum Total Leverage Ratio of **4.00x**, a Minimum Interest Coverage Ratio of **3.00x**, a Minimum Liquidity threshold of **$500M**, and a Maximum Secured Leverage Ratio of **2.50x**. Each covenant is tested quarterly on a trailing four-quarter basis, with specific calculation methodologies defined in Section 7.01 of the Credit Agreement.",
+  "detailedAnalysis": "## Financial Covenant Definitions — Salesforce Inc. Credit Agreement\n\nThe $1.8B Revolving Credit Facility and $500M Term Loan A are governed by four financial maintenance covenants, each with precisely defined calculation methodologies {{cit:cr-def-1}}.\n\n## Covenant Summary Table\n\n| Covenant | Metric | Threshold | Testing Frequency | Reference |\n|----------|--------|-----------|-------------------|-----------|\n| Maximum Total Leverage Ratio | Total Funded Debt / Consolidated EBITDA | ≤ 4.00x (stepping down to 3.50x by Q4 2027) | Quarterly (LTM) | Section 7.01(a) |\n| Minimum Interest Coverage Ratio | Consolidated EBIT / Consolidated Interest Expense | ≥ 3.00x | Quarterly (LTM) | Section 7.01(b) |\n| Minimum Liquidity | Unrestricted Cash + Available Revolver Capacity | ≥ $500M | Quarterly | Section 7.01(c) |\n| Maximum Secured Leverage Ratio | Secured Funded Debt / Consolidated EBITDA | ≤ 2.50x | Quarterly (LTM) | Section 7.01(d) |\n\n## Detailed Definitions\n\n### 1. Total Leverage Ratio\n\n**\"Consolidated Total Leverage Ratio\"** means, as of any date of determination, the ratio of (a) Consolidated Total Funded Debt as of such date to (b) Consolidated EBITDA for the most recently completed four fiscal quarter period {{cit:cr-def-2}}. \"Consolidated Total Funded Debt\" includes all outstanding principal under the Revolving Credit Facility, Term Loan A, any outstanding Senior Notes, capital lease obligations exceeding $25M, and letters of credit in excess of $10M. Notably, this definition excludes operating lease liabilities under ASC 842 and pension obligations.\n\nThe leverage step-down schedule is as follows:\n\n| Period | Maximum Total Leverage |\n|--------|------------------------|\n| Closing through Q4 2026 | 4.00x |\n| Q1 2027 through Q2 2027 | 3.75x |\n| Q3 2027 onward | 3.50x |\n\n### 2. Interest Coverage Ratio\n\n**\"Consolidated Interest Coverage Ratio\"** means, for any period, the ratio of (a) Consolidated EBIT for such period to (b) Consolidated Interest Expense for such period {{cit:cr-def-3}}. \"Consolidated EBIT\" is defined as Consolidated Net Income plus (i) Consolidated Interest Expense, (ii) income tax expense, and (iii) any non-cash charges approved by the Required Lenders, minus non-cash gains. \"Consolidated Interest Expense\" includes cash interest paid, commitment fees, letter of credit fees, and amortization of debt issuance costs, but excludes one-time refinancing charges.\n\n### 3. Minimum Liquidity Covenant\n\nThe Borrower must maintain **Minimum Liquidity** of not less than $500,000,000 at all times, defined as the sum of (a) unrestricted cash and cash equivalents held in deposit accounts subject to control agreements, plus (b) the unused and available portion of the Revolving Credit Commitments {{cit:cr-def-4}}. Cash held in foreign subsidiaries is included only to the extent it is freely repatriable without material tax leakage (defined as tax cost exceeding 5% of the repatriated amount).\n\n### 4. Secured Leverage Ratio\n\n**\"Consolidated Secured Leverage Ratio\"** means the ratio of (a) Consolidated Secured Funded Debt to (b) Consolidated EBITDA for the most recently completed four fiscal quarter period. Secured Funded Debt includes only obligations secured by liens on the Collateral, specifically the Term Loan A and any drawn amounts under the Revolving Credit Facility {{cit:cr-def-5}}. The Senior Notes, being unsecured, are excluded from this calculation.\n\n## Covenant EBITDA — Key Adjustments\n\nThe definition of **\"Consolidated EBITDA\"** in Section 1.01 permits the following addbacks to Consolidated Net Income:\n\n- Interest expense, income taxes, depreciation, and amortization\n- Non-cash stock-based compensation expense\n- Non-recurring restructuring charges (capped at $200M per fiscal year)\n- Integration costs related to Permitted Acquisitions (capped at $150M per fiscal year)\n- Transaction expenses related to the Credit Facility\n- Non-cash purchase accounting adjustments\n- Losses on asset dispositions outside the ordinary course\n\nThe agreement also specifies deductions from EBITDA for: (a) non-cash income items, (b) extraordinary gains, and (c) income from discontinued operations.\n\n## Reporting & Compliance\n\nCompliance certificates must be delivered within **45 days** of each fiscal quarter-end and **90 days** of each fiscal year-end, certified by the CFO, demonstrating compliance with all financial covenants as of the last day of the applicable period.",
+  "citations": [
+    {
+      "id": "cr-def-1",
+      "documentId": "cr-doc-loan-agreements",
+      "documentName": "Credit Agreement — Salesforce Inc. Revolving Credit Facility & Term Loan A",
+      "shortName": "Credit Agreement",
+      "page": 87,
+      "section": "Section 7.01 — Financial Covenants",
+      "exactQuote": "The Borrower shall not permit (a) the Consolidated Total Leverage Ratio as of the last day of any fiscal quarter to exceed 4.00 to 1.00, (b) the Consolidated Interest Coverage Ratio for any period of four consecutive fiscal quarters to be less than 3.00 to 1.00...",
+      "label": "[Credit Agreement, p.87]"
+    },
+    {
+      "id": "cr-def-2",
+      "documentId": "cr-doc-loan-agreements",
+      "documentName": "Credit Agreement — Salesforce Inc. Revolving Credit Facility & Term Loan A",
+      "shortName": "Credit Agreement",
+      "page": 24,
+      "section": "Section 1.01 — Defined Terms — Consolidated Total Leverage Ratio",
+      "exactQuote": "\"Consolidated Total Leverage Ratio\" means, as of any date of determination, the ratio of (a) Consolidated Total Funded Debt as of such date to (b) Consolidated EBITDA for the Test Period ending on or most recently prior to such date.",
+      "label": "[Credit Agreement, p.24]"
+    },
+    {
+      "id": "cr-def-3",
+      "documentId": "cr-doc-loan-agreements",
+      "documentName": "Credit Agreement — Salesforce Inc. Revolving Credit Facility & Term Loan A",
+      "shortName": "Credit Agreement",
+      "page": 21,
+      "section": "Section 1.01 — Defined Terms — Consolidated Interest Coverage Ratio",
+      "exactQuote": "\"Consolidated Interest Coverage Ratio\" means, for any Test Period, the ratio of (a) Consolidated EBIT for such Test Period to (b) Consolidated Interest Expense paid or accrued for such Test Period.",
+      "label": "[Credit Agreement, p.21]"
+    },
+    {
+      "id": "cr-def-4",
+      "documentId": "cr-doc-loc-documentation",
+      "documentName": "Revolving Credit Facility — Commitment Letter & Terms",
+      "shortName": "Revolver Terms",
+      "page": 12,
+      "section": "Section 3.04 — Minimum Liquidity Requirement",
+      "exactQuote": "The Borrower shall at all times maintain Minimum Liquidity of not less than $500,000,000, defined as the sum of unrestricted cash and cash equivalents plus the unused and available portion of the Revolving Credit Commitments.",
+      "label": "[Revolver Terms, p.12]"
+    },
+    {
+      "id": "cr-def-5",
+      "documentId": "cr-doc-loan-agreements",
+      "documentName": "Credit Agreement — Salesforce Inc. Revolving Credit Facility & Term Loan A",
+      "shortName": "Credit Agreement",
+      "page": 23,
+      "section": "Section 1.01 — Defined Terms — Consolidated Secured Leverage Ratio",
+      "exactQuote": "\"Consolidated Secured Leverage Ratio\" means, as of any date of determination, the ratio of (a) Consolidated Secured Funded Debt as of such date to (b) Consolidated EBITDA for the Test Period ending on or most recently prior to such date. Secured Funded Debt shall include only Indebtedness secured by Liens on the Collateral.",
+      "label": "[Credit Agreement, p.23]"
+    }
+  ],
+  "calculations": [
+    {
+      "label": "Total Leverage Ratio — Illustrative Calculation (Q4 FY2026)",
+      "formula": "Total Funded Debt / LTM Consolidated EBITDA",
+      "inputs": {
+        "Revolving Credit Facility Drawn": 400000000,
+        "Term Loan A Outstanding": 475000000,
+        "Senior Notes Outstanding": 2750000000,
+        "Capital Lease Obligations (>$25M threshold)": 85000000,
+        "Total Funded Debt": 3710000000,
+        "LTM Consolidated EBITDA (Adjusted)": 1285000000
+      },
+      "result": "2.89x (vs. 4.00x covenant maximum)",
+      "methodology": "Step 1: Sum all Consolidated Total Funded Debt components — Revolver draws ($400M) + Term Loan A ($475M) + Senior Notes ($2,750M) + Capital Leases above $25M threshold ($85M) = $3,710M. Step 2: Use LTM Consolidated EBITDA of $1,285M as calculated per covenant definition (including permitted addbacks). Step 3: Divide Total Funded Debt by EBITDA = $3,710M / $1,285M = 2.89x. Result is below the 4.00x maximum covenant threshold."
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "cr-def-1",
+      "excerpt": "The Borrower shall not permit (a) the Consolidated Total Leverage Ratio as of the last day of any fiscal quarter to exceed 4.00 to 1.00 (stepping down to 3.75 to 1.00 commencing with the fiscal quarter ending March 31, 2027 and further stepping down to 3.50 to 1.00 commencing with the fiscal quarter ending September 30, 2027), (b) the Consolidated Interest Coverage Ratio for any period of four consecutive fiscal quarters ending on the last day of any fiscal quarter to be less than 3.00 to 1.00, (c) Minimum Liquidity at any time to be less than $500,000,000, or (d) the Consolidated Secured Leverage Ratio as of the last day of any fiscal quarter to exceed 2.50 to 1.00.",
+      "context": "This is the master financial covenant section that establishes all four maintenance tests. The step-down on leverage is a key feature — the company must deleverage over the next 18 months, tightening the maximum from 4.00x to 3.50x, which increases breach risk as the facility matures."
+    },
+    {
+      "citationId": "cr-def-2",
+      "excerpt": "\"Consolidated Total Funded Debt\" means, as of any date of determination, the aggregate principal amount of all Indebtedness of the Borrower and the Restricted Subsidiaries outstanding on such date, including (i) the aggregate principal amount of Loans outstanding, (ii) the aggregate undrawn amount of all Letters of Credit in excess of $10,000,000, (iii) the outstanding principal amount of any Senior Notes, (iv) Capital Lease Obligations in excess of $25,000,000, and (v) Guarantee Obligations in respect of Indebtedness of the type described in clauses (i) through (iv), but excluding (x) operating lease liabilities, (y) pension and OPEB obligations, and (z) Indebtedness of Unrestricted Subsidiaries.",
+      "context": "The debt definition is critical for determining covenant compliance. The exclusion of operating lease liabilities and the $25M capital lease threshold provide meaningful carve-outs that reduce the reported leverage ratio. Analysts should note the treatment of Letters of Credit — only amounts exceeding $10M are counted."
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "All covenant definitions are explicitly stated in the credit agreement with precise calculation methodologies. The terms are unambiguous and directly quoted from the governing documents.",
+  "assumptions": [
+    "Covenant definitions reflect the most recent amendment (Third Amendment, dated September 2025) and supersede any prior versions",
+    "The leverage step-down schedule has not been modified by any subsequent waiver or amendment",
+    "All figures used in the illustrative calculation are based on the most recent compliance certificate (Q4 FY2026)"
+  ],
+  "relatedQuestions": [
+    "How much covenant headroom does Salesforce have on each financial covenant?",
+    "What EBITDA adjustments and addbacks are permitted under the credit agreement?",
+    "What happens if Salesforce breaches one of these financial covenants?"
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "debt-maturities",
+  "matchKeywords": ["debt maturities", "maturities come due", "when do", "maturity wall", "maturity schedule", "debt maturity", "when does debt"],
+  "matchThreshold": 0.25,
+  "summary": "Meridian Healthcare has **$1,850M in total committed debt** with a **weighted average maturity of 3.1 years**. The key risk is a **2027 maturity wall** where **$1,350M (73%)** comes due — $600M Term Loan A and $750M Revolving Facility both mature in **March 2027**. The remaining $500M Term Loan B matures in **March 2029**. No near-term maturities exist before 2027, but proactive refinancing should begin by mid-2025.",
+  "detailedAnalysis": "## Debt Maturity Profile\n\n| Tranche | Original Amount | Outstanding | Maturity Date | Years to Maturity |\n|---------|----------------|-------------|--------------|-------------------|\n| Term Loan A | $750M | $600M | March 15, 2027 | 2.5 years |\n| Term Loan B | $500M | $500M | March 15, 2029 | 4.5 years |\n| Revolving Facility | $750M | $125M drawn | March 15, 2027 | 2.5 years |\n| **Total** | **$2,000M** | **$1,225M outstanding** | | |\n\n{{cit:cit-mat-1}}\n\n## Maturity Wall Visualization\n\n| Year | Maturing Amount ($M) | % of Total | Cumulative % |\n|------|---------------------|------------|-------------|\n| 2024 | $0 | 0% | 0% |\n| 2025 | $0 | 0% | 0% |\n| 2026 | $0 | 0% | 0% |\n| **2027** | **$1,350M** | **73%** | **73%** |\n| 2028 | $0 | 0% | 73% |\n| **2029** | **$500M** | **27%** | **100%** |\n\nThe concentration of maturities in 2027 creates significant **refinancing risk** that requires proactive management {{cit:cit-mat-2}}.\n\n## Amortization Schedule\n\nTerm Loan A has mandatory quarterly amortization:\n\n| Period | Quarterly Payment ($M) | Annual Total ($M) | Remaining Balance ($M) |\n|--------|----------------------|-------------------|----------------------|\n| FY 2024 (current) | $13.75 | $55 | $600 |\n| FY 2025 | $13.75 | $55 | $545 |\n| FY 2026 | $13.75 | $55 | $490 |\n| FY 2027 (to maturity) | $13.75 | $41 (3 quarters) | $449 at maturity |\n\nTerm Loan B is **bullet maturity** with no scheduled amortization prior to March 2029 {{cit:cit-mat-3}}.\n\n## Refinancing Risk Assessment\n\n### 2027 Maturity Wall\n\nAt current amortization pace, **~$1,199M** will need to be refinanced or repaid in March 2027:\n- Term Loan A remaining: ~$449M\n- Revolving Facility commitment: $750M (needs renewal)\n- **Total 2027 refinancing need: ~$1,199M**\n\n### Key Considerations\n\n1. **Market access**: At 2.85x leverage, the company should have access to investment-grade-adjacent credit markets {{cit:cit-mat-4}}\n2. **Interest rate risk**: If refinanced at current rates (SOFR + 200-275bps), annual interest burden remains similar. A 100bps spread widening would add ~$12M in annual interest\n3. **Timing**: Market practice suggests refinancing 12-18 months ahead of maturity. The window opens in **September 2025**\n4. **Revolver renewal**: Typically refinanced concurrently with term debt. May see commitment reduction if credit markets tighten\n\n## Call / Prepayment Provisions\n\n| Tranche | Prepayment Premium | Call Protection |\n|---------|-------------------|----------------|\n| Term Loan A | None (par callable) | None |\n| Term Loan B | 1% if repriced within 6 months | Soft call only |\n| Revolver | None | N/A |\n\nBoth term loans are **voluntarily prepayable at par** (subject to TLB soft call), giving management flexibility to opportunistically reduce debt ahead of maturity {{cit:cit-mat-5}}.\n\n## Management Commentary on Maturities\n\nCFO stated during the Q3 call: \"We are well aware of our 2027 maturity profile and have begun preliminary discussions with our banking group regarding refinancing options. Our target is to complete a refinancing transaction by mid-2026, well ahead of maturity\" {{cit:cit-mat-6}}.\n\n## Credit Impact\n\nThe maturity wall is the **single largest credit risk** for this issuer over the next 3 years. Rating agencies have flagged this as a monitoring item. A clean refinancing at or below current spreads would be a positive catalyst. Conversely, any delay or deterioration in credit metrics ahead of refinancing would be a negative signal.",
+  "citations": [
+    {
+      "id": "cit-mat-1",
+      "documentId": "doc-credit",
+      "documentName": "Senior Secured Credit Agreement",
+      "shortName": "Credit Agreement",
+      "page": 59,
+      "section": "Debt Maturity Schedule",
+      "exactQuote": "Term Loan A: $600M maturing March 15, 2027. Term Loan B: $500M maturing March 15, 2029. Revolving Credit Facility: $750M commitment maturing March 15, 2027.",
+      "label": "[Credit Agreement, p.59]"
+    },
+    {
+      "id": "cit-mat-2",
+      "documentId": "doc-10k",
+      "documentName": "10-K FY2024",
+      "shortName": "10-K",
+      "page": 19,
+      "section": "Risk Factors",
+      "exactQuote": "A significant portion of our indebtedness matures in 2027, and our ability to refinance this debt will depend on market conditions and our financial performance at that time.",
+      "label": "[10-K, p.19]"
+    },
+    {
+      "id": "cit-mat-3",
+      "documentId": "doc-credit",
+      "documentName": "Senior Secured Credit Agreement",
+      "shortName": "Credit Agreement",
+      "page": 61,
+      "section": "Amortization",
+      "exactQuote": "Term Loan A shall amortize in equal quarterly installments of $13.75 million. Term Loan B shall have no scheduled amortization and is payable in full at maturity.",
+      "label": "[Credit Agreement, p.61]"
+    },
+    {
+      "id": "cit-mat-4",
+      "documentId": "doc-10k",
+      "documentName": "10-K FY2024",
+      "shortName": "10-K",
+      "page": 40,
+      "section": "MD&A - Capital Resources",
+      "exactQuote": "The company maintains investment-grade-adjacent credit metrics and has historically maintained strong relationships with its banking group of 12 lenders.",
+      "label": "[10-K, p.40]"
+    },
+    {
+      "id": "cit-mat-5",
+      "documentId": "doc-credit",
+      "documentName": "Senior Secured Credit Agreement",
+      "shortName": "Credit Agreement",
+      "page": 65,
+      "section": "Prepayment",
+      "exactQuote": "The Borrower may voluntarily prepay the Term Loans at par at any time without premium or penalty, provided that any repricing of Term Loan B within six months of the closing date shall be subject to a 1% premium.",
+      "label": "[Credit Agreement, p.65]"
+    },
+    {
+      "id": "cit-mat-6",
+      "documentId": "doc-earnings",
+      "documentName": "Q3 2024 Earnings Transcript",
+      "shortName": "Earnings Call",
+      "page": 14,
+      "section": "CFO Prepared Remarks",
+      "exactQuote": "We are well aware of our 2027 maturity profile and have begun preliminary discussions with our banking group regarding refinancing options. Our target is to complete a refinancing transaction by mid-2026.",
+      "label": "[Earnings Call, p.14]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "Weighted Average Maturity",
+      "steps": "- TLA: $600M × 2.5 years = $1,500\n- TLB: $500M × 4.5 years = $2,250\n- Revolver: $125M × 2.5 years = $313\n- Total = ($1,500 + $2,250 + $313) / $1,225M",
+      "result": "**Weighted Average Maturity = 3.3 years**"
+    },
+    {
+      "title": "2027 Refinancing Need (After Amortization)",
+      "steps": "- TLA current: $600M\n- Less amortization through 3/2027: ~$151M (11 quarters × $13.75M)\n- TLA at maturity: ~$449M\n- Revolver commitment: $750M\n- Total 2027 need: $449M + $750M",
+      "result": "**~$1,199M total refinancing need in March 2027**"
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "cit-mat-1",
+      "text": "Term Loan A: $600M maturing March 15, 2027. Term Loan B: $500M maturing March 15, 2029. Revolving Credit Facility: $750M commitment maturing March 15, 2027.",
+      "context": "The complete maturity schedule from the credit agreement — the foundational data point for maturity analysis."
+    },
+    {
+      "citationId": "cit-mat-6",
+      "text": "We are well aware of our 2027 maturity profile and have begun preliminary discussions with our banking group.",
+      "context": "Management's acknowledgment of the maturity wall and their refinancing timeline — a positive signal for credit investors."
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "Maturity dates and amounts are sourced directly from the executed credit agreement. Amortization schedule is contractually defined. Management commentary on refinancing plans is from the most recent earnings call.",
+  "assumptions": [
+    "No voluntary prepayments are assumed beyond mandatory amortization",
+    "Revolver drawn amount of $125M may fluctuate; commitment of $750M is the refinancing need",
+    "Refinancing spreads assumed at current market levels for illustrative purposes",
+    "No amendment or extension has been executed since the original credit agreement"
+  ],
+  "relatedQuestions": [
+    "What refinancing options are available for the 2027 maturities?",
+    "How would a bond issuance to take out the term loans impact the credit profile?",
+    "What are the current market spreads for comparable credits?",
+    "Does the credit agreement permit incremental term loan facilities?"
+  ]
+}

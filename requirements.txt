@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+sqlalchemy
+databricks-sql-connector
+databricks-sqlalchemy
+databricks-sdk
+httpx
+langchain-core
+langchain-openai
+langchain-community
+databricks-langchain
+langgraph
+pyyaml
+jinja2

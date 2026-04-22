@@ -1,0 +1,105 @@
+{
+  "id": "cr-cf-free-cash-flow",
+  "matchKeywords": ["free cash flow", "fcf", "after capex", "capital expenditures", "cash after investments"],
+  "matchThreshold": 0.3,
+  "summary": "Salesforce Inc. generated **$1,478M in free cash flow in FY2025**, representing an **FCF margin of 21.4%** on $6.91B of total revenue. The **FCF-to-Total-Debt ratio of 0.37x** indicates the company could theoretically retire all outstanding debt in approximately 2.7 years from free cash flow alone. Capital expenditures of $412M are split approximately **60% maintenance / 40% growth**, with the maintenance component well-covered by depreciation.",
+  "detailedAnalysis": "## Free Cash Flow Analysis\n\nFree cash flow — operating cash flow less capital expenditures — represents the cash available for debt repayment, shareholder returns, and strategic investments. This is a critical metric for credit assessment as it measures true discretionary cash generation.\n\n### FCF Calculation and Trend\n\n| Component ($M) | FY2023 | FY2024 | FY2025 |\n|---------------|--------|--------|--------|\n| Operating Cash Flow | $1,420 | $1,652 | $1,890 |\n| Less: Capital Expenditures | ($325) | ($378) | ($412) |\n| **Free Cash Flow** | **$1,095** | **$1,274** | **$1,478** |\n| FCF Margin | 18.9% | 20.1% | 21.4% |\n| FCF Growth | — | 16.3% | 16.0% |\n\nFCF has grown at a compound annual rate of 16.2% over the three-year period, outpacing revenue growth of 12.8% due to improving operating leverage {{cit:cr-fcf-trend}}.\n\n### Capital Expenditure Breakdown\n\nUnderstanding the split between maintenance and growth capex is essential for assessing sustainable FCF:\n\n| Category ($M) | FY2023 | FY2024 | FY2025 | % of Total (FY2025) |\n|--------------|--------|--------|--------|---------------------|\n| Data Center Infrastructure | $142 | $168 | $192 | 46.6% |\n| Leasehold Improvements | $58 | $52 | $38 | 9.2% |\n| IT Equipment & Software | $85 | $98 | $112 | 27.2% |\n| Capitalized Internal-Use Software | $40 | $60 | $70 | 17.0% |\n| **Total Capex** | **$325** | **$378** | **$412** | **100%** |\n\nManagement estimates that approximately $247M (60%) of FY2025 capex is maintenance-related, with $165M (40%) supporting growth initiatives {{cit:cr-fcf-capex-split}}. Depreciation of $268M in FY2025 exceeds maintenance capex, suggesting the current spending level sustains the existing asset base.\n\n### Maintenance vs. Growth FCF\n\n| Metric ($M) | FY2025 |\n|-------------|--------|\n| OCF | $1,890 |\n| Less: Maintenance Capex | ($247) |\n| **Maintenance FCF** | **$1,643** |\n| Less: Growth Capex | ($165) |\n| **Total FCF** | **$1,478** |\n\nMaintenance FCF of $1,643M represents the cash flow available if growth spending were curtailed — relevant for downside credit scenarios where the company could reduce growth capex to preserve debt service capacity {{cit:cr-fcf-maintenance-fcf}}.\n\n## FCF-to-Debt Ratio\n\n| Period | FCF ($M) | Total Debt ($M) | FCF/Debt | Implied Payback |\n|--------|----------|-----------------|----------|----------------|\n| FY2023 | $1,095 | $4,250 | 0.26x | 3.9 years |\n| FY2024 | $1,274 | $4,100 | 0.31x | 3.2 years |\n| FY2025 | $1,478 | $3,950 | 0.37x | 2.7 years |\n\nThe improving FCF-to-Debt ratio reflects both growing FCF and declining gross debt {{cit:cr-fcf-debt-ratio}}. An implied debt payback period of 2.7 years is well within acceptable ranges for investment-grade technology credits (typically 3-5 years).\n\n## FCF Allocation\n\nFY2025 FCF of $1,478M was allocated as follows:\n\n| Use ($M) | Amount | % of FCF |\n|----------|--------|----------|\n| Debt Repayment | $150 | 10.1% |\n| Share Repurchases | $850 | 57.5% |\n| Dividends | $0 | 0.0% |\n| Cash Balance Increase | $478 | 32.3% |\n\nThe substantial share repurchase program ($850M) demonstrates that FCF is more than sufficient for debt obligations, though from a credit perspective, the repurchase program represents a discretionary use of cash that could be redirected to debt service if needed {{cit:cr-fcf-allocation}}.",
+  "citations": [
+    {
+      "id": "cr-fcf-trend",
+      "documentId": "cr-doc-audited-cash-flow",
+      "documentName": "Audited Cash Flow Statements (FY2023–FY2025)",
+      "shortName": "Audited CF",
+      "page": 3,
+      "section": "Consolidated Statements of Cash Flows",
+      "exactQuote": "Capital expenditures totaled $412 million in FY2025, $378 million in FY2024, and $325 million in FY2023. Free cash flow, defined as operating cash flow less capital expenditures, was $1,478 million, $1,274 million, and $1,095 million for the respective periods.",
+      "label": "[Audited CF, p.3]"
+    },
+    {
+      "id": "cr-fcf-capex-split",
+      "documentId": "cr-doc-budget-plan",
+      "documentName": "Budget Plan — Expected Cash Generation",
+      "shortName": "Budget Plan",
+      "page": 8,
+      "section": "Capital Expenditure Plan",
+      "exactQuote": "Management estimates that approximately 60% of planned capital expenditures ($247 million) are maintenance-related, required to sustain current operations and infrastructure. The remaining 40% ($165 million) supports growth initiatives, primarily data center expansion to support AI workload demand and new product development infrastructure.",
+      "label": "[Budget Plan, p.8]"
+    },
+    {
+      "id": "cr-fcf-maintenance-fcf",
+      "documentId": "cr-doc-cash-flow-projections",
+      "documentName": "Detailed Cash Flow Projections",
+      "shortName": "CF Projections",
+      "page": 6,
+      "section": "Maintenance Free Cash Flow Analysis",
+      "exactQuote": "Under the downside scenario, growth capital expenditures could be reduced by up to 75% ($124 million savings) without impacting the Company's ability to service existing customers or maintain current infrastructure. This would increase maintenance FCF to approximately $1,602 million.",
+      "label": "[CF Projections, p.6]"
+    },
+    {
+      "id": "cr-fcf-debt-ratio",
+      "documentId": "cr-doc-audited-cash-flow",
+      "documentName": "Audited Cash Flow Statements (FY2023–FY2025)",
+      "shortName": "Audited CF",
+      "page": 14,
+      "section": "Leverage and Coverage Metrics",
+      "exactQuote": "Total outstanding debt declined from $4,250 million at January 31, 2023, to $3,950 million at January 31, 2025, reflecting $300 million in net debt reduction funded by free cash flow. The ratio of free cash flow to total debt improved from 0.26x to 0.37x over the same period.",
+      "label": "[Audited CF, p.14]"
+    },
+    {
+      "id": "cr-fcf-allocation",
+      "documentId": "cr-doc-audited-cash-flow",
+      "documentName": "Audited Cash Flow Statements (FY2023–FY2025)",
+      "shortName": "Audited CF",
+      "page": 15,
+      "section": "Cash Flow Allocation and Capital Returns",
+      "exactQuote": "During FY2025, the Company repurchased approximately 3.2 million shares of common stock for $850 million under its existing share repurchase authorization. The Board of Directors has authorized an additional $2.0 billion for share repurchases through FY2027.",
+      "label": "[Audited CF, p.15]"
+    }
+  ],
+  "calculations": [
+    {
+      "label": "Free Cash Flow — FY2025",
+      "formula": "Operating Cash Flow - Capital Expenditures",
+      "inputs": {
+        "Operating Cash Flow ($M)": 1890,
+        "Capital Expenditures ($M)": 412
+      },
+      "result": "$1,478M (FCF Margin: 21.4%)",
+      "methodology": "Step 1: Take FY2025 operating cash flow of $1,890M from audited cash flow statement. Step 2: Subtract total capital expenditures (purchases of property, equipment, and capitalized software) of $412M. Step 3: FCF = $1,890M - $412M = $1,478M. Step 4: Calculate FCF margin: $1,478M / $6,910M total revenue = 21.4%. An FCF margin above 20% is considered strong for enterprise software companies and indicates efficient cash conversion of revenue."
+    },
+    {
+      "label": "FCF-to-Total-Debt Ratio — FY2025",
+      "formula": "Free Cash Flow / Total Debt",
+      "inputs": {
+        "Free Cash Flow ($M)": 1478,
+        "Total Debt ($M)": 3950
+      },
+      "result": "0.37x (Implied payback: 2.7 years)",
+      "methodology": "Step 1: Take FY2025 FCF of $1,478M. Step 2: Take total debt of $3,950M (face value of all outstanding borrowings as of January 31, 2025). Step 3: Divide: $1,478M / $3,950M = 0.37x. Step 4: Calculate implied payback period: 1 / 0.37x = 2.7 years. This assumes all FCF is directed to debt repayment, which overstates actual payback capacity given other cash uses. However, it provides a useful benchmark — ratios above 0.25x are generally favorable for investment-grade credits."
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "cr-fcf-trend",
+      "excerpt": "Capital expenditures totaled $412 million in FY2025, $378 million in FY2024, and $325 million in FY2023. Free cash flow, defined as operating cash flow less capital expenditures, was $1,478 million, $1,274 million, and $1,095 million for the respective periods. The increase in capital expenditures reflects ongoing investment in data center infrastructure and internal technology platforms.",
+      "context": "The consistent growth in FCF alongside increasing capex demonstrates that the company is investing for growth while simultaneously generating expanding cash returns — a hallmark of a high-quality credit."
+    },
+    {
+      "citationId": "cr-fcf-capex-split",
+      "excerpt": "Management estimates that approximately 60% of planned capital expenditures ($247 million) are maintenance-related, required to sustain current operations and infrastructure. The remaining 40% ($165 million) supports growth initiatives, primarily data center expansion to support AI workload demand and new product development infrastructure. In a downside scenario, growth capex could be deferred without impacting service delivery.",
+      "context": "The maintenance vs. growth capex split is critical for credit analysis — it reveals that $165M of annual capex is discretionary and could be curtailed to protect debt service in a stress scenario, providing an additional cash flow buffer."
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "FCF is calculated directly from audited cash flow statements using standard methodology. The maintenance/growth capex split is based on management estimates, which introduces some subjectivity, but the overall FCF figures are fully audited.",
+  "assumptions": [
+    "Free cash flow is defined as operating cash flow minus capital expenditures (purchases of property and equipment plus capitalized internal-use software); it excludes acquisitions and other investing activities.",
+    "The maintenance vs. growth capex split is based on management's internal classification and has not been independently verified by auditors.",
+    "FCF-to-Debt ratio uses face value of debt rather than market value; for investment-grade debt trading near par, the difference is immaterial."
+  ],
+  "relatedQuestions": [
+    "What is the debt service coverage ratio including both principal and interest?",
+    "How do projected cash flows support covenant compliance going forward?",
+    "Are there any negative trends in the components of operating cash flow?"
+  ]
+}

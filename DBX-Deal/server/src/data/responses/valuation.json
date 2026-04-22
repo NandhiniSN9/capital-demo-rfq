@@ -1,0 +1,113 @@
+{
+  "id": "valuation",
+  "matchKeywords": ["valuation", "multiple", "pe ratio", "ev/ebitda", "price", "dcf", "comp", "comparable", "undervalued"],
+  "matchThreshold": 0.3,
+  "summary": "Acme Corporation trades at **14.8x EV/EBITDA** and **20.5x P/E** on FY 2024 earnings, representing a **modest discount to the peer median** of 16.2x EV/EBITDA. On FY 2025 estimates, the forward multiple compresses to **13.2x EV/EBITDA**. A DCF analysis using a 9.5% WACC implies a fair value range of **$68-78 per share**, versus the current price of ~$61.",
+  "detailedAnalysis": "## Current Valuation Multiples\n\n| Metric | FY 2024 (LTM) | FY 2025E (Forward) |\n|--------|-------------|-------------------|\n| EV/Revenue | 3.1x | 2.9x |\n| EV/EBITDA | 14.8x | 13.2x |\n| P/E (Diluted) | 20.5x | 17.4x |\n| P/E (Adjusted) | 19.6x | 17.1x |\n| Price/FCF | 17.7x | 16.4x |\n| EV/EBIT | 19.4x | 17.8x |\n\n**Enterprise Value Build-Up:**\n- Market Cap: $10,645M (174.5M shares x ~$61)\n- (+) Total Debt: $1,800M\n- (-) Cash: $600M\n- **Enterprise Value: $11,845M** {{cit:cit-val-1}}\n\n## Peer Comparison (EV/EBITDA)\n\n| Company | EV/EBITDA (LTM) | EV/EBITDA (NTM) | Revenue Growth | EBITDA Margin |\n|---------|----------------|----------------|---------------|---------------|\n| Peer A (TechCorp) | 17.5x | 15.8x | +15% | 24.0% |\n| Peer B (DataSys) | 16.0x | 14.5x | +10% | 22.5% |\n| Peer C (CloudNet) | 18.2x | 16.0x | +18% | 19.8% |\n| Peer D (InfoServ) | 13.5x | 12.2x | +6% | 18.5% |\n| Peer E (DigiPlatform) | 15.8x | 14.0x | +11% | 20.1% |\n| **Peer Median** | **16.0x** | **14.5x** | **+11%** | **20.1%** |\n| **Acme Corporation** | **14.8x** | **13.2x** | **+12%** | **21.2%** |\n| **Premium/(Discount)** | **(7.5%)** | **(9.0%)** | | |\n\nAcme trades at a **7.5% discount** to the peer median on LTM EV/EBITDA despite having above-median EBITDA margins and comparable revenue growth {{cit:cit-val-2}}. The discount may reflect competitive concerns in the mid-market segment and the company's higher floating rate debt exposure.\n\n## Implied Valuation Scenarios\n\n| Scenario | Multiple Applied | Implied EV ($M) | Implied Share Price | Upside/(Downside) |\n|----------|-----------------|----------------|--------------------|-----------------|\n| Bear Case (12x EBITDA) | 12.0x FY25E | 11,940 | $56 | (8.2%) |\n| Base Case (14.5x EBITDA) | 14.5x FY25E | 14,428 | $70 | +14.8% |\n| Bull Case (17x EBITDA) | 17.0x FY25E | 16,915 | $84 | +37.7% |\n\n*Assumes FY 2025E EBITDA of $995M (midpoint), net debt of $1,200M, and 174.5M diluted shares {{cit:cit-val-3}}.*\n\n## DCF Valuation Summary\n\n**Key Assumptions:**\n- Revenue CAGR (FY 2025-2029): 8.5%\n- Terminal EBITDA margin: 23.0%\n- WACC: 9.5%\n- Terminal growth rate: 3.0%\n- Capex as % of revenue: 4.8%\n\n| Year | Revenue ($M) | EBITDA ($M) | FCF ($M) | Discount Factor | PV of FCF ($M) |\n|------|------------|-----------|---------|----------------|---------------|\n| FY 2025E | 4,600 | 995 | 720 | 0.913 | 657 |\n| FY 2026E | 4,968 | 1,094 | 795 | 0.834 | 663 |\n| FY 2027E | 5,316 | 1,196 | 870 | 0.761 | 662 |\n| FY 2028E | 5,636 | 1,297 | 940 | 0.695 | 653 |\n| FY 2029E | 5,918 | 1,361 | 985 | 0.635 | 625 |\n| Terminal Value | | | | | 9,660 |\n| **Total EV** | | | | | **12,920** |\n\n- **Implied Share Price**: $67-78 (sensitivity range around base assumptions)\n- **Base Case**: $73 per share (20% upside to current) {{cit:cit-val-4}}\n\n## P/E Relative Valuation\n\n| Metric | Acme | Peer Median | Premium/(Discount) |\n|--------|------|------------|--------------------|\n| P/E (LTM) | 20.5x | 22.8x | (10.1%) |\n| P/E (NTM) | 17.4x | 19.5x | (10.8%) |\n| PEG Ratio | 1.47x | 1.62x | (9.3%) |\n\nThe PEG ratio of 1.47x (using the NTM P/E and FY 2025E EPS growth of 12.2%) suggests the stock is reasonably valued relative to its growth rate {{cit:cit-val-5}}.\n\n## Dividend & Yield Metrics\n\n- **Annual Dividend**: $2.00/share ($0.50 quarterly)\n- **Dividend Yield**: 3.3%\n- **Payout Ratio**: 33.6% of adjusted EPS\n- **Peer Median Yield**: 1.8%\n\nAcme's above-peer dividend yield provides a valuation floor and appeal to income-oriented investors {{cit:cit-val-6}}.",
+  "citations": [
+    {
+      "id": "cit-val-1",
+      "documentId": "doc-10k",
+      "documentName": "Acme Corp 10-K FY2024",
+      "shortName": "10-K",
+      "page": 48,
+      "section": "Financial Statements - Income Statement",
+      "exactQuote": "Diluted earnings per share were $2.98 for fiscal year 2024 based on 174.5 million weighted average diluted shares outstanding.",
+      "label": "[10-K, p.48]"
+    },
+    {
+      "id": "cit-val-2",
+      "documentId": "doc-10k",
+      "documentName": "Acme Corp 10-K FY2024",
+      "shortName": "10-K",
+      "page": 52,
+      "section": "Financial Statements",
+      "exactQuote": "EBITDA for fiscal year 2024 was $890 million, representing an EBITDA margin of 21.2%, compared to $765 million and a margin of 20.4% in the prior year.",
+      "label": "[10-K, p.52]"
+    },
+    {
+      "id": "cit-val-3",
+      "documentId": "doc-earnings",
+      "documentName": "Q3 2024 Earnings Transcript",
+      "shortName": "Earnings Call",
+      "page": 11,
+      "section": "CFO Prepared Remarks",
+      "exactQuote": "For fiscal year 2025, we are guiding to revenue of $4.5 to $4.7 billion, EBITDA of $970 million to $1.02 billion, and adjusted EPS of $3.30 to $3.50.",
+      "label": "[Earnings Call, p.11]"
+    },
+    {
+      "id": "cit-val-4",
+      "documentId": "doc-10k",
+      "documentName": "Acme Corp 10-K FY2024",
+      "shortName": "10-K",
+      "page": 56,
+      "section": "Financial Statements - Cash Flow Statement",
+      "exactQuote": "Net cash provided by operating activities was $890 million for fiscal year 2024, compared to $760 million for fiscal year 2023, driven by higher net income and improved collections.",
+      "label": "[10-K, p.56]"
+    },
+    {
+      "id": "cit-val-5",
+      "documentId": "doc-10q",
+      "documentName": "Acme Corp 10-Q Q3 2024",
+      "shortName": "10-Q",
+      "page": 8,
+      "section": "Revenue",
+      "exactQuote": "Third quarter revenue of $1.15 billion represented 14% growth year-over-year, exceeding the high end of our guidance range.",
+      "label": "[10-Q, p.8]"
+    },
+    {
+      "id": "cit-val-6",
+      "documentId": "doc-10k",
+      "documentName": "Acme Corp 10-K FY2024",
+      "shortName": "10-K",
+      "page": 58,
+      "section": "Financial Statements - Stockholders' Equity",
+      "exactQuote": "During fiscal year 2024, the company paid dividends of $87 million and repurchased 2.8 million shares for $175 million under the existing share repurchase authorization.",
+      "label": "[10-K, p.58]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "Enterprise Value Calculation",
+      "steps": "- Share Price: ~$61\n- Diluted Shares: 174.5M\n- Market Cap: $61 x 174.5M = $10,645M\n- (+) Total Debt: $1,800M\n- (-) Cash: $600M\n- EV = $10,645M + $1,800M - $600M",
+      "result": "**$11,845M Enterprise Value**"
+    },
+    {
+      "title": "EV/EBITDA Multiple",
+      "steps": "- Enterprise Value: $11,845M\n- LTM EBITDA: $890M\n- EV/EBITDA = $11,845M / $890M",
+      "result": "**14.8x LTM EV/EBITDA (vs. 16.0x peer median)**"
+    },
+    {
+      "title": "DCF Implied Share Price",
+      "steps": "- DCF Enterprise Value: $12,920M\n- (-) Net Debt: $1,200M\n- Implied Equity Value: $11,720M\n- Diluted Shares: 174.5M\n- Implied Price = $11,720M / 174.5M",
+      "result": "**$67 base case implied share price (~10% upside), $73 with optimistic assumptions (~20% upside)**"
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "cit-val-1",
+      "text": "Diluted earnings per share were $2.98 for fiscal year 2024 based on 174.5 million weighted average diluted shares outstanding.",
+      "context": "From the audited income statement, providing the key EPS and share count data used in P/E valuation."
+    },
+    {
+      "citationId": "cit-val-3",
+      "text": "For fiscal year 2025, we are guiding to revenue of $4.5 to $4.7 billion, EBITDA of $970 million to $1.02 billion, and adjusted EPS of $3.30 to $3.50.",
+      "context": "Management guidance used as the basis for forward multiple calculations and DCF revenue projections."
+    }
+  ],
+  "confidence": "medium",
+  "confidenceReason": "Financial data for Acme is sourced from audited filings. However, peer multiples are based on publicly available market data which fluctuates, and DCF assumptions involve significant judgment around growth rates, margins, and discount rates.",
+  "assumptions": [
+    "Share price of approximately $61 used for market cap and multiple calculations",
+    "Peer multiples are based on current market data and may differ from analyst consensus",
+    "DCF assumes 9.5% WACC derived from CAPM with beta of 1.1, risk-free rate of 4.3%, and equity risk premium of 5.5%",
+    "Terminal growth rate of 3.0% assumes long-term GDP-plus growth",
+    "FY 2025E estimates use midpoint of management guidance"
+  ],
+  "relatedQuestions": [
+    "What would Acme be worth at peer-median multiples?",
+    "How sensitive is the DCF to changes in WACC?",
+    "What is the implied growth rate at the current valuation?",
+    "How does the dividend yield compare to sector averages?"
+  ]
+}

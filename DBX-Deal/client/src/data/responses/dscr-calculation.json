@@ -1,0 +1,107 @@
+{
+  "id": "dscr-calculation",
+  "matchKeywords": ["debt service coverage", "dscr", "calculate debt service", "debt service ratio", "calculate dscr"],
+  "matchThreshold": 0.25,
+  "summary": "Meridian Healthcare's **Debt Service Coverage Ratio (DSCR) is 2.42x** for LTM Q3 2024, indicating the company generates **$2.42 of cash flow for every $1 of debt service**. This provides a comfortable cushion above the typical minimum threshold of 1.20-1.50x. However, the DSCR declines to **1.95x** in the 2027 maturity wall scenario when Term Loan A and the revolver come due simultaneously.",
+  "detailedAnalysis": "## DSCR Calculation\n\n### Components\n\n| Component | LTM Amount ($M) | Source |\n|-----------|-----------------|--------|\n| Net Operating Income / EBITDA | $430 | 10-K, MD&A |\n| Less: Cash Taxes Paid | ($62) | 10-K, Cash Flow Statement |\n| Less: Maintenance Capex | ($45) | 10-K, Cash Flow Statement |\n| **Cash Available for Debt Service** | **$323** | Calculated |\n| | | |\n| Scheduled Principal Payments | $55 | Credit Agreement, Amort. Schedule |\n| Interest Expense (Cash) | $78 | 10-K, Cash Flow Statement |\n| **Total Debt Service** | **$133** | Calculated |\n| | | |\n| **DSCR** | **2.42x** | $323M / $133M |\n\n{{cit:cit-dscr-1}}\n\n## Interest Expense Breakdown\n\n| Debt Tranche | Balance ($M) | Rate | Annual Interest ($M) |\n|-------------|-------------|------|---------------------|\n| Term Loan A | $600 | SOFR + 200bps (7.35%) | $44 |\n| Term Loan B | $500 | SOFR + 275bps (8.10%) | $41 |\n| Revolver (drawn) | $125 | SOFR + 200bps (7.35%) | $9 |\n| Less: Interest Rate Swap benefit | — | Fixed 4.50% on $400M | ($16) |\n| **Net Cash Interest** | | | **$78** |\n\n{{cit:cit-dscr-2}}\n\n## DSCR Trend\n\n| Period | Cash for Debt Service ($M) | Total Debt Service ($M) | DSCR |\n|--------|---------------------------|------------------------|------|\n| FY 2022 | $265 | $148 | 1.79x |\n| FY 2023 | $290 | $140 | 2.07x |\n| Q1 2024 LTM | $300 | $138 | 2.17x |\n| Q2 2024 LTM | $312 | $135 | 2.31x |\n| Q3 2024 LTM | $323 | $133 | 2.42x |\n\nThe improving trend reflects both EBITDA growth and declining interest burden from debt paydown and swap benefits {{cit:cit-dscr-3}}.\n\n## Alternative DSCR Methodologies\n\n| Method | Numerator | Denominator | DSCR |\n|--------|-----------|-------------|------|\n| **Standard (above)** | EBITDA - Taxes - Maint Capex | P&I | **2.42x** |\n| EBITDA / Total Debt Service | EBITDA only | P&I | 3.23x |\n| Free Cash Flow / Total Debt Service | FCF after all capex | P&I | 2.11x |\n| Fixed Charge Coverage (Credit Agmt) | EBITDA | Interest + Scheduled Amort | 2.00x min required {{cit:cit-dscr-4}} |\n\n## Forward DSCR Sensitivity\n\n| Scenario | FY 2025E DSCR | Key Assumption |\n|----------|--------------|----------------|\n| Base Case | 2.55x | EBITDA $440M, continued deleveraging |\n| Rate Cut (-100bps) | 2.78x | SOFR drops to 4.35% |\n| Rate Hike (+100bps) | 2.18x | SOFR rises to 6.35% |\n| EBITDA Stress (-15%) | 1.98x | Recession scenario |\n| Maturity Wall (2027) | 1.95x | TLA + revolver refinancing costs |\n\n{{cit:cit-dscr-5}}\n\n## Credit Agreement Minimum\n\nThe Interest Coverage Ratio (a related metric) has a minimum covenant of 2.00x per Section 7.11(b). The company's current Interest Coverage Ratio is **5.51x** ($430M EBITDA / $78M interest), well above the minimum {{cit:cit-dscr-6}}.\n\n## Key Takeaway\n\nThe DSCR of 2.42x is healthy and improving. The primary risk is the **2027 maturity wall** when $600M Term Loan A and $750M revolver facility mature simultaneously, which could temporarily depress the DSCR during refinancing. Proactive refinancing 12-18 months ahead would mitigate this risk.",
+  "citations": [
+    {
+      "id": "cit-dscr-1",
+      "documentId": "doc-10k",
+      "documentName": "10-K FY2024",
+      "shortName": "10-K",
+      "page": 56,
+      "section": "Cash Flow Statement",
+      "exactQuote": "Cash paid for income taxes was $62 million. Capital expenditures for maintenance and infrastructure were $45 million, with an additional $165 million for growth-related investments.",
+      "label": "[10-K, p.56]"
+    },
+    {
+      "id": "cit-dscr-2",
+      "documentId": "doc-credit",
+      "documentName": "Senior Secured Credit Agreement",
+      "shortName": "Credit Agreement",
+      "page": 62,
+      "section": "Interest and Fees",
+      "exactQuote": "Term Loan A shall bear interest at SOFR plus 200 basis points. Term Loan B shall bear interest at SOFR plus 275 basis points. The Revolving Credit Facility shall bear interest at SOFR plus 200 basis points.",
+      "label": "[Credit Agreement, p.62]"
+    },
+    {
+      "id": "cit-dscr-3",
+      "documentId": "doc-10k",
+      "documentName": "10-K FY2024",
+      "shortName": "10-K",
+      "page": 58,
+      "section": "Cash Flow Statement",
+      "exactQuote": "Cash interest paid during fiscal year 2024 was $78 million, a decrease from $88 million in fiscal year 2023, reflecting lower average debt balances and benefits from the interest rate swap program.",
+      "label": "[10-K, p.58]"
+    },
+    {
+      "id": "cit-dscr-4",
+      "documentId": "doc-credit",
+      "documentName": "Senior Secured Credit Agreement",
+      "shortName": "Credit Agreement",
+      "page": 50,
+      "section": "Financial Covenants",
+      "exactQuote": "Interest Coverage Ratio shall not be less than 2.00x, tested quarterly on a trailing four-quarter basis, calculated as Consolidated EBITDA divided by Consolidated Interest Expense.",
+      "label": "[Credit Agreement, p.50]"
+    },
+    {
+      "id": "cit-dscr-5",
+      "documentId": "doc-credit",
+      "documentName": "Senior Secured Credit Agreement",
+      "shortName": "Credit Agreement",
+      "page": 64,
+      "section": "Debt Maturity Schedule",
+      "exactQuote": "Term Loan A: $600M maturing March 2027. Term Loan B: $500M maturing March 2029. Revolving Credit Facility: $750M commitment maturing March 2027.",
+      "label": "[Credit Agreement, p.64]"
+    },
+    {
+      "id": "cit-dscr-6",
+      "documentId": "doc-10q",
+      "documentName": "10-Q Q3 2024",
+      "shortName": "10-Q",
+      "page": 16,
+      "section": "Covenant Compliance",
+      "exactQuote": "As of Q3 2024, the company was in compliance with all financial covenants. The Interest Coverage Ratio was 5.51x against a minimum requirement of 2.00x.",
+      "label": "[10-Q, p.16]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "Debt Service Coverage Ratio",
+      "steps": "- EBITDA: $430M\n- Less Cash Taxes: ($62M)\n- Less Maintenance Capex: ($45M)\n- Cash Available for Debt Service: $323M\n- Scheduled Principal: $55M\n- Cash Interest: $78M\n- Total Debt Service: $133M\n- DSCR = $323M / $133M",
+      "result": "**DSCR = 2.42x**"
+    },
+    {
+      "title": "Interest Coverage Ratio",
+      "steps": "- EBITDA: $430M\n- Cash Interest Expense: $78M\n- ICR = $430M / $78M",
+      "result": "**ICR = 5.51x (vs. 2.00x minimum covenant)**"
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "cit-dscr-2",
+      "text": "Term Loan A shall bear interest at SOFR plus 200 basis points. Term Loan B shall bear interest at SOFR plus 275 basis points.",
+      "context": "Interest rate terms from the credit agreement, used to calculate the cash interest component of debt service."
+    },
+    {
+      "citationId": "cit-dscr-4",
+      "text": "Interest Coverage Ratio shall not be less than 2.00x, tested quarterly on a trailing four-quarter basis.",
+      "context": "The contractual minimum from the credit agreement — the company has significant headroom at 5.51x."
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "DSCR components are sourced from audited financial statements (cash flow) and the executed credit agreement (interest rates, amortization schedule). Calculations follow standard credit analysis methodology.",
+  "assumptions": [
+    "Maintenance capex is separated from growth capex based on management's disclosed breakdown",
+    "Interest expense reflects the benefit of the $400M notional interest rate swap at 4.50% fixed",
+    "SOFR assumed at 5.35% for current period calculations",
+    "Scheduled principal payments reflect mandatory amortization only, excluding voluntary prepayments"
+  ],
+  "relatedQuestions": [
+    "What is the interest rate swap position and when does it expire?",
+    "How does the DSCR compare to investment-grade thresholds?",
+    "What is the refinancing risk for the 2027 maturities?",
+    "How sensitive is the DSCR to a 200bps rate increase?"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "dcm-mt-market-size",
+  "matchKeywords": ["market size", "absorb", "deal size", "concessions", "investor demand", "order book"],
+  "matchThreshold": 0.3,
+  "summary": "The market can comfortably absorb a **$500M-$750M offering** from this BBB+ tech issuer without requiring material concessions above the standard **10-15bps NIC**. A **$750M benchmark** is the optimal size — large enough for index eligibility and secondary liquidity, yet small enough to avoid widening pressure. Pushing to **$1.0B+ would require an additional 5-10bps concession** based on recent BBB+ tech deal dynamics. Order book analysis of comparable transactions shows **3.0-4.0x oversubscription** at $750M, with 150-180 unique accounts participating. The key constraint is same-day supply — if other IG issuers are active, targeting a **light calendar window** is critical.",
+  "detailedAnalysis": "## Optimal Deal Size Analysis\n\n| Size Scenario | NIC (bps) | Expected Book Coverage | Index Eligible | Liquidity Profile | Recommendation |\n|--------------|----------|----------------------|----------------|-------------------|---------------|\n| $300M | 5-8 | 5.0x+ | No (below threshold) | Limited | Too small |\n| $500M | 8-12 | 4.0-4.5x | Yes | Moderate | Acceptable |\n| $750M | 10-15 | 3.0-3.5x | Yes | Strong | **Optimal** |\n| $1,000M | 15-20 | 2.5-3.0x | Yes | Very Strong | Possible with concession |\n| $1,250M+ | 20-25 | 2.0-2.5x | Yes | Very Strong | Requires spread widening |\n\n{{cit:cit-dcm-sz-1}}\n\n## Comparable Deal Size and Order Book Data\n\n| Issuer | Rating | Size ($M) | Initial Guidance | Final Spread | Orders ($B) | Coverage | Accounts | Date |\n|--------|--------|----------|-----------------|-------------|-------------|----------|----------|------|\n| Salesforce | BBB+ | 1,000 | T+130 area | T+110 | 3,800 | 3.8x | 185 | Jan '26 |\n| ServiceNow | BBB+ | 750 | T+125 area | T+105 | 3,000 | 4.0x | 172 | Nov '25 |\n| Palo Alto | BBB+ | 600 | T+130 area | T+112 | 2,100 | 3.5x | 148 | Feb '26 |\n| Workday | BBB+ | 500 | T+105 area | T+85 | 2,250 | 4.5x | 155 | Oct '25 |\n| Fortinet | BBB | 500 | T+155 area | T+138 | 1,750 | 3.5x | 132 | Jan '26 |\n| Oracle | BBB | 2,500 | T+160 area | T+140 | 7,500 | 3.0x | 220 | Dec '25 |\n\n{{cit:cit-dcm-sz-2}}\n\n### Key Observations from Comparable Data\n\n1. **$500-750M is the sweet spot** for BBB+ tech single-tranche deals: book coverage of 3.5-4.5x provides pricing power to tighten 15-20bps from IPTs\n2. **$1B+ requires marquee name recognition**: Salesforce achieved $1B at T+110 but benefited from its strong A3/BBB+ profile and brand recognition\n3. **Oracle's $2.5B deal** (rated BBB, lower than our issuer) still cleared at 3.0x covered — but required a **20bps NIC** vs. the typical 12bps for smaller deals\n\n## Investor Demand Indicators\n\n### Current Market Backdrop\n\n| Indicator | Current Level | Signal |\n|-----------|-------------|--------|\n| IG Fund Flows (4-week avg) | +$3.2B/week | Strong inflows |\n| BBB+ Tech Spread Trend | -8bps (30-day) | Tightening |\n| IG New Issue Calendar (next week) | $18B expected | Moderate supply |\n| VIX Level | 14.5 | Low volatility |\n| 10Y Treasury Volatility (MOVE) | 92 | Below average |\n\n{{cit:cit-dcm-sz-3}}\n\nAll demand indicators are **constructive for issuance**. Fund inflows are positive, volatility is low, and spreads are tightening. The key risk factor is **calendar congestion** — a heavy supply week could dilute demand for any single deal.\n\n## Pricing Tension Analysis by Size\n\nPricing tension measures how much tightening from IPTs to final pricing is achievable:\n\n| Deal Size | Expected IPTs | Expected Landing | Tightening (bps) | Pricing Tension |\n|----------|--------------|-----------------|------------------|----------------|\n| $500M | T+130 area | T+110-115 | 15-20 | High |\n| $750M | T+135 area | T+115-120 | 15-20 | High |\n| $1,000M | T+140 area | T+125-130 | 10-15 | Moderate |\n| $1,250M | T+145 area | T+130-135 | 10-15 | Moderate-Low |\n\nAt **$750M**, the issuer retains strong pricing tension — sufficient to tighten **15-20bps** from IPTs, demonstrating market demand and supporting positive secondary trading.\n\n{{cit:cit-dcm-sz-4}}\n\n## Index Eligibility Considerations\n\nFor inclusion in major investment-grade bond indices:\n\n| Index | Minimum Size | $750M Eligible? |\n|-------|-------------|----------------|\n| Bloomberg U.S. IG Corporate | $300M | Yes |\n| ICE BofA U.S. Corporate | $250M | Yes |\n| S&P U.S. IG Corporate | $250M | Yes |\n| Bloomberg Global Aggregate | $300M | Yes |\n\nA $750M deal comfortably exceeds all index thresholds, ensuring **passive demand** from index-tracking funds (~15-20% of IG demand).\n\n## Recommendation: $750M Benchmark\n\n**Primary recommendation**: $750M single-tranche 7-year senior unsecured notes\n\n**Rationale**:\n1. **Achieves pricing tension**: Expect 3.0-3.5x book coverage, enabling 15-20bps tightening from IPTs\n2. **Index eligible**: Well above all index minimums, capturing passive demand\n3. **Secondary liquidity**: $750M outstanding ensures active secondary trading and tight bid-ask spreads\n4. **Manageable pro forma leverage**: Adds only 0.71x to Net Debt/EBITDA (from 2.07x to 2.78x)\n5. **No material concession**: NIC stays in the 10-15bps standard range\n\n**Upsize option**: If the book builds strongly (4.0x+ at revised guidance), the issuer could upsize to $1.0B and still maintain adequate pricing tension.\n\n{{cit:cit-dcm-sz-5}}",
+  "citations": [
+    {
+      "id": "cit-dcm-sz-1",
+      "documentId": "dcm-doc-market-spreads",
+      "documentName": "Current Market Spreads by Rating & Sector",
+      "shortName": "Market Spreads",
+      "page": 28,
+      "section": "New Issue Concession by Deal Size — Investment Grade",
+      "exactQuote": "Analysis of 120 IG new issues (2025) shows NIC increases with deal size: sub-$500M averaged 8bps NIC, $500M-$750M averaged 12bps, $750M-$1B averaged 15bps, and $1B+ averaged 18bps. The NIC premium for larger deals is partially offset by improved secondary liquidity and index inclusion benefits.",
+      "label": "[Market Spreads, p.28]"
+    },
+    {
+      "id": "cit-dcm-sz-2",
+      "documentId": "dcm-doc-comparable-terms",
+      "documentName": "Comparable Recent Offering Term Sheets",
+      "shortName": "Comp Terms",
+      "page": 6,
+      "section": "Order Book Statistics — Recent BBB+ Technology Deals",
+      "exactQuote": "ServiceNow's $750M 7-year offering attracted orders from 172 unique accounts totaling $3.0 billion (4.0x coverage), enabling tightening from IPTs of T+125 area to final pricing of T+105. The book was anchored by 12 accounts with orders exceeding $50M each.",
+      "label": "[Comp Terms, p.6]"
+    },
+    {
+      "id": "cit-dcm-sz-3",
+      "documentId": "dcm-doc-market-spreads",
+      "documentName": "Current Market Spreads by Rating & Sector",
+      "shortName": "Market Spreads",
+      "page": 3,
+      "section": "Market Conditions Dashboard",
+      "exactQuote": "Investment-grade fund flows have been positive for 14 consecutive weeks, averaging $3.2 billion per week. The constructive technical backdrop, combined with low rate volatility (MOVE index at 92), supports new issuance. The IG CDX index is at 52bps, near 12-month tights.",
+      "label": "[Market Spreads, p.3]"
+    },
+    {
+      "id": "cit-dcm-sz-4",
+      "documentId": "dcm-doc-comparable-terms",
+      "documentName": "Comparable Recent Offering Term Sheets",
+      "shortName": "Comp Terms",
+      "page": 15,
+      "section": "Pricing Progression Analysis",
+      "exactQuote": "Average IPT-to-pricing tightening for BBB+ technology deals sized $500M-$750M was 17bps (range: 13-20bps) over the past six months. Deals sized above $1B tightened an average of 13bps, reflecting modestly lower pricing tension at larger sizes.",
+      "label": "[Comp Terms, p.15]"
+    },
+    {
+      "id": "cit-dcm-sz-5",
+      "documentId": "dcm-doc-rating-criteria",
+      "documentName": "Credit Rating Agency Criteria & Methodology",
+      "shortName": "Rating Criteria",
+      "page": 30,
+      "section": "Leverage Tolerance — BBB+ Technology",
+      "exactQuote": "S&P's leverage tolerance for BBB+ technology companies is generally Net Debt/EBITDA of 2.0-3.0x. Issuance that maintains pro forma leverage below 3.0x is consistent with the current rating, while leverage above 3.0x on a sustained basis could prompt a negative outlook revision.",
+      "label": "[Rating Criteria, p.30]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "Pro Forma Leverage at Various Deal Sizes",
+      "steps": "Base: Net Debt $2,175M, EBITDA $1,050M, Leverage 2.07x\nAssume 100% of proceeds retained (worst case — no debt paydown):\n- $500M deal: ($2,175 + $500) / $1,050 = $2,675 / $1,050 = 2.55x\n- $750M deal: ($2,175 + $750) / $1,050 = $2,925 / $1,050 = 2.79x\n- $1,000M deal: ($2,175 + $1,000) / $1,050 = $3,175 / $1,050 = 3.02x\n- $1,250M deal: ($2,175 + $1,250) / $1,050 = $3,425 / $1,050 = 3.26x",
+      "result": "**$750M keeps leverage at 2.79x (within BBB+ range). $1B pushes to 3.02x — at the edge of S&P's comfort zone. Sizes above $1B risk negative outlook.**"
+    },
+    {
+      "title": "Order Book Expectation at $750M",
+      "steps": "Comparable BBB+ tech 7Y deals:\n- ServiceNow $750M: $3.0B orders (4.0x)\n- Palo Alto $600M: $2.1B orders (3.5x)\n- Average $ orders for BBB+ tech: ~$2.5B-$3.0B\nExpected for this issuer (slightly less established name): 3.0-3.5x\nExpected orders: $750M × 3.25x (midpoint) = $2,438M",
+      "result": "**Expected order book of ~$2.4B (3.0-3.5x coverage) at $750M size, providing ample pricing tension for 15-20bps of tightening from IPTs**"
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "cit-dcm-sz-2",
+      "text": "ServiceNow $750M 7-year: 172 unique accounts, $3.0B orders (4.0x coverage), tightened from T+125 to T+105.",
+      "context": "Most directly comparable deal in terms of size, rating, and tenor — demonstrates strong market capacity at $750M."
+    },
+    {
+      "citationId": "cit-dcm-sz-5",
+      "text": "S&P leverage tolerance for BBB+ technology: Net Debt/EBITDA of 2.0-3.0x. Leverage above 3.0x on a sustained basis could prompt a negative outlook.",
+      "context": "Rating agency leverage threshold that effectively caps deal size — the $750M recommendation keeps pro forma leverage at 2.79x, safely within range."
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "Deal size recommendation is well-supported by multiple recent comparable transactions with observable order book data. The $750M benchmark is the most common size for BBB+ tech issuances, and pro forma leverage remains comfortably within rating tolerance.",
+  "assumptions": [
+    "Proceeds are assumed to be retained on balance sheet for general corporate purposes (worst-case leverage scenario)",
+    "Market conditions remain constructive with positive fund flows at time of issuance",
+    "No competing large BBB+ tech deals price on the same day",
+    "The issuer has not tapped the market recently, so there is no deal fatigue among investors",
+    "Investor familiarity with the issuer's credit is moderate, consistent with a mid-cap tech name"
+  ],
+  "relatedQuestions": [
+    "What yield will clear the market based on recent comps?",
+    "Should we consider a dual-tranche offering to increase total proceeds while managing concession?",
+    "What is the optimal execution timeline and marketing strategy?"
+  ]
+}

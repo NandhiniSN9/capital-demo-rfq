@@ -1,0 +1,96 @@
+{
+  "id": "sim-pre-earnings-consensus",
+  "matchKeywords": ["consensus", "expecting", "own model", "estimates", "street estimates"],
+  "matchThreshold": 0.3,
+  "summary": "Street consensus for Salesforce Inc. Q3 FY25 sits at **$9.35B revenue** and **$2.44 EPS**, while company guidance midpoint implies **$9.28B** and **$2.35 EPS**. The biggest variance risk lies in subscription revenue growth assumptions, where consensus bakes in 12.5% growth vs. the company's implied 11.8%, creating a **~$65M gap** that could drive a miss narrative even on a guidance beat.",
+  "detailedAnalysis": "## Consensus vs. Guidance vs. Model Comparison\n\nThe table below compares the three key estimate sets heading into the Q3 FY25 print:\n\n| Metric | Street Consensus | Company Guidance (Mid) | Internal Model | Variance Risk |\n|--------|-----------------|----------------------|----------------|---------------|\n| Total Revenue | $9.35B | $9.28B | $9.41B | Low-Medium |\n| Subscription Revenue | $8.72B | $8.65B | $8.78B | **High** |\n| Professional Services | $0.63B | $0.63B | $0.63B | Low |\n| Non-GAAP Op Margin | 34.0% | 33.5% | 34.2% | Medium |\n| Non-GAAP EPS | $2.44 | $2.35 | $2.51 | Medium |\n| cRPO Growth YoY | 12.0% | Not guided | 12.5% | **High** |\n| FCF (quarterly) | $1.85B | Not guided | $1.92B | Medium |\n\n## Where the Biggest Variance Risk Exists\n\n### 1. Subscription Revenue (High Risk)\n\nThis is where the most meaningful gap exists between consensus and guidance. The Street has subscription revenue at **$8.72B**, which implies **12.5% YoY growth**, while the company's guided range implies only **11.8%** at the midpoint {{cit:cit-cons-1}}. This $65M gap is significant because:\n\n- Subscription revenue carries ~82% gross margins vs. ~30% for professional services\n- A miss on subscription would signal organic demand deceleration\n- The gap has widened over the past 30 days as 3 analysts raised estimates post-channel checks {{cit:cit-cons-3}}\n\n### 2. Current RPO Growth (High Risk)\n\ncRPO is the forward-looking indicator that drives next-quarter revenue confidence. Consensus expects **12.0% YoY growth**, but this metric has been volatile due to deal timing and contract duration shifts {{cit:cit-cons-2}}.\n\n- Q2 FY25 cRPO grew 11.5%, decelerating from 13.2% in Q1\n- A further deceleration below 11% would raise concerns about the FY26 growth trajectory\n- Management has historically de-emphasized RPO metrics, calling them \"lumpy\" {{cit:cit-cons-5}}\n\n### 3. Operating Margin (Medium Risk)\n\nConsensus at 34.0% sits **50bps above** the company's guided midpoint of 33.5% {{cit:cit-cons-4}}. The Street is pricing in continued cost discipline, but the risk is that AI-related R&D investment is ramping faster than expected.\n\n## Estimate Revision Trends (Last 90 Days)\n\n| Metric | 90 Days Ago | 60 Days Ago | 30 Days Ago | Current |\n|--------|------------|------------|------------|--------|\n| Revenue Consensus | $9.28B | $9.31B | $9.33B | $9.35B |\n| EPS Consensus | $2.38 | $2.40 | $2.42 | $2.44 |\n| # of Upward Revisions | -- | 4 | 7 | 12 |\n| # of Downward Revisions | -- | 2 | 1 | 1 |\n\nThe upward revision momentum creates a higher bar for the company to clear. Estimates have drifted **$70M higher** on revenue and **$0.06 higher** on EPS over the past 90 days, meaning the \"real\" beat threshold is more demanding than it appears {{cit:cit-cons-3}}.\n\n## Key Model Differences\n\nOur internal model sits **above consensus** on revenue ($9.41B vs. $9.35B) driven by:\n\n- **Higher AI platform contribution**: We model $680M in AI bookings vs. Street at ~$655M, based on partner channel checks\n- **FX tailwind**: The recent dollar weakness should add ~$25M vs. rates assumed at guidance\n- **Professional services stability**: We see less downside risk here than bears fear\n\nOur model is **below consensus** on margins (34.2% vs. 34.0%) but **above** on EPS ($2.51 vs. $2.44) due to a lower share count assumption from the accelerated buyback program.",
+  "citations": [
+    {
+      "id": "cit-cons-1",
+      "documentId": "sim-doc-company-guidance",
+      "documentName": "Company Guidance - Salesforce Inc.",
+      "shortName": "Company Guidance",
+      "page": 2,
+      "section": "Q3 FY25 Revenue Guidance",
+      "exactQuote": "For the third quarter of fiscal year 2025, we expect total revenue in the range of $9.18 billion to $9.38 billion, representing year-over-year growth of approximately 11% to 13%.",
+      "label": "[Company Guidance, p.2]"
+    },
+    {
+      "id": "cit-cons-2",
+      "documentId": "sim-doc-prior-10q",
+      "documentName": "Salesforce Inc. 10-Q Quarterly Report",
+      "shortName": "10-Q",
+      "page": 15,
+      "section": "Remaining Performance Obligations",
+      "exactQuote": "Current remaining performance obligations were approximately $26.1 billion as of the end of Q2 FY25, an increase of 11.5% year-over-year. We expect to recognize approximately 50% of total RPO as revenue over the next 12 months.",
+      "label": "[10-Q, p.15]"
+    },
+    {
+      "id": "cit-cons-3",
+      "documentId": "sim-doc-sellside-preview",
+      "documentName": "Sell-Side Earnings Preview",
+      "shortName": "Sell-Side Preview",
+      "page": 2,
+      "section": "Estimate Revisions Summary",
+      "exactQuote": "Consensus revenue estimates have moved higher by approximately $70M over the past 90 days, driven by 12 upward revisions versus just 1 downward revision. Channel checks suggest enterprise demand remains resilient heading into the print.",
+      "label": "[Sell-Side Preview, p.2]"
+    },
+    {
+      "id": "cit-cons-4",
+      "documentId": "sim-doc-company-guidance",
+      "documentName": "Company Guidance - Salesforce Inc.",
+      "shortName": "Company Guidance",
+      "page": 3,
+      "section": "Q3 FY25 Profitability Guidance",
+      "exactQuote": "We expect non-GAAP operating margin of approximately 33.0% to 34.0% for Q3 FY25, reflecting continued operating discipline while investing in strategic AI capabilities.",
+      "label": "[Company Guidance, p.3]"
+    },
+    {
+      "id": "cit-cons-5",
+      "documentId": "sim-doc-prev-transcript",
+      "documentName": "Previous Quarter Earnings Transcript",
+      "shortName": "Earnings Transcript",
+      "page": 18,
+      "section": "CFO Q&A Response",
+      "exactQuote": "I would caution against reading too much into any single quarter's RPO figure. The timing of large multi-year renewals can create lumpiness that doesn't reflect the underlying health of our business.",
+      "label": "[Earnings Transcript, p.18]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "Subscription Revenue Gap: Consensus vs. Guidance",
+      "steps": "- Street consensus subscription revenue: $8.72B\n- Company guidance midpoint implied subscription: $8.65B\n- Gap = $8.72B - $8.65B\n- As % of subscription revenue: $70M / $8.65B",
+      "result": "**$70M gap (~0.8% of subscription revenue) between Street and guidance midpoint**"
+    },
+    {
+      "title": "Implied Revenue Growth at Each Estimate",
+      "steps": "- Q3 FY24 actual revenue: $8.38B\n- At consensus ($9.35B): growth = ($9.35B - $8.38B) / $8.38B = 11.6%\n- At guidance mid ($9.28B): growth = ($9.28B - $8.38B) / $8.38B = 10.7%\n- At model ($9.41B): growth = ($9.41B - $8.38B) / $8.38B = 12.3%",
+      "result": "**Implied YoY growth ranges from 10.7% (guidance) to 12.3% (model)**"
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "cit-cons-1",
+      "text": "For the third quarter of fiscal year 2025, we expect total revenue in the range of $9.18 billion to $9.38 billion, representing year-over-year growth of approximately 11% to 13%.",
+      "context": "From the official company guidance document providing the revenue range for the upcoming quarter."
+    },
+    {
+      "citationId": "cit-cons-3",
+      "text": "Consensus revenue estimates have moved higher by approximately $70M over the past 90 days, driven by 12 upward revisions versus just 1 downward revision. Channel checks suggest enterprise demand remains resilient heading into the print.",
+      "context": "From the sell-side earnings preview discussing the recent upward drift in consensus estimates ahead of the report."
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "Consensus estimates are sourced from aggregated sell-side models and company guidance is directly from management's public commentary, providing a reliable basis for comparison.",
+  "assumptions": [
+    "Consensus estimates reflect the latest available data as of the analysis date and may shift slightly before the actual report",
+    "Company guidance midpoints are used for comparison purposes; actual results could land anywhere within the guided range",
+    "Internal model assumptions are based on independent channel checks and proprietary analysis that may differ from consensus methodology"
+  ],
+  "relatedQuestions": [
+    "What are the 2-3 KPIs that will move the stock?",
+    "Has management historically beaten, met, or missed their own guidance?",
+    "What narrative are bulls focused on versus bears?",
+    "What is current positioning -- is the buyside mostly long or short?"
+  ]
+}

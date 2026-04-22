@@ -1,0 +1,93 @@
+{
+  "id": "dcm-proforma-leverage",
+  "matchKeywords": ["pro forma leverage", "proforma leverage", "issue 500m", "new bonds", "pro forma", "new issuance leverage", "incremental debt"],
+  "matchThreshold": 0.25,
+  "summary": "A **$500M new bond issuance** would increase total debt from $3.8B to $4.3B, pushing **pro forma Total Debt/EBITDA from 3.6x to 4.1x** and **Net Debt/EBITDA from 3.3x to 3.5x** (assuming $200M used for the 2026 refinancing and $300M retained as cash). If the full $500M refinances existing debt, leverage stays at **3.6x gross / 3.3x net**. The pro forma leverage at 4.1x would place the company at the **upper boundary of BBB-/Baa3** thresholds, risking negative outlook from rating agencies.",
+  "detailedAnalysis": "## Pro Forma Scenarios\n\n### Scenario A: Pure Refinancing ($500M replaces 2026 Notes)\n\n| Metric | Current | Pro Forma | Change |\n|--------|---------|-----------|--------|\n| Total Debt | $3,800M | $3,850M | +$50M (size-up) |\n| Cash | $285M | $285M | Flat |\n| Net Debt | $3,515M | $3,565M | +$50M |\n| Total Debt / EBITDA | 3.6x | 3.7x | +0.1x |\n| Net Debt / EBITDA | 3.3x | 3.4x | +0.1x |\n| Interest Coverage | 5.2x | 4.9x | -0.3x |\n\n{{cit:cit-dcm-pf-1}}\n\nIn this scenario, the $450M 2026 notes are retired and replaced with $500M of new longer-dated notes. Leverage impact is minimal (+0.1x from the $50M size-up). The interest coverage decline reflects the higher coupon environment — new notes would likely price at **5.50-5.75%** vs. the 4.25% being retired.\n\n### Scenario B: Partial Refi + Cash Retention ($200M refi + $300M balance sheet)\n\n| Metric | Current | Pro Forma | Change |\n|--------|---------|-----------|--------|\n| Total Debt | $3,800M | $4,300M | +$500M |\n| Cash | $285M | $585M | +$300M |\n| Net Debt | $3,515M | $3,715M | +$200M |\n| Total Debt / EBITDA | 3.6x | 4.1x | +0.5x |\n| Net Debt / EBITDA | 3.3x | 3.5x | +0.2x |\n| Interest Coverage | 5.2x | 4.6x | -0.6x |\n\nThis scenario pre-funds the 2026 maturity while retaining $300M for general corporate purposes. Gross leverage of 4.1x approaches the **upper bound of BBB-/Baa3** (typically 3.5-4.0x for infrastructure) {{cit:cit-dcm-pf-2}}.\n\n### Scenario C: Growth Financing (Full $500M incremental)\n\n| Metric | Current | Pro Forma | Change |\n|--------|---------|-----------|--------|\n| Total Debt | $3,800M | $4,300M | +$500M |\n| Cash | $285M | $785M | +$500M |\n| Net Debt | $3,515M | $3,515M | Flat |\n| Total Debt / EBITDA | 3.6x | 4.1x | +0.5x |\n| Net Debt / EBITDA | 3.3x | 3.3x | Flat |\n| Interest Coverage | 5.2x | 4.6x | -0.6x |\n\nIf proceeds are fully retained, net leverage is unchanged at 3.3x, but gross leverage at 4.1x is the relevant metric for rating agencies and covenant compliance {{cit:cit-dcm-pf-3}}.\n\n## Rating Agency Implications\n\n| Agency | Current Rating | Downgrade Threshold | Pro Forma (Scenario B) | Headroom |\n|--------|---------------|--------------------|-----------------------|----------|\n| S&P | BBB- | >4.0x Net Debt/EBITDA | 3.5x | 0.5x |\n| Moody's | Baa3 | >4.5x Total Debt/EBITDA | 4.1x | 0.4x |\n| Fitch | BBB- | >4.0x Total Debt/EBITDA | 4.1x | At threshold |\n\n**Risk**: Fitch's 4.0x gross leverage threshold is breached under Scenarios B and C. A **negative outlook** is likely unless management commits to rapid deleveraging (e.g., asset sales or accelerated debt paydown within 12-18 months) {{cit:cit-dcm-pf-4}}.\n\n## Pro Forma Interest Expense\n\n| Component | Current ($M) | Pro Forma ($M) | Change |\n|-----------|-------------|---------------|--------|\n| Existing Debt Service | 202 | 202 | — |\n| Less: Retired 2026 Notes | — | (19.1) | 4.25% × $450M |\n| Plus: New $500M Notes @ 5.625% | — | 28.1 | Estimated coupon |\n| **Total Interest Expense** | **202** | **211** | **+$9M** |\n| **Pro Forma Coverage** | **5.2x** | **5.0x** | **-0.2x** |\n\n## Covenant Compliance Check\n\n| Covenant | Threshold | Pro Forma | Compliant? |\n|----------|-----------|-----------|------------|\n| Max Total Leverage | 4.25x | 4.1x | Yes (0.15x cushion) |\n| Min Interest Coverage | 2.0x | 5.0x | Yes (3.0x cushion) |\n| Max Secured Leverage | 2.75x | 2.1x | Yes (0.65x cushion) |\n\n## Recommended Structure\n\nBased on the pro forma analysis, we recommend:\n- **Size**: $500M\n- **Tenor**: 7-year (2032 maturity) to extend the maturity profile\n- **Format**: Senior unsecured notes to maintain secured/unsecured balance\n- **Use of proceeds**: Refinance $450M 2026 notes + $50M general corporate\n- **Expected pricing**: T+170-180bps (5.50-5.75% coupon)\n- **Rating impact**: Neutral under pure refinancing scenario",
+  "citations": [
+    {
+      "id": "cit-dcm-pf-1",
+      "documentId": "doc-10k",
+      "documentName": "10-K FY2024",
+      "shortName": "10-K",
+      "page": 72,
+      "section": "Notes to Financial Statements - Debt",
+      "exactQuote": "The 4.250% Senior Notes due 2026 have an aggregate principal amount of $450 million. These notes are unsecured senior obligations and rank equally with all other existing and future unsecured senior indebtedness.",
+      "label": "[10-K, p.72]"
+    },
+    {
+      "id": "cit-dcm-pf-2",
+      "documentId": "doc-10q",
+      "documentName": "10-Q Q3 2024",
+      "shortName": "10-Q",
+      "page": 15,
+      "section": "MD&A - Liquidity",
+      "exactQuote": "Our credit agreement contains financial covenants requiring a maximum total leverage ratio of 4.25x and a minimum interest coverage ratio of 2.0x, both calculated on a trailing four-quarter basis.",
+      "label": "[10-Q, p.15]"
+    },
+    {
+      "id": "cit-dcm-pf-3",
+      "documentId": "doc-10k",
+      "documentName": "10-K FY2024",
+      "shortName": "10-K",
+      "page": 48,
+      "section": "Financial Statements",
+      "exactQuote": "EBITDA for fiscal year 2024 was $1,050 million, resulting in a total debt to EBITDA ratio of 3.6x and net debt to EBITDA of 3.3x.",
+      "label": "[10-K, p.48]"
+    },
+    {
+      "id": "cit-dcm-pf-4",
+      "documentId": "doc-earnings",
+      "documentName": "Q3 2024 Earnings Transcript",
+      "shortName": "Earnings Call",
+      "page": 14,
+      "section": "CFO Prepared Remarks",
+      "exactQuote": "We remain committed to our investment-grade rating and expect to reduce net leverage to below 3.0x within the next 18 to 24 months through a combination of EBITDA growth and disciplined capital allocation.",
+      "label": "[Earnings Call, p.14]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "Pro Forma Gross Leverage (Scenario B)",
+      "steps": "- Current Total Debt: $3,800M\n- Plus: New issuance: +$500M\n- Pro Forma Total Debt: $4,300M\n- LTM EBITDA: $1,050M\n- Pro Forma Leverage = $4,300M / $1,050M",
+      "result": "**4.1x Total Debt / EBITDA (vs. 3.6x current)**"
+    },
+    {
+      "title": "Pro Forma Net Leverage (Scenario B)",
+      "steps": "- Pro Forma Total Debt: $4,300M\n- Pro Forma Cash: $285M + $300M retained = $585M\n- Pro Forma Net Debt: $3,715M\n- Pro Forma Net Leverage = $3,715M / $1,050M",
+      "result": "**3.5x Net Debt / EBITDA (vs. 3.3x current)**"
+    },
+    {
+      "title": "Incremental Annual Interest Cost",
+      "steps": "- New $500M @ estimated 5.625%: $28.1M\n- Less: Retired $450M @ 4.25%: ($19.1M)\n- Net incremental interest",
+      "result": "**+$9.0M annual interest expense (+4.5% increase)**"
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "cit-dcm-pf-2",
+      "text": "Credit agreement requires maximum total leverage ratio of 4.25x and minimum interest coverage ratio of 2.0x.",
+      "context": "Key covenant thresholds for evaluating whether the pro forma capital structure remains compliant."
+    },
+    {
+      "citationId": "cit-dcm-pf-4",
+      "text": "Management committed to reducing net leverage to below 3.0x within 18 to 24 months.",
+      "context": "Management's stated deleveraging path — relevant for rating agency and investor messaging around a new issuance."
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "Pro forma calculations are based on audited financial data from 10-K and 10-Q filings. Pricing estimates based on current market conditions for IG infrastructure credits.",
+  "assumptions": [
+    "New issuance assumed at 5.625% coupon (mid-point of estimated T+170-180 range)",
+    "EBITDA of $1,050M used as the denominator (LTM as reported)",
+    "No EBITDA growth assumed in pro forma — actual results would improve ratios",
+    "Rating thresholds are approximate and subject to agency-specific qualitative factors",
+    "Scenario B is presented as the base case for banking discussion purposes"
+  ],
+  "relatedQuestions": [
+    "What is the optimal tenor and format for the new issuance?",
+    "How would rating agencies view this transaction?",
+    "What is the current capital structure and debt maturity profile?",
+    "What comparable issuances have priced recently in the infrastructure sector?"
+  ]
+}

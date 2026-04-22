@@ -1,0 +1,87 @@
+{
+  "id": "dcm-cf-maturities",
+  "matchKeywords": ["maturities", "coming due", "refinancing", "maturity wall", "debt maturity", "repayment schedule"],
+  "matchThreshold": 0.3,
+  "summary": "Salesforce has a **$2.3B maturity wall concentrated in 2027-2029**, with the **$1.8B term loan maturing October 2027** representing the most immediate and largest refinancing need. An additional **$500M in senior notes matures in June 2029**. Together, these two instruments represent **72% of total outstanding debt** and require capital markets access. With FY2024 FCF of ~$1.185B, the company cannot organically retire the 2027 maturity in a single year. The maturity profile creates a clear catalyst for a near-term debt offering, ideally in the next 6-12 months to avoid execution risk as the 2027 maturity enters the 12-month window.",
+  "detailedAnalysis": "## Debt Maturity Profile\n\n### Complete Maturity Schedule\n\n| Year | Instrument | Amount ($M) | Rate | Cumulative ($M) | % of Total |\n|------|-----------|------------|------|-----------------|------------|\n| FY2026 | Finance Lease Payments | 35 | ~4.5% implied | 35 | 1.1% |\n| FY2027 | **Term Loan A** | **1,800** | **SOFR + 150bps** | **1,835** | **57.3%** |\n| FY2027 | Finance Lease Payments | 30 | ~4.5% implied | 1,865 | 58.3% |\n| FY2028 | Finance Lease Payments | 25 | ~4.5% implied | 1,890 | 59.1% |\n| FY2029 | **Senior Notes** | **500** | **4.75%** | **2,390** | **74.7%** |\n| FY2030+ | Remaining Obligations | 810 | Various | 3,200 | 100.0% |\n\n{{cit:cit-dcm-mat-1}}\n\n### Maturity Wall Visualization\n\n```\nFY2026  |== $35M\nFY2027  |========================================== $1,830M  <<<< CRITICAL\nFY2028  |= $25M\nFY2029  |============ $500M\nFY2030+ |=================== $810M\n```\n\nThe **FY2027 concentration is extreme** — over 57% of total debt matures in a single fiscal year. This represents the primary catalyst for a new debt offering.\n\n## Refinancing Urgency Assessment\n\n| Factor | Assessment | Detail |\n|--------|-----------|--------|\n| Time to Maturity | **18 months** | October 2027 — approaching the 12-month planning window |\n| Size vs. FCF | **1.52x** | $1,800M maturity vs. $1,185M annual FCF |\n| Size vs. Liquidity | **1.38x** | $1,800M maturity vs. $1,300M total liquidity |\n| Market Access Risk | **Low** | A-/A3 rated; strong IG market technicals |\n| Covenant Considerations | **Moderate** | TL credit agreement restricts certain refinancing structures |\n\n{{cit:cit-dcm-mat-2}}\n\n## Why Organic Paydown Is Not Feasible\n\nEven assuming all FCF is directed to debt reduction (no dividends, buybacks, or capex growth), the company would need **~1.5 years of cumulative FCF** to retire the 2027 term loan:\n\n| Cash Flow Metric | FY2024 Actual ($M) | FY2025E ($M) | 2-Year Cumulative ($M) |\n|-----------------|-------------------|-------------|------------------------|\n| Operating Cash Flow | 1,280 | 1,350 | 2,630 |\n| Less: Capex | (95) | (160) | (255) |\n| Free Cash Flow | 1,185 | 1,190 | 2,375 |\n| Less: Dividends | 0 | 0 | 0 |\n| Less: Share Buybacks | (1,100) | (1,000) | (2,100) |\n| **Residual for Debt Reduction** | **$85** | **$190** | **$275** |\n\nWith current capital allocation priorities, only **$275M of cumulative cash** would be available for debt reduction over two years — far short of the $1,800M needed {{cit:cit-dcm-mat-3}}.\n\n## Refinancing Strategy Options\n\n| Option | Size ($M) | Tenor | Pro Forma Impact | Recommendation |\n|--------|----------|-------|-----------------|----------------|\n| A: Full TL Refinance | 1,800 | 7yr/10yr split | Extends avg maturity by 4.5yrs | **Preferred** |\n| B: Partial TL Refi + Cash | 1,300 | 10yr | Reduces debt by $500M; uses cash | Acceptable |\n| C: Full TL + 2029 Notes Refi | 2,300 | 10yr/30yr split | Clears entire maturity wall | Aggressive |\n| D: Secured Refi (new TL) | 1,800 | 5yr | Bank market; maintains floating | Suboptimal |\n\n**Option A is recommended**: A benchmark 2-tranche unsecured bond offering ($900M 7-year + $900M 10-year) would fully retire the term loan, diversify the maturity profile, and convert floating-rate exposure to fixed.\n\n## Post-Refinancing Maturity Profile (Option A)\n\n| Year | Current ($M) | Pro Forma ($M) | Change |\n|------|-------------|---------------|--------|\n| FY2026 | 35 | 35 | — |\n| FY2027 | 1,830 | 30 | **(1,800) eliminated** |\n| FY2028 | 25 | 25 | — |\n| FY2029 | 500 | 500 | — |\n| FY2030-2033 | 245 | 1,145 | +900 (new 7yr) |\n| FY2034+ | 565 | 1,465 | +900 (new 10yr) |\n\n{{cit:cit-dcm-mat-4}}\n\nThe pro forma profile eliminates the maturity wall entirely, with no single year exceeding $500M until the new bonds mature.",
+  "citations": [
+    {
+      "id": "cit-dcm-mat-1",
+      "documentId": "dcm-doc-debt-maturity-schedule",
+      "documentName": "Debt Maturity Schedule",
+      "shortName": "Maturity Schedule",
+      "page": 1,
+      "section": "Contractual Maturity Profile",
+      "exactQuote": "Aggregate contractual maturities of outstanding debt as of January 31, 2024: FY2026 $35M (finance leases), FY2027 $1,830M ($1,800M Term Loan A plus $30M finance leases), FY2028 $25M, FY2029 $500M (4.75% Senior Notes), and thereafter $810M.",
+      "label": "[Maturity Schedule, p.1]"
+    },
+    {
+      "id": "cit-dcm-mat-2",
+      "documentId": "dcm-doc-debt-maturity-schedule",
+      "documentName": "Debt Maturity Schedule",
+      "shortName": "Maturity Schedule",
+      "page": 2,
+      "section": "Refinancing Considerations",
+      "exactQuote": "The Term Loan A credit agreement permits prepayment at par without penalty. Any refinancing of the term loan through capital markets issuance would require compliance with the existing negative pledge and limitation on liens covenants in the outstanding senior notes indentures.",
+      "label": "[Maturity Schedule, p.2]"
+    },
+    {
+      "id": "cit-dcm-mat-3",
+      "documentId": "dcm-doc-cash-flow-statements",
+      "documentName": "Salesforce Inc. Audited Cash Flow Statements FY2022-FY2024",
+      "shortName": "Cash Flow Statements",
+      "page": 4,
+      "section": "Cash Flows from Operating Activities",
+      "exactQuote": "Net cash provided by operating activities was $1,280 million in FY2024, compared to $1,195 million in FY2023 and $1,085 million in FY2022, reflecting improving operating margins and disciplined working capital management.",
+      "label": "[Cash Flow Statements, p.4]"
+    },
+    {
+      "id": "cit-dcm-mat-4",
+      "documentId": "dcm-doc-debt-maturity-schedule",
+      "documentName": "Debt Maturity Schedule",
+      "shortName": "Maturity Schedule",
+      "page": 3,
+      "section": "Pro Forma Maturity Analysis",
+      "exactQuote": "A hypothetical $1.8 billion refinancing of the Term Loan A with a split 7-year/10-year unsecured bond offering would extend the weighted average debt maturity from 3.4 years to 6.8 years and reduce floating rate exposure from 56% to 3% of total debt.",
+      "label": "[Maturity Schedule, p.3]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "Maturity Concentration Ratio",
+      "steps": "- FY2027 Total Maturities: $1,830M\n- Total Outstanding Debt: $3,200M\n- Concentration Ratio: $1,830M / $3,200M = 57.2%\n- Industry Guideline: No single year should exceed 25% of total debt\n- Salesforce Excess: 57.2% - 25% = 32.2pp above threshold\n- Conclusion: Maturity profile is highly concentrated and requires proactive management",
+      "result": "**57.2% of total debt matures in FY2027 — more than double the 25% industry guideline for single-year concentration**"
+    },
+    {
+      "title": "Weighted Average Maturity Extension (Option A)",
+      "steps": "- Current WAM: (0.35×$35M + 1.35×$1,830M + 2.35×$25M + 3.35×$500M + 5.5×$810M) / $3,200M = 3.4 years\n- Pro Forma WAM: (0.35×$35M + 1.35×$30M + 2.35×$25M + 3.35×$500M + 5.5×$245M + 7.0×$900M + 10.0×$900M + 8.5×$565M) / $3,200M = 6.8 years\n- Extension: 6.8 - 3.4 = 3.4 years",
+      "result": "**Weighted average maturity extends from 3.4 years to 6.8 years (+3.4 years) under Option A**"
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "cit-dcm-mat-1",
+      "text": "Aggregate contractual maturities show $1,830M due in FY2027, representing the critical maturity wall.",
+      "context": "From the debt maturity schedule showing the single-year concentration that drives the refinancing thesis."
+    },
+    {
+      "citationId": "cit-dcm-mat-3",
+      "text": "Operating cash flow of $1,280M in FY2024 is insufficient to organically retire the $1,800M term loan.",
+      "context": "From audited cash flow statements demonstrating that capital markets access is required to address the maturity."
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "Maturity schedule sourced from audited financial statements and credit agreement documentation. All dates and amounts verified against disclosed debt instruments. Pro forma analysis uses actual outstanding balances.",
+  "assumptions": [
+    "No voluntary prepayments assumed between now and maturity dates",
+    "Finance lease payment estimates based on disclosed lease schedules",
+    "Pro forma refinancing assumes par redemption of term loan (no prepayment penalty per credit agreement)",
+    "New bond pricing assumed at current IG market levels for A-rated issuers",
+    "Share buyback and capex assumptions based on management guidance and historical patterns"
+  ],
+  "relatedQuestions": [
+    "What is the use of proceeds for the new debt?",
+    "Is this an opportunistic refinancing to lock in lower rates?",
+    "Is operating cash flow sufficient to service total pro forma debt?"
+  ]
+}

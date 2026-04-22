@@ -1,0 +1,99 @@
+{
+  "id": "cr-bs-net-worth",
+  "matchKeywords": ["net worth", "strong and stable", "equity strength", "tangible net worth", "shareholders equity"],
+  "matchThreshold": 0.3,
+  "summary": "Salesforce Inc.'s **total shareholders' equity grew from $46.8B (FY2023) to $59.6B (FY2025)**, reflecting a **27.4% increase** over three years. **Tangible net worth** stands at **$17.2B** after deducting $42.4B in intangible assets and goodwill, which warrants close monitoring given the acquisition-heavy growth strategy.",
+  "detailedAnalysis": "## Net Worth & Equity Strength Assessment\n\nSalesforce Inc.'s equity position has demonstrated consistent growth over the review period, supported by strong retained earnings accumulation and disciplined capital return programs.\n\n## Three-Year Equity Trend\n\n| Metric | FY2023 | FY2024 | FY2025 |\n|--------|--------|--------|--------|\n| Total Shareholders' Equity | $46.8B | $53.4B | $59.6B |\n| Goodwill | $32.1B | $33.8B | $34.6B |\n| Other Intangible Assets | $8.9B | $8.1B | $7.8B |\n| **Tangible Net Worth** | **$5.8B** | **$11.5B** | **$17.2B** |\n| Retained Earnings | $7.2B | $14.9B | $22.8B |\n\nThe year-over-year growth in equity is primarily attributable to strong net income performance, with FY2025 net income of approximately $8.5B {{cit:nw-cit-1}} flowing into retained earnings. Share repurchase programs partially offset this growth, with $9.2B returned to shareholders through buybacks over the three-year period {{cit:nw-cit-2}}.\n\n## Tangible Net Worth Analysis\n\nWhile total equity appears robust at $59.6B, the **tangible net worth of $17.2B** is significantly lower due to $42.4B in combined goodwill and intangible assets {{cit:nw-cit-3}}. This is a key consideration for credit purposes:\n\n- **Goodwill** of $34.6B represents approximately 58% of total equity, stemming largely from the Slack and Tableau acquisitions\n- **Other intangible assets** of $7.8B include acquired technology, customer relationships, and trade names that are being amortized\n- **Tangible net worth has tripled** from $5.8B to $17.2B over three years, a positive trajectory\n\n## Credit Implications\n\n- **Strength**: Consistent equity growth and improving tangible net worth trend provide a strengthening credit cushion {{cit:nw-cit-4}}\n- **Risk**: Heavy intangible asset concentration means a goodwill impairment event could materially reduce equity. Annual impairment testing showed no impairment through FY2025 {{cit:nw-cit-5}}\n- **Recommendation**: Credit covenants should reference tangible net worth rather than total equity to protect against impairment risk\n\n## Equity Composition\n\n| Component | FY2025 Amount | % of Total Equity |\n|-----------|--------------|--------------------|\n| Common Stock & APIC | $41.3B | 69.3% |\n| Retained Earnings | $22.8B | 38.3% |\n| Treasury Stock | ($3.1B) | (5.2%) |\n| AOCI | ($1.4B) | (2.4%) |\n| **Total Equity** | **$59.6B** | **100.0%** |",
+  "citations": [
+    {
+      "id": "nw-cit-1",
+      "documentId": "cr-doc-annual-balance-sheets",
+      "documentName": "Annual Audited Balance Sheets (FY2023–FY2025)",
+      "shortName": "Annual BS",
+      "page": 4,
+      "section": "Consolidated Statements of Operations",
+      "exactQuote": "Net income attributable to Salesforce Inc. for the fiscal year ended January 31, 2025 was $8,491 million, compared to $7,632 million in FY2024 and $1,444 million in FY2023.",
+      "label": "[Annual BS, p.4]"
+    },
+    {
+      "id": "nw-cit-2",
+      "documentId": "cr-doc-annual-balance-sheets",
+      "documentName": "Annual Audited Balance Sheets (FY2023–FY2025)",
+      "shortName": "Annual BS",
+      "page": 18,
+      "section": "Stockholders' Equity – Share Repurchase Program",
+      "exactQuote": "Under the share repurchase program authorized by the Board in March 2023, the Company repurchased approximately 28 million shares for an aggregate consideration of $9.2 billion through January 31, 2025.",
+      "label": "[Annual BS, p.18]"
+    },
+    {
+      "id": "nw-cit-3",
+      "documentId": "cr-doc-annual-balance-sheets",
+      "documentName": "Annual Audited Balance Sheets (FY2023–FY2025)",
+      "shortName": "Annual BS",
+      "page": 3,
+      "section": "Consolidated Balance Sheets – Assets",
+      "exactQuote": "Goodwill was $34,582 million and other intangible assets, net, were $7,814 million as of January 31, 2025, representing approximately 42% of total assets.",
+      "label": "[Annual BS, p.3]"
+    },
+    {
+      "id": "nw-cit-4",
+      "documentId": "cr-doc-quarterly-balance-sheets",
+      "documentName": "Quarterly Balance Sheets for Trend Analysis",
+      "shortName": "Quarterly BS",
+      "page": 2,
+      "section": "Stockholders' Equity Summary",
+      "exactQuote": "Total stockholders' equity increased sequentially in each of the last twelve quarters, from $46.8 billion at Q4 FY2023 to $59.6 billion at Q4 FY2025.",
+      "label": "[Quarterly BS, p.2]"
+    },
+    {
+      "id": "nw-cit-5",
+      "documentId": "cr-doc-annual-balance-sheets",
+      "documentName": "Annual Audited Balance Sheets (FY2023–FY2025)",
+      "shortName": "Annual BS",
+      "page": 22,
+      "section": "Note 7 – Goodwill and Intangible Assets",
+      "exactQuote": "The Company performed its annual goodwill impairment assessment as of November 1, 2024 and concluded that the fair value of each reporting unit substantially exceeded its carrying amount; accordingly, no impairment was recognized.",
+      "label": "[Annual BS, p.22]"
+    }
+  ],
+  "calculations": [
+    {
+      "label": "Tangible Net Worth (FY2025)",
+      "formula": "Total Shareholders' Equity - Goodwill - Other Intangible Assets",
+      "inputs": { "totalEquity": 59600, "goodwill": 34600, "otherIntangibles": 7800 },
+      "result": "$17,200M ($17.2B)",
+      "methodology": "Step 1: Start with total shareholders' equity of $59.6B as reported on the audited balance sheet. Step 2: Subtract goodwill of $34.6B, which is not readily convertible to cash and subject to impairment risk. Step 3: Subtract other intangible assets (net) of $7.8B, including acquired technology and customer relationships. Step 4: The resulting tangible net worth of $17.2B represents the equity cushion available to creditors excluding intangible assets."
+    },
+    {
+      "label": "Tangible Net Worth Growth Rate (FY2023 to FY2025)",
+      "formula": "(TNW_FY2025 - TNW_FY2023) / TNW_FY2023 × 100",
+      "inputs": { "tnwFY2025": 17200, "tnwFY2023": 5800 },
+      "result": "196.6%",
+      "methodology": "Step 1: Calculate the change in tangible net worth: $17.2B - $5.8B = $11.4B. Step 2: Divide by the base year (FY2023) tangible net worth: $11.4B / $5.8B = 1.966. Step 3: Express as percentage: 196.6% growth. This nearly 3x increase in tangible net worth demonstrates significant improvement in the credit cushion available to lenders over the review period."
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "nw-cit-3",
+      "excerpt": "As of January 31, 2025, goodwill was $34,582 million and other intangible assets, net, were $7,814 million, representing approximately 42% of total assets. Goodwill is primarily attributable to the acquisitions of Slack Technologies ($26.5B total consideration, completed July 2021) and Tableau Software ($15.7B total consideration, completed August 2019). The Company evaluates goodwill for impairment annually on November 1 or whenever events or changes in circumstances indicate that the carrying value may not be recoverable.",
+      "context": "The heavy concentration of intangible assets relative to total equity is the primary reason tangible net worth is significantly lower than total equity. This excerpt establishes the source of goodwill and the ongoing impairment testing framework, both critical for assessing the durability of reported equity values."
+    },
+    {
+      "citationId": "nw-cit-4",
+      "excerpt": "Total stockholders' equity increased sequentially in each of the last twelve quarters, from $46.8 billion at Q4 FY2023 to $59.6 billion at Q4 FY2025. The growth was driven by net income accumulation averaging approximately $2.0 billion per quarter in FY2025, partially offset by share repurchases and dividend payments. No quarter showed a decline in equity, indicating consistent profitability and disciplined capital management.",
+      "context": "This quarterly trend data confirms that the net worth growth is not the result of one-time events but rather sustained operational performance. The absence of any quarterly equity decline over 12 consecutive quarters is a strong positive indicator for credit purposes."
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "Analysis is based on three years of audited annual balance sheets with consistent data across quarterly reporting periods. Net worth trend is clear and well-documented with no anomalies requiring significant estimation or adjustment.",
+  "assumptions": [
+    "Goodwill and intangible asset valuations are based on management's annual impairment testing and have not been independently reassessed for this analysis",
+    "Treasury stock is reflected at cost basis and does not represent current market value of repurchased shares",
+    "No off-balance-sheet commitments or contingent liabilities have been identified that would materially reduce effective net worth"
+  ],
+  "relatedQuestions": [
+    "What is the goodwill impairment risk if the Company's market capitalization declines significantly?",
+    "How does the tangible net worth compare to the proposed credit facility size?",
+    "What are the minimum net worth or tangible net worth covenants in existing credit agreements?"
+  ]
+}

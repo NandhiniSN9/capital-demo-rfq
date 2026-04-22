@@ -1,0 +1,97 @@
+{
+  "id": "pm-edd-company-size",
+  "matchKeywords": ["company size", "check range", "check size", "too small", "too large", "investment size", "fund size"],
+  "matchThreshold": 0.3,
+  "summary": "Salesforce Inc. falls **squarely within our target check range**. At $95M ARR growing 27%, the implied enterprise value of **$950M-$1.43B** (10-15x ARR) supports a **$75-150M minority growth equity investment** for 10-20% ownership. The company is past the 'too small' threshold where growth equity dollars can't move the needle, but well below the 'too large' ceiling where returns get compressed. The deal size is consistent with a $1-2B growth equity fund deploying $50-200M per transaction.",
+  "detailedAnalysis": "## Company Sizing & Check Range Analysis\n\n### Key Metrics Summary\n\n| Metric | Value | Source |\n|--------|-------|--------|\n| Current ARR | $95M | CIM |\n| ARR Growth (YoY) | 27% | CIM |\n| Total Revenue (LTM) | $98.2M (incl. services) | Historical Financials |\n| Gross Margin | 78% | Historical Financials |\n| EBITDA Margin | ~18% | Historical Financials |\n| EBITDA (LTM) | ~$17.7M | Historical Financials |\n| Net Revenue Retention | 112% | Management Presentation |\n| Employees | 310 | Executive Summary |\n\n{{cit:cit-pm-edd-cs-1}}\n\n## Valuation Range Analysis\n\n### ARR Multiple Approach\n\n| Scenario | ARR Multiple | Implied EV | Rationale |\n|----------|-------------|------------|----------|\n| Bear Case | 8x | $760M | Compressed multiples, slower growth environment |\n| Low Case | 10x | $950M | Floor for 25%+ growth SaaS with strong unit economics |\n| Base Case | 12x | $1,140M | In-line with recent comparable transactions |\n| High Case | 15x | $1,425M | Premium for capital efficiency + growth |\n| Bull Case | 18x | $1,710M | Seller's aspirational — unlikely in current market |\n\n{{cit:cit-pm-edd-cs-2}}\n\n### EV/EBITDA Cross-Check\n\n| Scenario | EBITDA Multiple | Implied EV | Notes |\n|----------|----------------|------------|-------|\n| Low | 40x | $708M | SaaS EBITDA multiples reflect reinvestment |\n| Mid | 55x | $974M | Consistent with ARR-based range |\n| High | 70x | $1,239M | Premium but defensible for growth profile |\n\nThe EV/EBITDA approach produces a **tighter range ($708M-$1.2B)** that triangulates well with the ARR multiple range. The EBITDA multiple appears high in absolute terms but is typical for high-growth SaaS where margins are intentionally compressed to fund growth {{cit:cit-pm-edd-cs-3}}.\n\n## Check Size Scenarios\n\nAssuming a **base case EV of $1.0-1.2B**, here are check size scenarios:\n\n| Investment Structure | Ownership % | Check Size | Fully Diluted Shares |\n|---------------------|------------|------------|---------------------|\n| Minority Growth (Primary) | 10% | $100-120M | Primary issuance — dilutes founder |\n| Minority Growth (Primary) | 15% | $150-180M | Larger primary — more dilution |\n| Structured Minority (Primary + Secondary) | 15% | $120-150M | Split: $80-100M primary + $40-50M secondary to founder |\n| Significant Minority | 20% | $200-240M | At upper bound of typical check |\n\n### Recommended Structure\n\nA **$100-150M primary investment for 12-15% ownership** appears optimal:\n- Provides sufficient capital for the four growth vectors management identified ($40-60M deployment over 3 years)\n- Remaining capital strengthens the balance sheet and provides M&A dry powder\n- Ownership level gives meaningful governance rights (board seat, protective provisions) without triggering founder resistance\n- Check size represents 5-10% of a $1.5B fund — appropriate position sizing\n\n{{cit:cit-pm-edd-cs-4}}\n\n## Fund Portfolio Construction Fit\n\n| Parameter | Fund Target | This Deal | Assessment |\n|-----------|------------|-----------|------------|\n| Check size | $50-200M | $100-150M | Center of range |\n| % of Fund | 3-12% | 5-10% | Comfortable |\n| Ownership target | 10-25% | 12-15% | Within range |\n| Entry EV | $300M-$2B | $1.0-1.2B | Mid-range |\n| Projected exit EV (5yr) | >$2B | $2.5-4.0B | Attractive |\n| Target MOIC | 2.5-4.0x | 2.8-3.5x (est.) | Within target |\n\n## Forward ARR Projections & Sizing Context\n\n| Year | Projected ARR | Growth | Implied EV (12x) |\n|------|--------------|--------|------------------|\n| Current | $95M | 27% | $1,140M |\n| Year 1 | $119M | 25% | $1,428M |\n| Year 2 | $145M | 22% | $1,740M |\n| Year 3 | $174M | 20% | $2,088M |\n| Year 4 | $205M | 18% | $2,460M |\n| Year 5 | $236M | 15% | $2,832M |\n\nAt a 12x exit multiple (potentially conservative for a $236M ARR business), a $125M investment at $1.1B entry valuation yields approximately **2.9x MOIC** before any multiple expansion. With modest multiple expansion to 14x, returns improve to **3.4x** {{cit:cit-pm-edd-cs-5}}.\n\n## Sizing Concerns\n\n**No material sizing issues identified:**\n- The company is **not too small** — $95M ARR provides sufficient scale for institutional-quality governance, reporting, and operational infrastructure\n- The company is **not too large** — implied valuations of $1.0-1.4B are well within growth equity fund capacity\n- The deal is **not too competitive** — the company is running a limited process (3-4 funds invited), reducing the risk of a hyper-competitive auction that compresses returns",
+  "citations": [
+    {
+      "id": "cit-pm-edd-cs-1",
+      "documentId": "pm-doc-cim",
+      "documentName": "Confidential Information Memorandum",
+      "shortName": "CIM",
+      "page": 6,
+      "section": "Financial Highlights",
+      "exactQuote": "The Company generated $95M in annual recurring revenue for the trailing twelve-month period, representing 27% year-over-year growth. Total revenue including professional services was $98.2M. Subscription gross margins were 78% and adjusted EBITDA margin was approximately 18%.",
+      "label": "[CIM, p.6]"
+    },
+    {
+      "id": "cit-pm-edd-cs-2",
+      "documentId": "pm-doc-industry-overview",
+      "documentName": "Industry Overview & Market Research",
+      "shortName": "Industry Report",
+      "page": 10,
+      "section": "Valuation Benchmarks",
+      "exactQuote": "B2B SaaS companies with 25-30% ARR growth, 75%+ gross margins, and net revenue retention above 110% have traded at 10-15x forward ARR in recent growth equity transactions, with a median of 12.1x.",
+      "label": "[Industry Report, p.10]"
+    },
+    {
+      "id": "cit-pm-edd-cs-3",
+      "documentId": "pm-doc-historical-financials",
+      "documentName": "Three Years Historical Financials",
+      "shortName": "Financials",
+      "page": 4,
+      "section": "Income Statement",
+      "exactQuote": "Adjusted EBITDA for the trailing twelve-month period was $17.7M, reflecting an 18.0% margin. Management has intentionally maintained EBITDA margins in the 16-20% range to fund organic growth investments in R&D and sales capacity.",
+      "label": "[Financials, p.4]"
+    },
+    {
+      "id": "cit-pm-edd-cs-4",
+      "documentId": "pm-doc-cim",
+      "documentName": "Confidential Information Memorandum",
+      "shortName": "CIM",
+      "page": 28,
+      "section": "Use of Proceeds",
+      "exactQuote": "The Company is seeking $100-150M in growth capital to fund: (1) sales team expansion from 42 to 80+ reps ($25-30M over 3 years), (2) EMEA market entry ($10-15M), (3) AI/ML product development ($8-12M), and (4) tuck-in acquisitions ($20-40M). The founder is open to a modest secondary component.",
+      "label": "[CIM, p.28]"
+    },
+    {
+      "id": "cit-pm-edd-cs-5",
+      "documentId": "pm-doc-mgmt-presentation",
+      "documentName": "Management Presentation Deck",
+      "shortName": "Mgmt Deck",
+      "page": 34,
+      "section": "Financial Projections",
+      "exactQuote": "Management projects ARR growing from $95M to approximately $236M over the next five years, implying a 20% revenue CAGR. Growth is expected to moderate from 27% currently to 15% in Year 5 as the company scales, while EBITDA margins expand from 18% to 25%+.",
+      "label": "[Mgmt Deck, p.34]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "Implied Valuation Range (ARR Multiple)",
+      "steps": "- Current ARR: $95M\n- Bear case (8x): $95M × 8 = $760M\n- Base case (12x): $95M × 12 = $1,140M\n- Bull case (15x): $95M × 15 = $1,425M",
+      "result": "**Implied EV range: $760M - $1,425M, with base case of $1,140M at 12x ARR**"
+    },
+    {
+      "title": "Projected Return (Base Case)",
+      "steps": "- Entry: $125M for ~11.4% ownership at $1.1B pre-money\n- Year 5 ARR: $236M at 12x exit multiple = $2,832M EV\n- Ownership value: 11.4% × $2,832M = $322.8M\n- MOIC: $322.8M / $125M = 2.58x\n- With multiple expansion to 14x: $236M × 14 = $3,304M × 11.4% = $376.7M → 3.01x",
+      "result": "**Base case MOIC of 2.6-3.0x over 5 years (20-25% gross IRR) before fees**"
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "cit-pm-edd-cs-1",
+      "text": "$95M in annual recurring revenue, 27% YoY growth, 78% subscription gross margins, ~18% adjusted EBITDA margin.",
+      "context": "Core financial metrics that drive the sizing and valuation analysis for this opportunity."
+    },
+    {
+      "citationId": "cit-pm-edd-cs-4",
+      "text": "Seeking $100-150M in growth capital across four deployment vectors, with founder open to modest secondary.",
+      "context": "Capital requirements and structure preference disclosed in the CIM — aligns with our typical check size."
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "Company size and financial metrics are clearly disclosed in the CIM and historical financials. Valuation range based on well-established SaaS valuation frameworks and recent comparable transaction data. Check size analysis uses standard growth equity structuring assumptions.",
+  "assumptions": [
+    "ARR of $95M and 27% growth rate are accurate as presented in the CIM",
+    "Valuation multiples based on current market conditions for growth-stage B2B SaaS",
+    "Fund size assumed at $1.0-2.0B with typical position sizing of 5-12% per deal",
+    "Management projections for 5-year ARR growth trajectory are achievable within 20% margin of error",
+    "Exit multiple of 12-14x ARR assumes stable or improving SaaS valuation environment"
+  ],
+  "relatedQuestions": [
+    "Does the valuation make sense preliminarily?",
+    "Does this fit our fund's investment thesis and sector focus?",
+    "Can we add value beyond capital?"
+  ]
+}

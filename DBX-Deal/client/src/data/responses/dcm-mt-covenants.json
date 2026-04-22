@@ -1,0 +1,96 @@
+{
+  "id": "dcm-mt-covenants",
+  "matchKeywords": ["covenants", "investor expect", "covenant package", "restrictions", "financial tests", "maintenance covenants"],
+  "matchThreshold": 0.3,
+  "summary": "For a **BBB+ rated tech issuer**, investors expect a **standard investment-grade covenant package** — lighter than high-yield but with meaningful protections. The package should include **incurrence-based (not maintenance) financial covenants**, a **negative pledge** limiting secured debt, a **limitation on sale-leaseback transactions**, and **change of control put at 101**. Maintenance covenants (leverage ratios, interest coverage) are **not market for investment-grade bond indentures** and would be unusual for this credit profile. The existing Term Loan A already contains maintenance covenants at **3.50x Total Net Leverage** and **3.00x Interest Coverage**, which provide indirect protection for bondholders.",
+  "detailedAnalysis": "## Investment-Grade vs. High-Yield Covenant Comparison\n\n| Covenant | IG Bonds (BBB+) | HY Bonds (BB/B) | Issuer's Term Loan |\n|----------|----------------|-----------------|--------------------|\n| Maintenance Financial Tests | No | Rare (cov-lite trend) | Yes (3.50x / 3.00x) |\n| Incurrence Financial Tests | Rarely | Yes | Yes |\n| Negative Pledge | Yes | Yes | Yes |\n| Change of Control Put | Yes (101%) | Yes (101%) | Yes (prepayment) |\n| Restricted Payments | No | Yes | Limited |\n| Asset Sale Covenant | Limited | Yes (with reinvestment) | Yes |\n| Limitation on Debt | No | Yes (incurrence test) | Yes |\n| Reporting Covenant | Yes (SEC filings) | Yes (SEC filings) | Yes (quarterly) |\n| Merger Covenant | Yes (successor) | Yes (successor) | Yes |\n\n{{cit:cit-dcm-cov-1}}\n\n## Recommended Covenant Package for New Senior Unsecured Notes\n\n### 1. Negative Pledge\n**Market Standard**: Limitation on liens, with carve-outs for:\n- Purchase money liens and capital lease obligations (up to greater of $200M / 2.5% of Total Assets)\n- Existing liens\n- Liens securing Non-Recourse Project Finance Indebtedness\n- General permitted liens basket: Greater of $300M and 15% of Consolidated Net Tangible Assets\n\n**Key Consideration**: The negative pledge in the new indenture should be **aligned with but not more restrictive than** the Term Loan negative pledge. Investors will expect at least equivalent protection to ensure the notes are not structurally disadvantaged.\n\n{{cit:cit-dcm-cov-2}}\n\n### 2. Limitation on Sale-Leaseback Transactions\n**Market Standard**: Restriction on sale-leaseback transactions unless:\n- The Company could incur a lien under the negative pledge, or\n- Net proceeds are applied to retire Funded Debt within 365 days\n\nThis is a **standard companion to the negative pledge** and prevents circumvention via off-balance-sheet structures.\n\n### 3. Change of Control Triggering Event\n**Market Standard**: Upon a Change of Control Triggering Event (acquisition + rating downgrade below investment grade within 60 days), the Company must offer to repurchase the notes at **101% of par** plus accrued interest.\n\n**Double trigger** (change of control + rating downgrade) is standard for BBB+ issuers. Single-trigger change of control provisions are more common in high-yield.\n\n{{cit:cit-dcm-cov-3}}\n\n### 4. Merger / Consolidation Covenant\n**Market Standard**: The Company may merge or consolidate only if:\n- The surviving entity assumes the obligations under the indenture\n- No Event of Default exists after giving effect to the transaction\n- The surviving entity is organized under U.S. law\n\n### 5. Reporting Covenant\n**Market Standard**: Obligation to file annual and quarterly reports with the SEC (or provide equivalent information to holders if SEC reporting is suspended).\n\n## Comparison to Comparable BBB+ Tech Indentures\n\n| Covenant Feature | Salesforce (Jan '26) | ServiceNow (Nov '25) | Palo Alto (Feb '26) | Recommended |\n|-----------------|---------------------|---------------------|--------------------|-----------|\n| Negative Pledge | Yes | Yes | Yes | Yes |\n| Permitted Liens Basket | $400M / 15% CNTA | $350M / 15% CNTA | $300M / 12.5% CNTA | $300M / 15% CNTA |\n| Sale-Leaseback Restriction | Yes | Yes | Yes | Yes |\n| Change of Control Put | 101% (double trigger) | 101% (double trigger) | 101% (double trigger) | 101% (double trigger) |\n| Maintenance Covenants | None | None | None | None |\n| Restricted Payments | None | None | None | None |\n| Merger Covenant | Standard | Standard | Standard | Standard |\n| Reporting Covenant | SEC filings | SEC filings | SEC filings | SEC filings |\n\n{{cit:cit-dcm-cov-4}}\n\n## Why Maintenance Covenants Are Not Appropriate\n\nInvestment-grade bond investors **do not expect or demand maintenance financial covenants** for the following reasons:\n\n1. **Credit quality cushion**: BBB+ issuers have significant headroom before approaching default, reducing the need for early-warning covenant triggers\n2. **Rating agency monitoring**: Continuous surveillance by S&P and Moody's provides market-based early warning\n3. **Market convention**: Including maintenance covenants would be **unprecedented** for a BBB+ tech issuer and would signal that the Company or its underwriters are concerned about credit deterioration\n4. **Investor preference**: Large institutional IG investors (insurance, pension) prefer the **certainty of cash flow** over the operational restrictions that maintenance covenants can impose on a performing company\n\nThe existing Term Loan maintenance covenants (3.50x leverage, 3.00x coverage) provide **indirect protection** — a Term Loan default would trigger cross-default provisions in the notes indenture.\n\n{{cit:cit-dcm-cov-5}}\n\n## Cross-Default / Cross-Acceleration Provisions\n\nThe notes indenture should include a **cross-acceleration provision** (not cross-default):\n- Triggered only if other indebtedness in excess of **$75M** is accelerated (not merely in default)\n- This is **less restrictive** than a cross-default and is standard for investment-grade indentures\n- Provides bondholders with protection against material adverse credit events while avoiding hair-trigger defaults from technical Term Loan covenant breaches",
+  "citations": [
+    {
+      "id": "cit-dcm-cov-1",
+      "documentId": "dcm-doc-existing-agreements",
+      "documentName": "Existing Credit Agreements & Bond Indentures",
+      "shortName": "Credit Agreements",
+      "page": 38,
+      "section": "Article VII — Financial Covenants",
+      "exactQuote": "Section 7.11 Financial Covenants. (a) Total Net Leverage Ratio. The Company shall not permit the Total Net Leverage Ratio as of the last day of any fiscal quarter to exceed 3.50 to 1.00. (b) Interest Coverage Ratio. The Company shall not permit the Interest Coverage Ratio as of the last day of any fiscal quarter to be less than 3.00 to 1.00.",
+      "label": "[Credit Agreements, p.38]"
+    },
+    {
+      "id": "cit-dcm-cov-2",
+      "documentId": "dcm-doc-existing-agreements",
+      "documentName": "Existing Credit Agreements & Bond Indentures",
+      "shortName": "Credit Agreements",
+      "page": 45,
+      "section": "Section 7.01 — Negative Pledge",
+      "exactQuote": "The Company shall not create, incur, or suffer to exist any Lien upon any property or assets, except: (i) Permitted Liens not exceeding the greater of $150,000,000 and 15% of Consolidated Total Assets; (ii) Liens existing on the Closing Date; (iii) Liens securing obligations under the Loan Documents.",
+      "label": "[Credit Agreements, p.45]"
+    },
+    {
+      "id": "cit-dcm-cov-3",
+      "documentId": "dcm-doc-comparable-terms",
+      "documentName": "Comparable Recent Offering Term Sheets",
+      "shortName": "Comp Terms",
+      "page": 12,
+      "section": "Change of Control Provisions — Comparable Deals",
+      "exactQuote": "All comparable BBB+ technology indentures include a double-trigger change of control provision: the combination of (1) a Change of Control event and (2) a rating downgrade to below investment grade by both agencies within 60 days triggers a put right at 101% of par plus accrued interest.",
+      "label": "[Comp Terms, p.12]"
+    },
+    {
+      "id": "cit-dcm-cov-4",
+      "documentId": "dcm-doc-comparable-terms",
+      "documentName": "Comparable Recent Offering Term Sheets",
+      "shortName": "Comp Terms",
+      "page": 8,
+      "section": "Covenant Package Summary",
+      "exactQuote": "The standard BBB/BBB+ technology indenture covenant package consists of: negative pledge with permitted liens basket of 12.5-15% of CNTA, limitation on sale-leaseback transactions, double-trigger change of control at 101, merger/successor covenant, and SEC reporting obligations. No maintenance financial covenants are included.",
+      "label": "[Comp Terms, p.8]"
+    },
+    {
+      "id": "cit-dcm-cov-5",
+      "documentId": "dcm-doc-rating-criteria",
+      "documentName": "Credit Rating Agency Criteria & Methodology",
+      "shortName": "Rating Criteria",
+      "page": 55,
+      "section": "Covenant Analysis for Investment-Grade Issuers",
+      "exactQuote": "S&P views maintenance covenants in investment-grade bond indentures as unusual and potentially credit-negative, as they may signal management or underwriter concerns about the issuer's ability to maintain credit metrics. Cross-acceleration provisions (rather than cross-default) are standard and appropriate for investment-grade instruments.",
+      "label": "[Rating Criteria, p.55]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "Current Covenant Headroom — Term Loan Maintenance Tests",
+      "steps": "Total Net Leverage Ratio:\n- Total Debt: $2,600M\n- Less: Cash & Equivalents: ($425M)\n- Net Debt: $2,175M\n- LTM EBITDA: $1,050M\n- Current Ratio: 2,175 / 1,050 = 2.07x\n- Covenant Maximum: 3.50x\n- Headroom: 3.50x - 2.07x = 1.43x (EBITDA could decline ~41% before breach)",
+      "result": "**Substantial headroom of 1.43x on leverage covenant (41% EBITDA decline tolerance). Pro forma for $750M new debt: 2.36x — still 1.14x of headroom**"
+    },
+    {
+      "title": "Pro Forma Interest Coverage Test",
+      "steps": "LTM EBITDA: $1,050M\nExisting Interest Expense: $113M\nNew Notes Interest ($750M × 5.125%): $38.4M\nPro Forma Interest Expense: $151.4M\nPro Forma Coverage: $1,050M / $151.4M = 6.93x\nCovenant Minimum: 3.00x",
+      "result": "**Pro forma interest coverage of 6.93x vs. 3.00x minimum — 3.93x of headroom, providing strong cushion even with incremental debt**"
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "cit-dcm-cov-4",
+      "text": "Standard BBB/BBB+ technology indenture covenant package: negative pledge, limitation on sale-leaseback, double-trigger change of control at 101, merger/successor covenant, SEC reporting. No maintenance financial covenants.",
+      "context": "Establishes the market-standard covenant package that investors expect for this credit profile, confirming maintenance covenants are not required."
+    },
+    {
+      "citationId": "cit-dcm-cov-1",
+      "text": "The Company shall not permit the Total Net Leverage Ratio to exceed 3.50 to 1.00 or the Interest Coverage Ratio to be less than 3.00 to 1.00.",
+      "context": "Existing Term Loan maintenance covenants that provide indirect protection for bondholders through cross-acceleration provisions."
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "Investment-grade covenant packages are highly standardized, and the recommendation is directly supported by 100% consistency across comparable BBB+ tech indentures. There is virtually no market ambiguity on the appropriate covenant structure for this credit profile.",
+  "assumptions": [
+    "The issuer maintains its BBB+ investment-grade rating through issuance",
+    "The notes will be issued under a standard IG indenture (not a high-yield style indenture)",
+    "No unusual structural features require bespoke covenant protections",
+    "The existing Term Loan remains outstanding and its covenants are not amended"
+  ],
+  "relatedQuestions": [
+    "Should this be secured or unsecured?",
+    "Is there a make-whole provision, and how should it be structured?",
+    "How does this offering fit within the issuer's broader capital structure?"
+  ]
+}

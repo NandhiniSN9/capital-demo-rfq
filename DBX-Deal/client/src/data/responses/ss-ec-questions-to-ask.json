@@ -1,0 +1,91 @@
+{
+  "id": "ss-ec-questions-to-ask",
+  "matchKeywords": ["questions should I ask", "ask management", "my question", "call questions", "what to ask"],
+  "matchThreshold": 0.3,
+  "summary": "We recommend **4 differentiated questions** targeting areas where management commentary was thin or where incremental data would most move client models. Priority areas: AI cohort retention dynamics, Consumer Products investment thesis, revenue pull-forward normalization, and DSO trajectory.",
+  "detailedAnalysis": "## Recommended Questions for Management\n\nBased on our analysis of the prepared remarks and Q&A session, we have identified four high-value questions that would generate the most differentiated insight for our client base. These target gaps between the narrative and the financials, areas where sell-side consensus lacks clarity, and topics management has actively avoided.\n\n### Question 1: AI Customer Cohort Retention\n\n**Suggested phrasing:** \"Can you help us understand retention dynamics within your AI customer base? Specifically, how does net revenue retention for your first AI cohort from early 2025 compare to customers adopting AI modules in the last two quarters?\"\n\n**Rationale:** Management highlighted **$180M in AI-specific bookings** {{cit:ss-qa-ai-bookings}} but provided no cohort-level retention data. The Street is modeling 130%+ NRR for AI customers uniformly, but early cohorts may be showing different expansion patterns than newer ones. This question forces disclosure of whether AI growth is deepening within existing accounts or primarily driven by new logos — a critical distinction for durability modeling.\n\n### Question 2: Consumer Products Investment Thesis\n\n**Suggested phrasing:** \"Consumer Products represents roughly 30% of total revenue but was not addressed in prepared remarks. Should we interpret this as a managed decline strategy, or is there a turnaround investment plan we should be modeling?\"\n\n**Rationale:** The complete absence of Consumer Products from CEO remarks {{cit:ss-remarks-consumer-gap}} is striking given its revenue contribution. Our channel checks suggest growing competitive pressure from specialized players. This question directly addresses whether the omission is strategic messaging or reflects a genuine deprioritization — either answer has significant model implications.\n\n### Question 3: Revenue Pull-Forward Normalization\n\n**Suggested phrasing:** \"You mentioned $42M in contract modifications that accelerated revenue into Q3. What is the normalized quarterly run rate for the Enterprise segment excluding these modifications, and should we expect a corresponding headwind in Q4?\"\n\n**Rationale:** The $42M pull-forward represents approximately **280 bps of the revenue beat** {{cit:ss-qa-pull-forward}}. Without understanding the normalized run rate, consensus Q4 estimates may be too high. This question generates a specific data point that would immediately feed into client models and potentially trigger estimate revisions.\n\n### Question 4: DSO Trajectory\n\n**Suggested phrasing:** \"DSO increased 4 days sequentially to 58 days despite strong billings growth. Is this a structural shift in payment terms related to larger Enterprise deals, or a timing issue you expect to normalize in Q4?\"\n\n**Rationale:** CFO deflected a similar question earlier in the call with general commentary about deal mix {{cit:ss-qa-dso-deflection}}. A more pointed framing forces specificity. Rising DSO alongside strong billings can indicate either positive mix shift (longer-term enterprise contracts) or deteriorating collection quality. The distinction matters for free cash flow modeling and working capital assumptions.\n\n## Prioritization Framework\n\n| Priority | Question | Differentiation Value | Model Impact |\n|----------|----------|----------------------|-------------|\n| 1 | AI Cohort Retention | Very High — no analyst has this data | NRR assumptions, revenue durability |\n| 2 | Consumer Products Thesis | High — consensus is ignoring this | Segment revenue forecasts |\n| 3 | Pull-Forward Normalization | High — directly impacts Q4 estimates | Near-term EPS estimates |\n| 4 | DSO Trajectory | Medium — FCF focused clients care | FCF and working capital models |\n\n## Why These Questions Stand Out\n\nMost analysts on the call focused on AI TAM sizing and margin trajectory — important but well-covered topics. Our recommended questions target the **information asymmetry** between what management wants to discuss and what clients need for positioning decisions. Each question is designed to generate a specific, quantifiable data point rather than qualitative commentary.",
+  "citations": [
+    {
+      "id": "ss-qa-ai-bookings",
+      "documentId": "ss-doc-qa-analysis",
+      "documentName": "Q&A Deep Dive Analysis",
+      "shortName": "Q&A Analysis",
+      "page": 3,
+      "section": "AI Product Discussion",
+      "exactQuote": "AI-specific bookings reached $180 million in the quarter, up from $120 million last quarter, with strong pipeline visibility into Q4.",
+      "label": "[Q&A Analysis, p.3]"
+    },
+    {
+      "id": "ss-remarks-consumer-gap",
+      "documentId": "ss-doc-mgmt-remarks",
+      "documentName": "Management Remarks Analysis",
+      "shortName": "Remarks Analysis",
+      "page": 2,
+      "section": "Topic Coverage Assessment",
+      "exactQuote": "Consumer Products, representing approximately 30% of consolidated revenue, received zero direct mentions in the CEO's prepared remarks — a notable departure from prior quarters.",
+      "label": "[Remarks Analysis, p.2]"
+    },
+    {
+      "id": "ss-qa-pull-forward",
+      "documentId": "ss-doc-qa-analysis",
+      "documentName": "Q&A Deep Dive Analysis",
+      "shortName": "Q&A Analysis",
+      "page": 5,
+      "section": "Revenue Quality Discussion",
+      "exactQuote": "We did benefit from approximately $42 million in contract modifications that pulled forward revenue recognition into Q3, primarily related to enterprise platform commitments.",
+      "label": "[Q&A Analysis, p.5]"
+    },
+    {
+      "id": "ss-qa-dso-deflection",
+      "documentId": "ss-doc-qa-analysis",
+      "documentName": "Q&A Deep Dive Analysis",
+      "shortName": "Q&A Analysis",
+      "page": 7,
+      "section": "Cash Flow and Working Capital",
+      "exactQuote": "On DSO, I'd point to the overall deal mix shifting toward larger enterprise agreements which naturally carry different payment structures. We remain very comfortable with our collections posture.",
+      "label": "[Q&A Analysis, p.7]"
+    },
+    {
+      "id": "ss-transcript-ai-frequency",
+      "documentId": "ss-doc-live-transcript",
+      "documentName": "Live Call Transcript",
+      "shortName": "Transcript",
+      "page": 1,
+      "section": "CEO Prepared Remarks",
+      "exactQuote": "This quarter demonstrated the transformative power of our AI platform across every dimension of our business.",
+      "label": "[Transcript, p.1]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "Pull-Forward Impact on Revenue Beat",
+      "steps": "- Reported revenue beat vs consensus: ~$65M\n- Contract modification pull-forward: $42M\n- Organic beat excluding pull-forward: $65M - $42M = $23M\n- Pull-forward as % of total beat: $42M / $65M = 64.6%",
+      "result": "**$42M pull-forward accounts for ~65% of the headline revenue beat, making normalized beat roughly $23M or ~150 bps**"
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "ss-qa-dso-deflection",
+      "text": "On DSO, I'd point to the overall deal mix shifting toward larger enterprise agreements which naturally carry different payment structures. We remain very comfortable with our collections posture. I think the important thing to focus on is the billings strength and the free cash flow generation, which speak for themselves.",
+      "context": "CFO response when pressed on the 4-day sequential DSO increase — notably deflected to other metrics rather than providing specific DSO guidance"
+    },
+    {
+      "citationId": "ss-remarks-consumer-gap",
+      "text": "Consumer Products, representing approximately 30% of consolidated revenue, received zero direct mentions in the CEO's prepared remarks — a notable departure from prior quarters where the segment received 2-3 minutes of dedicated commentary. The omission is particularly striking given recent competitive dynamics in the consumer space.",
+      "context": "Analysis of topic coverage gaps in prepared remarks, highlighting the Consumer Products absence as the most significant omission"
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "Questions are derived from clear gaps in management's prepared remarks and observable deflection patterns during the Q&A session, cross-referenced against consensus model assumptions",
+  "assumptions": [
+    "Analyst has not yet asked a question on the call and has one opportunity to do so",
+    "Client base is primarily long-only fundamental investors who update models quarterly",
+    "Consumer Products competitive dynamics referenced in our channel checks are directionally accurate"
+  ],
+  "relatedQuestions": [
+    "What did management emphasize or deflect in responses?",
+    "What incremental information emerged beyond the press release?",
+    "Is management's tone consistent with the numbers?",
+    "How does this call compare to prior quarters in tone and confidence?"
+  ]
+}

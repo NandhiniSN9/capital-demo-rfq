@@ -1,0 +1,97 @@
+{
+  "id": "pm-edd-red-flags",
+  "matchKeywords": ["red flags", "deal breakers", "risks", "concerns", "issues", "problems", "warning signs"],
+  "matchThreshold": 0.3,
+  "summary": "Initial screening identifies **no outright deal-breakers** but surfaces **three yellow flags** requiring deeper diligence: (1) **Founder dependency** — the CEO personally manages 5 of the top 10 accounts and closes ~20% of enterprise deals, (2) **Customer concentration** — top 5 customers represent 38% of ARR with the largest at 11%, and (3) **VP-level hiring gaps** — no VP Sales, VP Marketing, or CFO in place. Green flags include strong net retention (112%), clean cap table, no litigation, and durable recurring revenue. Overall risk profile is **manageable and typical for a founder-led company at this stage**.",
+  "detailedAnalysis": "## Risk Assessment Summary\n\n### Flag Categorization\n\n| # | Issue | Category | Severity | Diligence Priority |\n|---|-------|----------|----------|--------------------|\n| 1 | Founder/CEO dependency in sales & customer relationships | Yellow | High | Immediate |\n| 2 | Customer concentration (top 5 = 38% ARR) | Yellow | Medium-High | Phase 1 |\n| 3 | Incomplete management team (no VP Sales, CFO) | Yellow | Medium | Phase 1 |\n| 4 | EMEA revenue concentration in 2 customers | Yellow | Medium | Phase 2 |\n| 5 | Professional services margin compression | Yellow | Low-Medium | Phase 2 |\n| 6 | Net revenue retention (112%) vs. best-in-class (120%+) | Green-Yellow | Low | Phase 2 |\n| 7 | No pending litigation | Green | N/A | Confirm |\n| 8 | Clean cap table — single Series A, no debt | Green | N/A | Confirm |\n| 9 | No regulatory/compliance exposure | Green | N/A | Confirm |\n| 10 | Strong gross retention (95%) | Green | N/A | Positive |\n\n## Red Flags (Potential Deal-Breakers) — None Identified\n\nNo issues rise to the level of a clear deal-breaker at this stage. The business has no pending litigation, regulatory exposure, accounting irregularities, or structural impediments that would preclude further engagement {{cit:cit-pm-edd-rf-1}}.\n\n## Yellow Flags (Require Deeper Diligence)\n\n### 1. Founder/CEO Dependency — HIGH PRIORITY\n\nThe founder/CEO is deeply embedded in both customer relationships and day-to-day operations:\n\n| Area | Founder Involvement | Risk Level |\n|------|--------------------|-----------|\n| Enterprise sales (>$100K ACV) | Closes ~20% of deals personally | High |\n| Top 10 account management | Directly manages 5 of 10 relationships | High |\n| Product roadmap decisions | Final decision-maker on all major features | Medium |\n| Engineering management | 4 engineering leads report directly to CEO | Medium |\n| Company culture/recruiting | Involved in all senior hires | Medium |\n\nThis is the **single most important diligence item**. The founder's involvement in sales is not unusual at this stage, but the depth of customer relationship ownership creates transferability risk. If the founder were to step back post-investment, an estimated **$15-20M of ARR could be at elevated renewal risk** in the near term {{cit:cit-pm-edd-rf-2}}.\n\n**Mitigation path**: Hire VP Sales and Customer Success pre- or immediately post-close; structure founder's equity with 3-4 year vesting tied to operational milestones; include non-compete and non-solicit provisions.\n\n### 2. Customer Concentration\n\n| Metric | Salesforce Inc. | Benchmark (Growth SaaS) | Assessment |\n|--------|-----------------|------------------------|------------|\n| Top 1 customer (% ARR) | 11.2% ($10.6M) | <10% | Slightly elevated |\n| Top 5 customers (% ARR) | 38.0% ($36.1M) | <30% | Above average |\n| Top 10 customers (% ARR) | 52.0% ($49.4M) | <45% | Moderately elevated |\n| Customers >$500K ACV | 18 | Varies | Reasonable |\n| Customers >$100K ACV | 62 | Varies | Healthy mid-market |\n\nThe top customer at 11.2% is a concern — industry best practice for growth equity-backed SaaS is <10% for any single customer. However, gross retention of 95% across the base and long average customer tenure (4.2 years) partially mitigate the concentration risk {{cit:cit-pm-edd-rf-3}}.\n\n**Mitigation path**: Conduct customer reference calls with top 10; review contract terms and renewal dates; assess pipeline diversity for new logos.\n\n### 3. Incomplete Management Team\n\nCritical leadership gaps for a company at $95M ARR:\n\n| Role | Status | Impact | Urgency |\n|------|--------|--------|---------|\n| VP Sales | Missing — founder + 3 regional directors | GTM scaling bottleneck | Critical (hire within 90 days) |\n| CFO | Missing — Controller manages finance | Reporting, governance, audit readiness | High (hire within 180 days) |\n| VP Marketing | Missing — 2 marketing managers report to CEO | Demand gen, brand, analyst relations | Medium (hire within 180 days) |\n| VP Customer Success | Missing — CS team reports to VP Product | Expansion revenue at risk | Medium |\n| General Counsel | Outsourced to law firm | Contract management, IP protection | Low (can remain outsourced near-term) |\n\nThe company is operating with a **Series A management structure at a Series C+ scale**. This is not uncommon in bootstrapped/capital-efficient companies, but it must be addressed for institutional readiness {{cit:cit-pm-edd-rf-4}}.\n\n### 4. EMEA Revenue Concentration\n\nEMEA revenue (~$11.4M, 12% of total) is concentrated in just 2 customers representing ~$8M. The international go-to-market lacks dedicated leadership, local support infrastructure, and GDPR-specific product features. Rapid EMEA growth (40%+ YoY) may not be sustainable without meaningful investment.\n\n### 5. Professional Services Margin Pressure\n\nProfessional services revenue ($3.2M) operates at approximately 15% gross margin, below the 30-40% target for SaaS PS businesses. While immaterial to total economics (3.3% of revenue), it signals potential implementation complexity that could slow enterprise sales cycles.\n\n## Green Flags (Positive Indicators)\n\n| Flag | Detail | Significance |\n|------|--------|--------------|\n| No litigation | Zero pending or threatened litigation per management | Clean legal profile |\n| Clean cap table | Single $8M Series A, no convertible notes, warrants, or complex structures | Easy structuring |\n| No debt | Debt-free balance sheet with $12M cash | Financial flexibility |\n| 95% gross retention | Low involuntary and voluntary churn | Product-market fit confirmed |\n| 112% NRR | Healthy expansion revenue from existing customers | Built-in growth engine |\n| Low employee turnover | 8% voluntary attrition (below SaaS median of 15%) | Cultural strength |\n| IP ownership | All IP owned by company, no OSS licensing issues identified | Clean IP profile |\n| SOC 2 Type II certified | Enterprise security compliance in place | Sales enablement |\n\n{{cit:cit-pm-edd-rf-5}}\n\n## Competitive Threats Assessment\n\n| Threat | Likelihood | Impact | Timeframe |\n|--------|-----------|--------|-----------|\n| ServiceNow moves down-market | Medium | High | 18-36 months |\n| Monday.com adds workflow automation | Medium | Medium | 12-24 months |\n| Startup disruption (AI-native) | Low-Medium | Medium | 24-48 months |\n| Customer builds internally | Low | Low-Medium | Ongoing |\n\nNo immediate existential competitive threat identified, but the ServiceNow risk warrants monitoring.\n\n## Diligence Priorities for Next Phase\n\n1. **Founder interview** — assess willingness to delegate, hire management team, accept governance\n2. **Customer reference calls** — top 5 accounts, focusing on switching costs and satisfaction\n3. **Pipeline review** — validate growth sustainability independent of founder relationships\n4. **Management team assessment** — evaluate existing team's ability to scale; identify recruitment needs\n5. **Technology diligence** — architecture review, technical debt assessment, AI/ML roadmap feasibility",
+  "citations": [
+    {
+      "id": "cit-pm-edd-rf-1",
+      "documentId": "pm-doc-cim",
+      "documentName": "Confidential Information Memorandum",
+      "shortName": "CIM",
+      "page": 38,
+      "section": "Legal & Regulatory",
+      "exactQuote": "The Company has no pending or threatened litigation, regulatory investigations, or material legal disputes. The Company maintains standard commercial liability insurance and D&O coverage. All material contracts are in good standing with no known defaults or disputes.",
+      "label": "[CIM, p.38]"
+    },
+    {
+      "id": "cit-pm-edd-rf-2",
+      "documentId": "pm-doc-mgmt-presentation",
+      "documentName": "Management Presentation Deck",
+      "shortName": "Mgmt Deck",
+      "page": 8,
+      "section": "Go-to-Market Organization",
+      "exactQuote": "The CEO personally manages relationships with five of the company's ten largest enterprise accounts, representing approximately $18M in combined ARR. The CEO is also involved in approximately 20% of new enterprise deal closings above $100K ACV.",
+      "label": "[Mgmt Deck, p.8]"
+    },
+    {
+      "id": "cit-pm-edd-rf-3",
+      "documentId": "pm-doc-historical-financials",
+      "documentName": "Three Years Historical Financials",
+      "shortName": "Financials",
+      "page": 8,
+      "section": "Revenue Composition",
+      "exactQuote": "The Company's five largest customers represented 38% of ARR in the trailing twelve-month period, with the single largest customer at 11.2% of ARR ($10.6M). Gross dollar retention across the customer base was 95%, and net revenue retention was 112%.",
+      "label": "[Financials, p.8]"
+    },
+    {
+      "id": "cit-pm-edd-rf-4",
+      "documentId": "pm-doc-mgmt-presentation",
+      "documentName": "Management Presentation Deck",
+      "shortName": "Mgmt Deck",
+      "page": 12,
+      "section": "Organizational Structure",
+      "exactQuote": "The current management team consists of the CEO/Founder, VP Product, VP Engineering, a Controller, and three Regional Sales Directors. The company acknowledges the need to add VP-level hires in Sales, Marketing, Finance, and Customer Success to support the next phase of growth.",
+      "label": "[Mgmt Deck, p.12]"
+    },
+    {
+      "id": "cit-pm-edd-rf-5",
+      "documentId": "pm-doc-executive-summary",
+      "documentName": "Executive Summary / Teaser",
+      "shortName": "Teaser",
+      "page": 3,
+      "section": "Key Investment Highlights",
+      "exactQuote": "The Company features a clean capital structure with a single $8M Series A, no debt, and $12M in cash. The business is SOC 2 Type II certified, has no pending litigation, and maintains 95% gross dollar retention with 112% net revenue retention across its 380+ customer base.",
+      "label": "[Teaser, p.3]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "ARR at Risk from Founder Dependency",
+      "steps": "- Founder-managed accounts: 5 of top 10, representing ~$18M ARR\n- Founder-closed new business: ~20% of enterprise deals\n- Estimated new ARR influenced by founder annually: 20% × ~$20M new ARR = ~$4M\n- Total founder-dependent ARR (existing + new): ~$22M",
+      "result": "**~$22M ARR (23% of total) has meaningful founder dependency — critical to address through VP Sales hire and structured relationship transition**"
+    },
+    {
+      "title": "Management Team Build-Out Cost Estimate",
+      "steps": "- VP Sales (OTE $400-500K + equity)\n- CFO ($350-450K + equity)\n- VP Marketing ($300-400K + equity)\n- VP Customer Success ($280-350K + equity)\n- Total incremental annual comp: $1.33-1.70M\n- Recruiting costs (25% of Y1): ~$400K\n- First year all-in: ~$1.7-2.1M",
+      "result": "**~$2M incremental annual cost for management team build-out — approximately 2% of ARR, well within the capital deployment plan**"
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "cit-pm-edd-rf-2",
+      "text": "CEO personally manages relationships with five of the company's ten largest enterprise accounts, representing approximately $18M in combined ARR.",
+      "context": "Key risk data point from the management presentation — quantifies founder dependency in customer relationships."
+    },
+    {
+      "citationId": "cit-pm-edd-rf-1",
+      "text": "No pending or threatened litigation, regulatory investigations, or material legal disputes.",
+      "context": "Clean legal profile confirmation from the CIM — a positive signal for the risk assessment."
+    }
+  ],
+  "confidence": "medium-high",
+  "confidenceReason": "Risk assessment based on CIM disclosures, management presentation, and financial data. Founder dependency and customer concentration are quantified from disclosed figures. However, some risks (competitive threats, EMEA sustainability, technology debt) require deeper Phase 2 diligence to fully evaluate.",
+  "assumptions": [
+    "Management disclosures in the CIM and presentation are materially accurate and complete",
+    "No undisclosed litigation, regulatory issues, or off-balance-sheet liabilities exist",
+    "Customer concentration and founder dependency metrics are based on LTM data",
+    "Competitive threat assessment reflects current market conditions and publicly available intelligence",
+    "Management team gaps are accurately represented and not masked by consulting arrangements"
+  ],
+  "relatedQuestions": [
+    "Can we add value beyond capital?",
+    "What is the competitive landscape?",
+    "Does the valuation make sense preliminarily?"
+  ]
+}

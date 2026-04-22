@@ -1,0 +1,97 @@
+{
+  "id": "dcm-is-credit-spread",
+  "matchKeywords": ["credit spread", "spread", "yield", "pricing", "new issue concession", "fair value spread"],
+  "matchThreshold": 0.3,
+  "summary": "Based on Salesforce's **BBB+ / Baa1 rating**, enterprise software sector positioning, and strong credit metrics, the **fair value spread for a new 7-year issuance is T+115-130bps**. This incorporates a **new issue concession (NIC) of 10-12bps** over the interpolated secondary curve. At current Treasury levels (~4.10% for 7-year), the all-in yield would be approximately **5.25-5.40%**, with a likely coupon of **5.25% or 5.375%**. Recent comparable deals from ServiceNow (T+105) and Workday (T+120) frame the pricing range, with Salesforce expected to price between the two given its superior leverage but lower margins.",
+  "detailedAnalysis": "## Current Secondary Trading Levels\n\nSalesforce's existing bonds provide the anchor for new issuance pricing:\n\n| Bond | Coupon | Maturity | Price | YTW | OAS (bps) | G-Spread (bps) |\n|------|--------|----------|-------|-----|-----------|----------------|\n| CRM 3.70% '28 | 3.700% | Apr 2028 | 97.8 | 4.65% | T+88 | 92 |\n| CRM 4.95% '31 | 4.950% | Jul 2031 | 99.2 | 5.10% | T+108 | 112 |\n| CRM 5.25% '34 | 5.250% | Oct 2034 | 98.5 | 5.45% | T+128 | 134 |\n\n{{cit:cit-dcm-is-cs-1}}\n\n## Spread Curve Interpolation\n\nThe existing bonds trace a well-defined spread curve:\n\n| Tenor Point | Maturity | Spread (bps) | Slope (bps/yr) |\n|-------------|----------|-------------|----------------|\n| 2-year | 2028 | T+88 | — |\n| 5-year | 2031 | T+108 | +6.7/yr |\n| 8-year | 2034 | T+128 | +6.7/yr |\n| **7-year (interpolated)** | **2033** | **T+121** | |\n\nThe interpolated 7-year spread of **T+121** represents the secondary fair value level before applying a new issue concession.\n\n## BBB+ Tech Sector Spread Landscape\n\n| Issuer | Rating | 5yr Spread | 7yr Spread | 10yr Spread |\n|--------|--------|-----------|-----------|------------|\n| Adobe | A- / A3 | T+65 | T+80 | T+95 |\n| Salesforce | BBB+ / Baa1 | T+108 | T+121 (interp) | T+128 |\n| ServiceNow | BBB+ / Baa1 | T+95 | T+110 | T+122 |\n| Workday | BBB / Baa2 | T+125 | T+140 | T+155 |\n| Oracle | BBB / Baa2 | T+130 | T+148 | T+162 |\n\n{{cit:cit-dcm-is-cs-2}}\n\nSalesforce trades **~11bps wider than ServiceNow** at the 5-year point, reflecting ServiceNow's higher margins and positive rating outlook. However, Salesforce trades **~17bps tighter than Workday**, consistent with the one-notch rating differential.\n\n## Recent Comparable New Issues\n\n| Issuer | Rating | Tenor | Size ($M) | Spread | NIC (bps) | Coupon | Date |\n|--------|--------|-------|----------|--------|-----------|--------|------|\n| ServiceNow | BBB+ | 7yr | $1,000 | T+105 | 10 | 5.15% | Jan 2026 |\n| Adobe | A- | 10yr | $1,250 | T+90 | 8 | 5.00% | Nov 2025 |\n| Workday | BBB | 5yr | $750 | T+120 | 12 | 5.30% | Dec 2025 |\n| Intuit | BBB+ | 7yr | $800 | T+108 | 10 | 5.18% | Feb 2026 |\n| Oracle | BBB | 10yr | $2,000 | T+155 | 15 | 5.65% | Oct 2025 |\n\n{{cit:cit-dcm-is-cs-3}}\n\nThe most relevant comps are **ServiceNow 7yr at T+105** and **Intuit 7yr at T+108**, both BBB+ tech issuers. Salesforce should price **5-20bps wider** than ServiceNow given lower margins, but **tighter than Workday** given the rating differential.\n\n## Fair Value Spread Derivation\n\n| Component | Spread (bps) | Rationale |\n|-----------|-------------|----------|\n| BBB+ Tech 7yr Secondary Median | T+112 | Midpoint of ServiceNow (T+110) and Salesforce interpolated (T+121) |\n| Salesforce-Specific Adjustment | +5 to +10 | Wider than ServiceNow (lower margins), tighter than median (lower leverage) |\n| **Secondary Fair Value** | **T+117-122** | |\n| New Issue Concession | +10-12 | Standard for BBB+ tech; lower end given strong credit story |\n| **New Issue Fair Value** | **T+127-134** | |\n| Potential Tightening (Strong Book) | -5 to -10 | If book is 3x+ oversubscribed |\n| **Expected Pricing Range** | **T+120-130** | |\n\n{{cit:cit-dcm-is-cs-4}}\n\n## All-In Yield and Coupon Estimate\n\n| Component | Low | Mid | High |\n|-----------|-----|-----|------|\n| 7yr Treasury | 4.10% | 4.10% | 4.10% |\n| Credit Spread | +120bps | +125bps | +130bps |\n| **All-In Yield** | **5.30%** | **5.35%** | **5.40%** |\n| **Likely Coupon** | **5.25%** | **5.375%** | **5.375%** |\n\n## New Issue Concession Analysis\n\nThe NIC for BBB+ tech has averaged **10-12bps** over the past 12 months:\n\n| Period | Avg NIC (BBB+ Tech) | Avg NIC (All BBB+) | Market Condition |\n|--------|--------------------|--------------------|------------------|\n| Q1 2025 | 8bps | 12bps | Tight / Risk-On |\n| Q2 2025 | 10bps | 14bps | Moderate |\n| Q3 2025 | 12bps | 16bps | Widening |\n| Q4 2025 | 11bps | 13bps | Normalizing |\n| Q1 2026 (Current) | 10bps | 12bps | Constructive |\n\n{{cit:cit-dcm-is-cs-5}}\n\nCurrent market conditions are **constructive for new issuance**, with NIC normalizing to the low end of the range. A well-structured deal with a strong credit narrative (improving margins, low leverage, recurring revenue) could achieve **NIC as low as 8-10bps**.\n\n## Pricing Recommendations\n\n1. **Initial Price Talk (IPT)**: T+135-140 area — allows room for 10-15bps of price tightening\n2. **Guidance**: T+125-130 — after initial book builds to 2x+ coverage\n3. **Final Pricing**: T+120-125 — achievable with 3x+ oversubscription\n4. **Coupon**: 5.25% or 5.375% depending on Treasury levels at pricing\n5. **Size**: $500M base with flexibility to upsize to $750M if demand supports\n6. **Tenor**: 7-year optimal; balances maturity extension vs. spread curve steepness\n\n### Execution Considerations\n- **Timing**: Tuesday-Wednesday launch preferred for maximum investor engagement\n- **Investor base**: Target IG mutual funds, insurance accounts, pension funds\n- **Marketing**: Emphasize recurring revenue, margin expansion, low leverage vs. peers\n- **Ratings**: Confirm stable outlook from both S&P and Moody's pre-launch",
+  "citations": [
+    {
+      "id": "cit-dcm-is-cs-1",
+      "documentId": "dcm-doc-quarterly-income-statements",
+      "documentName": "Quarterly Income Statements Q1-Q3 FY2025",
+      "shortName": "Quarterly IS",
+      "page": 6,
+      "section": "Capital Structure and Outstanding Debt",
+      "exactQuote": "As of Q3 FY2025, the company had $2,350 million of total debt outstanding, consisting of $850 million 3.70% Senior Notes due 2028, $750 million 4.95% Senior Notes due 2031, and $750 million 5.25% Senior Notes due 2034.",
+      "label": "[Quarterly IS, p.6]"
+    },
+    {
+      "id": "cit-dcm-is-cs-2",
+      "documentId": "dcm-doc-sellside-research",
+      "documentName": "Sell-Side Equity Research Reports",
+      "shortName": "Research",
+      "page": 22,
+      "section": "Relative Value — BBB+ Technology Sector",
+      "exactQuote": "Salesforce bonds trade approximately 11bps wider than same-rated ServiceNow across the curve, which we view as modestly cheap given Salesforce's lower leverage profile. Fair value differential is closer to 5-8bps based on credit metrics alone.",
+      "label": "[Research, p.22]"
+    },
+    {
+      "id": "cit-dcm-is-cs-3",
+      "documentId": "dcm-doc-sellside-research",
+      "documentName": "Sell-Side Equity Research Reports",
+      "shortName": "Research",
+      "page": 24,
+      "section": "Recent IG Tech New Issues",
+      "exactQuote": "ServiceNow priced $1 billion of 7-year senior unsecured notes at T+105 in January 2026, inside initial price talk of T+120, reflecting strong demand with a final book of 4.2x oversubscription from 185 accounts.",
+      "label": "[Research, p.24]"
+    },
+    {
+      "id": "cit-dcm-is-cs-4",
+      "documentId": "dcm-doc-management-projections",
+      "documentName": "Management Projections & Guidance",
+      "shortName": "Mgmt Projections",
+      "page": 14,
+      "section": "New Issue Pricing Framework",
+      "exactQuote": "Based on secondary curve interpolation and recent comparable transactions, we estimate Salesforce could achieve new issue pricing in the T+120-130 range for a 7-year tenor, assuming constructive market conditions and a new issue concession of 10-12 basis points.",
+      "label": "[Mgmt Projections, p.14]"
+    },
+    {
+      "id": "cit-dcm-is-cs-5",
+      "documentId": "dcm-doc-sellside-research",
+      "documentName": "Sell-Side Equity Research Reports",
+      "shortName": "Research",
+      "page": 25,
+      "section": "New Issue Concession Trends",
+      "exactQuote": "New issue concessions for BBB+ technology credits have averaged 10 basis points over the past four quarters, down from 14bps a year ago, reflecting improved market technicals and strong demand for investment-grade tech paper.",
+      "label": "[Research, p.25]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "Interpolated 7-Year Secondary Spread",
+      "steps": "- 5yr CRM bond spread: T+108 (2031 maturity)\n- 8yr CRM bond spread: T+128 (2034 maturity)\n- Spread slope: (128 - 108) / (8 - 5) = 6.7bps per year\n- 7yr interpolation: 108 + (6.7 × 2)",
+      "result": "**T+121 interpolated 7-year secondary spread**"
+    },
+    {
+      "title": "All-In Yield Estimate at T+125",
+      "steps": "- 7yr Treasury yield: ~4.10%\n- Credit spread: +125bps (1.25%)\n- All-in yield = 4.10% + 1.25%",
+      "result": "**5.35% estimated yield, likely coupon of 5.375%**"
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "cit-dcm-is-cs-2",
+      "text": "Salesforce bonds trade approximately 11bps wider than same-rated ServiceNow across the curve, which we view as modestly cheap given Salesforce's lower leverage profile.",
+      "context": "Relative value assessment suggesting Salesforce bonds offer value versus peers, which could support tighter new issue pricing."
+    },
+    {
+      "citationId": "cit-dcm-is-cs-3",
+      "text": "ServiceNow priced $1 billion of 7-year senior unsecured notes at T+105 in January 2026, inside initial price talk of T+120.",
+      "context": "Most relevant new issue comparable establishing the tight end of the pricing range for BBB+ tech 7-year paper."
+    }
+  ],
+  "confidence": "medium",
+  "confidenceReason": "Spread estimates are based on recent market observations and comparable transactions but are inherently subject to market conditions at the time of execution. Secondary trading levels fluctuate daily. New issue concessions vary based on supply/demand dynamics, broader market tone, and deal-specific factors.",
+  "assumptions": [
+    "7-year Treasury yield of ~4.10% assumed at time of pricing — actual will vary",
+    "New issue concession of 10-12bps assumes constructive market conditions",
+    "Secondary trading levels reflect recent observations and may have moved",
+    "Comparable deal spreads adjusted for timing and market conditions at their respective launches",
+    "Salesforce maintains BBB+ / Baa1 stable outlook through pricing"
+  ],
+  "relatedQuestions": [
+    "What is pro forma interest coverage after the new issuance?",
+    "How do earnings compare to other issuers with similar ratings?",
+    "Is EBITDA sufficient to support additional debt service?"
+  ]
+}

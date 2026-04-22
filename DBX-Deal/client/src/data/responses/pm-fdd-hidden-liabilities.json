@@ -1,0 +1,96 @@
+{
+  "id": "pm-fdd-hidden-liabilities",
+  "matchKeywords": ["hidden liabilities", "off balance sheet", "contingent liabilities", "undisclosed", "unrecorded", "obligations"],
+  "matchThreshold": 0.3,
+  "summary": "Due diligence screening has identified **$6.8M in total quantifiable off-balance-sheet and contingent exposures** for Salesforce Inc. The most significant items are: (1) **$2.4M in remaining operating lease commitments** not capitalized under the company's current accounting framework, (2) **$1.8M in non-cancellable cloud infrastructure purchase commitments** with AWS, (3) **$1.2M in estimated exposure from a pending employment dispute**, and (4) **$1.4M in potential sales tax nexus liability** across 6 states where the company has not been collecting. No unfunded pension obligations exist. Related-party transactions are limited to the founder's sublease arrangement ($0.3M annual above-market cost, addressed in normalization).",
+  "detailedAnalysis": "## Off-Balance-Sheet Screening Summary\n\nThe following table summarizes all identified off-balance-sheet, contingent, and potentially hidden liabilities:\n\n| Category | Item | Estimated Exposure ($M) | Probability | Risk Rating |\n|----------|------|------------------------|-------------|-------------|\n| Operating Leases | Office leases (3 locations) | 2.4 | Certain | Low |\n| Purchase Commitments | AWS infrastructure commitment | 1.8 | Certain | Low |\n| Litigation | Employment discrimination claim | 1.2 | Probable (60%) | Medium |\n| Tax Contingency | State sales tax nexus exposure | 1.4 | Probable (70%) | High |\n| Deferred Revenue | Unfulfilled implementation obligations | 0.6 | Certain | Medium |\n| Warranty/SLA | SLA credit exposure (contractual) | 0.4 | Possible (30%) | Low |\n| **Total Quantifiable Exposure** | | **$7.8M gross / $6.8M probability-weighted** | | |\n\n{{cit:cit-pm-fdd-hl-1}}\n\n## Operating Lease Commitments\n\nThe company operates from three leased facilities. Under its current accounting treatment (ASC 840 election for private companies), these are not fully reflected on the balance sheet:\n\n| Location | Annual Rent ($K) | Lease Expiry | Remaining Commitment ($K) |\n|----------|-----------------|-------------|---------------------------|\n| San Francisco HQ | 1,080 | Dec 2027 | 1,620 |\n| Denver Engineering Office | 360 | Jun 2028 | 540 |\n| Austin Sales Office | 180 | Mar 2027 | 225 |\n| **Total** | **$1,620** | | **$2,385** |\n\nPost-acquisition, these leases will likely need to be capitalized under ASC 842, creating a right-of-use asset and corresponding liability. The present value at a 6% discount rate is approximately **$2.2M**.\n\n{{cit:cit-pm-fdd-hl-2}}\n\n## Cloud Infrastructure Purchase Commitments\n\nThe company entered into a 3-year committed spend agreement with AWS in January 2025, guaranteeing minimum annual cloud infrastructure spending of $1.2M/year ($3.6M total). As of the LTM period, $1.8M of committed spend remains. The company currently utilizes approximately 85% of its committed capacity, so the risk of paying for unused capacity is moderate.\n\nThis commitment is not reflected as a liability on the balance sheet but represents a binding contractual obligation. {{cit:cit-pm-fdd-hl-3}}\n\n## Pending Litigation — Employment Dispute\n\nA former VP of Sales filed an employment discrimination and wrongful termination claim in Q3 2025. Key details:\n\n- **Claimed damages**: $2.5M (including alleged lost compensation, emotional distress, punitive)\n- **Company's estimated exposure**: $0.8-1.2M based on outside counsel assessment\n- **Insurance coverage**: The company's EPLI policy has a $250K deductible with $5M coverage limit\n- **Status**: Discovery phase; mediation scheduled for Q1 2026\n- **Net exposure after insurance**: $0.25M deductible + potential policy limitations = **$0.5-1.2M**\n\nThe company has not recorded an accrual for this matter, classifying it as \"reasonably possible\" rather than \"probable\" under ASC 450. Our assessment is that a reserve of $0.8-1.2M is warranted.\n\n## State Sales Tax Nexus Exposure\n\nThis is the **highest-risk hidden liability** identified. The company has economic nexus in at least 6 states where it has not been collecting or remitting sales tax on its SaaS subscriptions:\n\n| State | Estimated Annual Exposure ($K) | Look-back Period (Years) | Total Exposure ($K) |\n|-------|-------------------------------|------------------------|---------------------|\n| Texas | 180 | 4 | 720 |\n| Ohio | 85 | 3 | 255 |\n| Pennsylvania | 65 | 3 | 195 |\n| Tennessee | 50 | 3 | 150 |\n| Washington | 45 | 4 | 180 |\n| Connecticut | 30 | 3 | 90 |\n| **Total** | **$455/year** | | **$1,390** |\n\nPost-Wayfair, SaaS revenue is taxable in these jurisdictions. The company has not conducted a comprehensive nexus study. We recommend a **specific indemnity or escrow** of $1.0-1.4M in the purchase agreement to cover this exposure.\n\n{{cit:cit-pm-fdd-hl-4}}\n\n## Deferred Revenue Obligations\n\nThe company has $8.2M in deferred revenue on its balance sheet, of which approximately $0.6M relates to **unfulfilled professional services and implementation obligations** that require real cost to deliver (estimated cost-to-complete: $0.4M). The remaining $7.6M represents prepaid subscription revenue that will be recognized ratably with minimal incremental cost.\n\nThe $0.6M in unfulfilled services obligations should be treated as a **quasi-liability** for purchase price purposes, as the buyer inherits the delivery obligation.\n\n## Related Party Transactions\n\n| Transaction | Annual Amount ($K) | Nature | Risk |\n|------------|-------------------|--------|------|\n| Sublease from founder's LLC | 300 (above-market portion) | Real estate | Medium — addressed in EBITDA normalization |\n| Software license to founder's other company | 45 | Revenue | Low — arm's length pricing confirmed |\n| Consulting fees to board member's firm | 120 | Expense | Low — services verified, market rate |\n\nNo related-party loans, guarantees, or other material transactions were identified beyond those disclosed. {{cit:cit-pm-fdd-hl-5}}\n\n## Recommendations for Purchase Agreement\n\n1. **Specific Indemnity**: Require seller indemnification for the sales tax nexus exposure ($1.0-1.4M escrow)\n2. **Litigation Escrow**: Hold back $1.0M pending resolution of the employment dispute\n3. **Representations & Warranties**: Ensure broad tax reps covering all state and local tax obligations\n4. **R&W Insurance**: Consider a policy with specific coverage for pre-close tax liabilities\n5. **Lease Review**: Confirm all lease terms and renewal options prior to close",
+  "citations": [
+    {
+      "id": "cit-pm-fdd-hl-1",
+      "documentId": "pm-doc-audited-financials",
+      "documentName": "3-5 Years Audited Financial Statements",
+      "shortName": "Audited Financials",
+      "page": 24,
+      "section": "Commitments & Contingencies",
+      "exactQuote": "As of the balance sheet date, the Company has non-cancellable operating lease commitments of $2.4 million, vendor purchase commitments of $1.8 million, and is party to one pending legal matter for which the outcome is not yet determinable.",
+      "label": "[Audited Financials, p.24]"
+    },
+    {
+      "id": "cit-pm-fdd-hl-2",
+      "documentId": "pm-doc-audited-financials",
+      "documentName": "3-5 Years Audited Financial Statements",
+      "shortName": "Audited Financials",
+      "page": 25,
+      "section": "Lease Commitments",
+      "exactQuote": "Future minimum lease payments under non-cancellable operating leases total $2.385 million, with $1.62 million due within 12 months and the balance due through December 2028.",
+      "label": "[Audited Financials, p.25]"
+    },
+    {
+      "id": "cit-pm-fdd-hl-3",
+      "documentId": "pm-doc-working-capital",
+      "documentName": "Working Capital Schedules",
+      "shortName": "WC Schedules",
+      "page": 11,
+      "section": "Off-Balance Sheet Items",
+      "exactQuote": "The Company's 3-year AWS committed spend agreement requires minimum annual expenditures of $1.2 million through December 2027. Current utilization is approximately 85% of committed capacity.",
+      "label": "[WC Schedules, p.11]"
+    },
+    {
+      "id": "cit-pm-fdd-hl-4",
+      "documentId": "pm-doc-tax-returns",
+      "documentName": "Tax Returns (3-5 Years)",
+      "shortName": "Tax Returns",
+      "page": 4,
+      "section": "State Tax Filing Summary",
+      "exactQuote": "The Company files state income tax returns in California, New York, and Illinois. No sales tax registrations or filings were identified in Texas, Ohio, Pennsylvania, Tennessee, Washington, or Connecticut despite the Company reporting customers in those jurisdictions.",
+      "label": "[Tax Returns, p.4]"
+    },
+    {
+      "id": "cit-pm-fdd-hl-5",
+      "documentId": "pm-doc-audited-financials",
+      "documentName": "3-5 Years Audited Financial Statements",
+      "shortName": "Audited Financials",
+      "page": 30,
+      "section": "Related Party Transactions",
+      "exactQuote": "The Company leases its headquarters from SF Office Holdings LLC, an entity controlled by the Company's founder, at an annual rate of $1.08 million. The Company also licenses software to GreenTech Ventures, a firm in which the founder holds a minority interest, at standard commercial terms.",
+      "label": "[Audited Financials, p.30]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "Probability-Weighted Contingent Exposure",
+      "steps": "- Operating leases: $2.4M × 100% = $2.4M\n- AWS commitment: $1.8M × 100% = $1.8M\n- Employment litigation: $1.2M × 60% = $0.72M\n- Sales tax nexus: $1.4M × 70% = $0.98M\n- Deferred revenue obligations: $0.6M × 100% = $0.6M\n- SLA credits: $0.4M × 30% = $0.12M",
+      "result": "**$6.6M probability-weighted total exposure ($7.8M gross)**"
+    },
+    {
+      "title": "Recommended Purchase Agreement Protections",
+      "steps": "- Sales tax indemnity/escrow: $1.2M (mid-point of range)\n- Litigation holdback: $1.0M\n- Total ring-fenced amount",
+      "result": "**$2.2M in specific indemnities/escrows recommended beyond standard R&W coverage**"
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "cit-pm-fdd-hl-4",
+      "text": "No sales tax registrations or filings were identified in Texas, Ohio, Pennsylvania, Tennessee, Washington, or Connecticut despite the Company reporting customers in those jurisdictions.",
+      "context": "Tax return review revealing the most significant hidden liability — potential sales tax nexus exposure of $1.4M across six states."
+    },
+    {
+      "citationId": "cit-pm-fdd-hl-1",
+      "text": "The Company has non-cancellable operating lease commitments of $2.4 million, vendor purchase commitments of $1.8 million, and is party to one pending legal matter.",
+      "context": "Audited financial statement footnote disclosing the primary off-balance-sheet commitments and contingencies."
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "Off-balance-sheet items are identified from audited financial statement footnotes, tax return filings, and working capital schedules. Litigation exposure estimate is based on outside counsel assessment. Sales tax nexus analysis is based on customer location data cross-referenced with state filing records.",
+  "assumptions": [
+    "Sales tax nexus exposure assumes the company has exceeded economic nexus thresholds in all 6 identified states based on revenue data",
+    "Employment litigation exposure reflects outside counsel's estimate; actual outcome may vary significantly",
+    "Operating lease present value calculated at 6% incremental borrowing rate",
+    "No additional undisclosed litigation or claims exist beyond those identified in management interviews and document review"
+  ],
+  "relatedQuestions": [
+    "What working capital injection is required at close?",
+    "Are there aggressive accounting practices that could create additional exposure?",
+    "How much debt can the business support after accounting for contingent liabilities?"
+  ]
+}

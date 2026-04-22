@@ -1,0 +1,99 @@
+{
+  "id": "cr-bs-working-capital",
+  "matchKeywords": ["working capital", "adequate", "credit requested", "liquidity position", "short-term liquidity"],
+  "matchThreshold": 0.3,
+  "summary": "Salesforce Inc. maintains **working capital of $8.3B as of Q4 FY2025**, providing substantial coverage of approximately **2.8x the $3.0B revolving credit facility**. Working capital has expanded from **$3.1B in FY2023**, demonstrating a strong and improving short-term liquidity position.",
+  "detailedAnalysis": "## Working Capital Adequacy Assessment\n\nThe Company's working capital position has strengthened meaningfully over the review period, driven by growth in cash and short-term investments and disciplined management of current liabilities.\n\n## Quarterly Working Capital Trend\n\n| Quarter | Current Assets | Current Liabilities | Working Capital | QoQ Change |\n|---------|---------------|--------------------|-----------------|-----------|\n| Q4 FY2023 | $24.1B | $21.0B | $3.1B | — |\n| Q1 FY2024 | $23.8B | $19.2B | $4.6B | +$1.5B |\n| Q2 FY2024 | $24.9B | $19.5B | $5.4B | +$0.8B |\n| Q3 FY2024 | $25.3B | $19.8B | $5.5B | +$0.1B |\n| Q4 FY2024 | $27.2B | $21.4B | $5.8B | +$0.3B |\n| Q1 FY2025 | $26.8B | $20.1B | $6.7B | +$0.9B |\n| Q2 FY2025 | $28.1B | $20.6B | $7.5B | +$0.8B |\n| Q3 FY2025 | $28.9B | $21.0B | $7.9B | +$0.4B |\n| Q4 FY2025 | $30.4B | $22.1B | $8.3B | +$0.4B |\n\n## Working Capital Composition (Q4 FY2025)\n\n**Current Assets — $30.4B:**\n- Cash and cash equivalents: $12.6B {{cit:wc-cit-1}}\n- Short-term marketable securities: $5.8B\n- Accounts receivable, net: $9.4B {{cit:wc-cit-2}}\n- Prepaid expenses and other: $2.6B\n\n**Current Liabilities — $22.1B:**\n- Current portion of unearned revenue: $16.2B {{cit:wc-cit-3}}\n- Accounts payable: $1.4B\n- Accrued expenses: $3.8B\n- Current portion of long-term debt: $0.7B\n\n## Adequacy Relative to Credit Facility\n\nThe Company's $3.0B revolving credit facility is well-supported by current working capital levels:\n\n- **Working Capital / Credit Line**: 2.8x — the Company could cover the full revolver nearly three times with current working capital alone {{cit:wc-cit-4}}\n- **Cash & Equivalents / Credit Line**: 4.2x — cash alone covers the facility more than four times\n- The revolver remains **undrawn** as of the most recent quarter end\n\n## Key Considerations for Credit Analysis\n\n- **Unearned revenue** comprises 73% of current liabilities ($16.2B of $22.1B). While classified as a current liability, this is a non-cash obligation that will be satisfied through service delivery rather than cash outflow — this significantly enhances effective liquidity {{cit:wc-cit-5}}\n- **Seasonal pattern**: Working capital typically dips in Q4/Q1 when annual subscription billings spike unearned revenue. The Q4 FY2025 figure represents a seasonal low point, making the $8.3B figure conservative\n- **No inventory risk**: As a software company, there is no inventory component, eliminating obsolescence risk from the working capital assessment\n- Working capital growth has been **consistent** with no negative quarters over the review period, indicating reliable cash generation",
+  "citations": [
+    {
+      "id": "wc-cit-1",
+      "documentId": "cr-doc-annual-balance-sheets",
+      "documentName": "Annual Audited Balance Sheets (FY2023–FY2025)",
+      "shortName": "Annual BS",
+      "page": 3,
+      "section": "Consolidated Balance Sheets – Current Assets",
+      "exactQuote": "Cash and cash equivalents totaled $12,584 million as of January 31, 2025, compared to $8,472 million as of January 31, 2024 and $7,016 million as of January 31, 2023.",
+      "label": "[Annual BS, p.3]"
+    },
+    {
+      "id": "wc-cit-2",
+      "documentId": "cr-doc-ar-ap-schedules",
+      "documentName": "Schedule of Accounts Receivable and Accounts Payable",
+      "shortName": "AR/AP Schedule",
+      "page": 1,
+      "section": "Accounts Receivable Summary",
+      "exactQuote": "Total accounts receivable, net of allowance for doubtful accounts of $68 million, was $9,424 million at January 31, 2025. Approximately 82% of receivables were current (0–30 days), with 14% in the 31–60 day bucket.",
+      "label": "[AR/AP Schedule, p.1]"
+    },
+    {
+      "id": "wc-cit-3",
+      "documentId": "cr-doc-quarterly-balance-sheets",
+      "documentName": "Quarterly Balance Sheets for Trend Analysis",
+      "shortName": "Quarterly BS",
+      "page": 6,
+      "section": "Current Liabilities Detail",
+      "exactQuote": "Unearned revenue (current portion) was $16,218 million at Q4 FY2025, representing subscription fees collected in advance for services to be delivered over the next twelve months.",
+      "label": "[Quarterly BS, p.6]"
+    },
+    {
+      "id": "wc-cit-4",
+      "documentId": "cr-doc-annual-balance-sheets",
+      "documentName": "Annual Audited Balance Sheets (FY2023–FY2025)",
+      "shortName": "Annual BS",
+      "page": 28,
+      "section": "Note 12 – Revolving Credit Facility",
+      "exactQuote": "In May 2024, the Company entered into a $3.0 billion unsecured revolving credit facility maturing in May 2029. As of January 31, 2025, no amounts were drawn under the facility and the Company was in compliance with all financial covenants.",
+      "label": "[Annual BS, p.28]"
+    },
+    {
+      "id": "wc-cit-5",
+      "documentId": "cr-doc-annual-balance-sheets",
+      "documentName": "Annual Audited Balance Sheets (FY2023–FY2025)",
+      "shortName": "Annual BS",
+      "page": 15,
+      "section": "Note 2 – Revenue Recognition",
+      "exactQuote": "Unearned revenue represents amounts billed to customers for which the related performance obligations have not been satisfied. The Company expects to recognize approximately 65% of total unearned revenue as revenue over the next 12 months, with the remainder recognized thereafter.",
+      "label": "[Annual BS, p.15]"
+    }
+  ],
+  "calculations": [
+    {
+      "label": "Working Capital (Q4 FY2025)",
+      "formula": "Current Assets - Current Liabilities",
+      "inputs": { "currentAssets": 30400, "currentLiabilities": 22100 },
+      "result": "$8,300M ($8.3B)",
+      "methodology": "Step 1: Sum all current assets as reported on the balance sheet: cash ($12.6B) + short-term securities ($5.8B) + accounts receivable ($9.4B) + prepaid and other ($2.6B) = $30.4B. Step 2: Sum all current liabilities: unearned revenue ($16.2B) + accounts payable ($1.4B) + accrued expenses ($3.8B) + current debt ($0.7B) = $22.1B. Step 3: Subtract current liabilities from current assets: $30.4B - $22.1B = $8.3B. This represents the excess liquid resources available to meet short-term obligations."
+    },
+    {
+      "label": "Working Capital to Credit Facility Ratio",
+      "formula": "Working Capital / Revolving Credit Facility Size",
+      "inputs": { "workingCapital": 8300, "creditFacility": 3000 },
+      "result": "2.8x",
+      "methodology": "Step 1: Take the calculated working capital of $8.3B. Step 2: Divide by the revolving credit facility commitment of $3.0B. Step 3: Result is 2.8x, meaning the Company's current net liquid resources could cover the full credit facility amount 2.8 times over. A ratio above 1.5x is generally considered adequate for investment-grade borrowers, so 2.8x indicates strong coverage."
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "wc-cit-1",
+      "excerpt": "Cash and cash equivalents totaled $12,584 million as of January 31, 2025, compared to $8,472 million as of January 31, 2024 and $7,016 million as of January 31, 2023. The increase in cash was primarily driven by $13.1 billion of cash generated from operations during FY2025, partially offset by $9.2 billion in share repurchases and $1.4 billion in capital expenditures. Management continues to prioritize maintaining a cash balance sufficient to fund operations for at least 12 months without external financing.",
+      "context": "The cash position is the largest and most liquid component of working capital. The year-over-year growth in cash balances, despite significant share repurchases, demonstrates the Company's strong free cash flow generation and supports the adequacy of working capital for credit purposes."
+    },
+    {
+      "citationId": "wc-cit-3",
+      "excerpt": "Unearned revenue (current portion) was $16,218 million at Q4 FY2025, representing subscription fees collected in advance for services to be delivered over the next twelve months. This balance typically peaks in Q4 due to the concentration of annual contract renewals in the January billing cycle. The Company expects to recognize this revenue through service delivery with minimal incremental cash cost, as the infrastructure and personnel costs are already embedded in the operating cost structure.",
+      "context": "Understanding the nature of unearned revenue is critical for working capital analysis. Unlike trade payables or accrued expenses that require cash settlement, unearned revenue is satisfied through service delivery. Adjusting working capital to exclude unearned revenue from current liabilities would increase effective working capital to approximately $24.5B, fundamentally changing the liquidity picture."
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "Working capital components are derived directly from audited balance sheets with quarterly granularity. The credit facility terms are clearly documented, and the trend data spans nine consecutive quarters with no material anomalies.",
+  "assumptions": [
+    "The $3.0B revolving credit facility remains undrawn and fully available; no letters of credit or other sub-facility usage has been assumed",
+    "Unearned revenue is treated as a traditional current liability in the working capital calculation, though it is a non-cash obligation satisfied through service delivery",
+    "No material contingent liabilities or off-balance-sheet commitments are expected to convert to current obligations within the next 12 months"
+  ],
+  "relatedQuestions": [
+    "How does the seasonal pattern in unearned revenue affect working capital at different quarter-ends?",
+    "What is the adjusted working capital excluding unearned revenue from current liabilities?",
+    "Are there any financial covenants in the revolving credit facility tied to minimum working capital levels?"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "fallback-general",
+  "matchKeywords": ["overview", "summary", "tell me about", "analyze", "what can you tell"],
+  "matchThreshold": 0.3,
+  "summary": "Acme Corporation is a **$4.2B revenue** enterprise technology company with **12% YoY growth**, **21.2% EBITDA margins**, and a **solid credit profile** at 2.02x leverage. The company generates **$680M in free cash flow** (76.4% conversion), holds a **#2 market position** with 18% share, and has guided **FY 2025 revenue of $4.5-4.7B** with continued margin expansion. Key watch items include mid-market competitive pressure and the 2027 debt maturity wall.",
+  "detailedAnalysis": "## Company Overview\n\nAcme Corporation is a leading provider of enterprise technology solutions serving financial services, healthcare, manufacturing, and technology verticals. The company operates through three segments: Enterprise Solutions (50% of revenue), Consumer Products (30%), and Professional Services (20%).\n\n## Financial Snapshot\n\n| Metric | FY 2024 | FY 2023 | YoY Change |\n|--------|---------|---------|------------|\n| Revenue | $4,200M | $3,750M | +12.0% |\n| Gross Profit | $1,776M | $1,537M | +15.6% |\n| EBITDA | $890M | $765M | +16.3% |\n| Net Income | $520M | $431M | +20.6% |\n| EPS (Diluted) | $2.98 | $2.43 | +22.6% |\n| Free Cash Flow | $680M | $565M | +20.4% |\n\n{{cit:cit-gen-1}}\n\n## Revenue & Growth\n\nFY 2024 revenue of $4.2 billion grew 12% YoY, driven by Enterprise Solutions (+18%) and international expansion (international revenue grew 22% to 35% of total). Q3 2024 revenue of $1.15B accelerated to 14% growth, beating guidance {{cit:cit-gen-2}}. EPS of $2.98 beat consensus of $2.50 by 19.2%.\n\n## Profitability\n\n| Margin | FY 2024 | FY 2023 | Trend |\n|--------|---------|---------|-------|\n| Gross Margin | 42.3% | 41.0% | Expanding |\n| Operating Margin | 15.5% | 14.6% | Expanding |\n| EBITDA Margin | 21.2% | 20.4% | Expanding |\n| Net Margin | 12.4% | 11.5% | Expanding |\n| FCF Margin | 16.2% | 15.1% | Expanding |\n\nAll margin metrics expanded year-over-year, reflecting operating leverage, favorable mix shift toward Enterprise Solutions, and procurement efficiencies {{cit:cit-gen-3}}.\n\n## Credit & Balance Sheet\n\nThe company maintains a conservative credit profile with $1.8B in total debt and $600M in cash ($1.2B net debt) {{cit:cit-gen-4}}.\n\n| Credit Metric | Current | Requirement | Status |\n|--------------|---------|------------|--------|\n| Total Debt/EBITDA | 2.02x | ≤ 3.50x | Compliant |\n| Interest Coverage | 6.8x | ≥ 2.00x | Compliant |\n| Total Liquidity | $1,150M | ≥ $200M | Compliant |\n\nThe nearest significant maturity is in 2027 ($550M), with management proactively planning refinancing. Total liquidity of $1.15B (cash + undrawn revolver) provides substantial cushion.\n\n## Competitive Position\n\nAcme holds a #2 market position with ~18% share in a $23.4B TAM growing at 12% CAGR. Key competitive advantages include deep platform integration with high switching costs and specialized compliance modules for regulated industries {{cit:cit-gen-5}}. Net retention rate of 118% is improving but trails high-growth peers.\n\n## FY 2025 Outlook\n\nManagement has provided the following guidance {{cit:cit-gen-6}}:\n\n| Metric | FY 2025 Guidance | Implied Growth |\n|--------|-----------------|----------------|\n| Revenue | $4.50-4.70B | +7% to +12% |\n| EBITDA | $970M-1,020M | +9% to +15% |\n| Adjusted EPS | $3.30-3.50 | +6% to +12% |\n| FCF | >$700M | >+3% |\n\nStrategic priorities include AI-powered product innovation, international expansion to 38-40% of revenue, and continued margin improvement.\n\n## Key Risks & Watch Items\n\n1. **Mid-market competitive pressure**: Win rates down ~200bps YoY from cloud-native disruptors\n2. **Macroeconomic sensitivity**: 65% of revenue tied to enterprise IT budgets\n3. **2027 maturity wall**: $550M of secured debt requires refinancing\n4. **Regulatory compliance costs**: Growing burden from GDPR, EU AI Act, HIPAA\n5. **Customer concentration**: Top 10 customers = 22% of revenue (improving from 26%)\n\n## Investment Highlights\n\n- Consistent double-digit revenue growth with margin expansion\n- Strong free cash flow generation with 76.4% EBITDA conversion\n- Conservative leverage (2.02x) with significant covenant headroom\n- Balanced capital allocation: dividends, buybacks, and growth investment\n- AI product pipeline as potential growth catalyst in FY 2025+\n- Attractive valuation at 14.8x EV/EBITDA vs. 16.0x peer median",
+  "citations": [
+    {
+      "id": "cit-gen-1",
+      "documentId": "doc-10k",
+      "documentName": "Acme Corp 10-K FY2024",
+      "shortName": "10-K",
+      "page": 34,
+      "section": "MD&A - Revenue Discussion",
+      "exactQuote": "Total revenue for fiscal year 2024 was $4.2 billion, an increase of 12% compared to $3.75 billion in fiscal year 2023, driven primarily by Enterprise Solutions and international expansion.",
+      "label": "[10-K, p.34]"
+    },
+    {
+      "id": "cit-gen-2",
+      "documentId": "doc-10q",
+      "documentName": "Acme Corp 10-Q Q3 2024",
+      "shortName": "10-Q",
+      "page": 8,
+      "section": "Revenue",
+      "exactQuote": "Third quarter revenue of $1.15 billion represented 14% growth year-over-year, exceeding the high end of our guidance range.",
+      "label": "[10-Q, p.8]"
+    },
+    {
+      "id": "cit-gen-3",
+      "documentId": "doc-10k",
+      "documentName": "Acme Corp 10-K FY2024",
+      "shortName": "10-K",
+      "page": 52,
+      "section": "Financial Statements",
+      "exactQuote": "EBITDA for fiscal year 2024 was $890 million, representing an EBITDA margin of 21.2%, compared to $765 million and a margin of 20.4% in the prior year.",
+      "label": "[10-K, p.52]"
+    },
+    {
+      "id": "cit-gen-4",
+      "documentId": "doc-10q",
+      "documentName": "Acme Corp 10-Q Q3 2024",
+      "shortName": "10-Q",
+      "page": 15,
+      "section": "Balance Sheet",
+      "exactQuote": "Cash and cash equivalents totaled $600 million as of September 30, 2024, compared to $520 million at year-end 2023.",
+      "label": "[10-Q, p.15]"
+    },
+    {
+      "id": "cit-gen-5",
+      "documentId": "doc-10k",
+      "documentName": "Acme Corp 10-K FY2024",
+      "shortName": "10-K",
+      "page": 14,
+      "section": "Business - Competitive Strengths",
+      "exactQuote": "Our platform integrates deeply into customer workflows across enterprise resource planning, customer relationship management, and data analytics, with average implementation timelines of 6 to 9 months.",
+      "label": "[10-K, p.14]"
+    },
+    {
+      "id": "cit-gen-6",
+      "documentId": "doc-earnings",
+      "documentName": "Q3 2024 Earnings Transcript",
+      "shortName": "Earnings Call",
+      "page": 11,
+      "section": "CFO Prepared Remarks",
+      "exactQuote": "For fiscal year 2025, we are guiding to revenue of $4.5 to $4.7 billion, EBITDA of $970 million to $1.02 billion, and adjusted EPS of $3.30 to $3.50.",
+      "label": "[Earnings Call, p.11]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "Key Financial Ratios Summary",
+      "steps": "- Revenue Growth: ($4,200M - $3,750M) / $3,750M = 12.0%\n- EBITDA Margin: $890M / $4,200M = 21.2%\n- FCF Conversion: $680M / $890M = 76.4%\n- Leverage: $1,800M / $890M = 2.02x\n- Interest Coverage: $890M / $131M = 6.8x",
+      "result": "**Acme demonstrates strong financial health: 12% growth, 21.2% EBITDA margin, 76.4% FCF conversion, 2.02x leverage, 6.8x coverage**"
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "cit-gen-1",
+      "text": "Total revenue for fiscal year 2024 was $4.2 billion, an increase of 12% compared to $3.75 billion in fiscal year 2023, driven primarily by Enterprise Solutions and international expansion.",
+      "context": "From the MD&A section of the 10-K providing the headline revenue and growth figures."
+    },
+    {
+      "citationId": "cit-gen-6",
+      "text": "For fiscal year 2025, we are guiding to revenue of $4.5 to $4.7 billion, EBITDA of $970 million to $1.02 billion, and adjusted EPS of $3.30 to $3.50.",
+      "context": "CFO's prepared remarks providing the official FY 2025 financial guidance."
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "Overview synthesizes data from multiple audited sources (10-K, 10-Q) and management commentary (earnings call), providing a well-rounded view across revenue, profitability, credit, and strategic positioning.",
+  "assumptions": [
+    "Financial data is as reported without adjustment unless specifically noted",
+    "Market share and competitive positioning reflect management's characterization and publicly available data",
+    "Forward-looking estimates are based on management guidance midpoints",
+    "Valuation multiples reflect approximate current market prices"
+  ],
+  "relatedQuestions": [
+    "What are the key risks to Acme's growth trajectory?",
+    "How does Acme's credit profile compare to investment-grade thresholds?",
+    "What is the expected impact of AI investments on FY 2025 results?",
+    "Break down the revenue by segment and geography",
+    "What is the current valuation relative to peers?"
+  ]
+}

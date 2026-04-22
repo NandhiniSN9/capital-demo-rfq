@@ -1,0 +1,111 @@
+{
+  "id": "cr-is-gross-margins",
+  "matchKeywords": [
+    "gross margin",
+    "gross profit",
+    "cost of goods",
+    "margin improving",
+    "margin compressing"
+  ],
+  "matchThreshold": 0.3,
+  "summary": "**Gross margin expanded from 73.2% (FY2023) to 76.4% (FY2025), a 320 bps improvement driven by subscription mix shift and infrastructure cost efficiencies.** Subscription gross margin of 80.1% significantly exceeded professional services gross margin of 16.8%. Cost of revenue grew at 4.4% YoY versus 11.2% revenue growth, demonstrating favorable scale economics for debt service capacity.",
+  "detailedAnalysis": "## Gross Margin Analysis — Salesforce Inc.\n\n### Three-Year Gross Margin Trend\n\n| Fiscal Year | Revenue ($B) | Cost of Revenue ($B) | Gross Profit ($B) | Gross Margin |\n|---|---|---|---|---|\n| FY2023 | $26.49 | $7.10 | $19.39 | 73.2% |\n| FY2024 | $31.35 | $7.98 | $23.37 | 74.5% |\n| FY2025 | $34.86 | $8.23 | $26.63 | 76.4% |\n\nThe gross margin trajectory has been consistently positive, expanding 320 basis points over the three-year period {{cit:cr-gm-cit-1}}. This improvement is notable from a credit perspective because it indicates the company is generating incrementally more profit per dollar of revenue to service debt obligations.\n\n### Gross Margin by Segment\n\n| Segment | FY2024 GM | FY2025 GM | Change (bps) |\n|---|---|---|---|\n| Subscription & Support | 79.2% | 80.1% | +90 |\n| Professional Services | 14.3% | 16.8% | +250 |\n| **Blended** | **74.5%** | **76.4%** | **+190** |\n\nThe subscription segment, which represents ~93% of total revenue, carries substantially higher margins than professional services {{cit:cr-gm-cit-2}}. As the subscription mix continues to increase, blended gross margin benefits from composition effects independent of operational improvements.\n\n### Cost of Revenue Composition\n\n| Cost Component | FY2024 ($B) | FY2025 ($B) | YoY Change |\n|---|---|---|---|\n| Data center & hosting | $3.12 | $3.18 | +1.9% |\n| Employee costs (COR) | $2.89 | $2.92 | +1.0% |\n| Amortization (acquired tech) | $1.15 | $1.22 | +6.1% |\n| Third-party licenses & support | $0.82 | $0.91 | +11.0% |\n| **Total Cost of Revenue** | **$7.98** | **$8.23** | **+3.1%** |\n\nData center and hosting costs grew only 1.9% despite 11.2% revenue growth, reflecting the benefits of the Hyperforce migration to public cloud infrastructure and improved compute utilization rates {{cit:cr-gm-cit-3}}. Third-party license costs grew in line with revenue due to increased partner ecosystem integrations.\n\n### Gross Margin Bridge (FY2024 → FY2025)\n\n| Factor | Impact (bps) |\n|---|---|\n| Subscription mix shift | +70 |\n| Infrastructure efficiencies | +60 |\n| Headcount leverage | +45 |\n| Third-party cost increases | -25 |\n| Acquired technology amortization | -10 |\n| Professional services margin improvement | +50 |\n| **Net Change** | **+190** |\n\nThe margin bridge demonstrates that the majority of gross margin expansion is structural (mix shift and infrastructure efficiencies) rather than cyclical, which enhances the durability of the margin profile {{cit:cr-gm-cit-4}}.\n\n### Quarterly Gross Margin Trend\n\n| Quarter | Gross Margin | Sequential Change |\n|---|---|---|\n| Q1 FY2025 | 75.6% | +30 bps |\n| Q2 FY2025 | 76.2% | +60 bps |\n| Q3 FY2025 | 76.5% | +30 bps |\n| Q4 FY2025 | 77.1% | +60 bps |\n\nQuarterly margins showed consistent sequential improvement throughout FY2025, with Q4 reaching 77.1% — the highest quarterly gross margin in the company's history {{cit:cr-gm-cit-5}}. The Q4 strength partly reflects seasonal revenue mix favoring higher-margin subscription renewals.\n\n### Credit Implications\n\nThe expanding gross margin profile is a strong positive for credit:\n\n1. **Higher gross profit dollars** — $26.63B in FY2025 gross profit provides a substantial buffer for operating expenses, interest expense, and debt amortization\n2. **Structural improvement** — Mix shift and infrastructure efficiencies are durable, not one-time\n3. **Downside cushion** — Even in a revenue decline scenario of 5-10%, gross margins would likely contract only modestly (50-100 bps) given the high fixed-cost leverage in the subscription model",
+  "citations": [
+    {
+      "id": "cr-gm-cit-1",
+      "documentId": "cr-doc-annual-income-statements",
+      "documentName": "Salesforce Inc. — Audited Annual Income Statements (FY2023–FY2025)",
+      "shortName": "Annual IS",
+      "page": 3,
+      "section": "Consolidated Statements of Operations",
+      "exactQuote": "Gross profit increased to $26,631 million in fiscal 2025 from $23,372 million in fiscal 2024, with gross margin expanding to 76.4% from 74.5%, reflecting continued improvements in cost of revenue efficiency and favorable revenue mix.",
+      "label": "[Annual IS, p.3]"
+    },
+    {
+      "id": "cr-gm-cit-2",
+      "documentId": "cr-doc-annual-income-statements",
+      "documentName": "Salesforce Inc. — Audited Annual Income Statements (FY2023–FY2025)",
+      "shortName": "Annual IS",
+      "page": 11,
+      "section": "Cost of Revenues",
+      "exactQuote": "Subscription and support cost of revenues was $6,488 million, resulting in a subscription gross margin of 80.1%, compared to 79.2% in the prior fiscal year. Professional services cost of revenues was $1,738 million, resulting in a professional services gross margin of 16.8%.",
+      "label": "[Annual IS, p.11]"
+    },
+    {
+      "id": "cr-gm-cit-3",
+      "documentId": "cr-doc-annual-income-statements",
+      "documentName": "Salesforce Inc. — Audited Annual Income Statements (FY2023–FY2025)",
+      "shortName": "Annual IS",
+      "page": 12,
+      "section": "Data Center & Infrastructure Costs",
+      "exactQuote": "Data center and hosting costs increased 1.9% to $3,183 million despite 11.2% revenue growth, primarily due to continued migration of workloads to Hyperforce public cloud architecture and improved server utilization rates exceeding 78% on average.",
+      "label": "[Annual IS, p.12]"
+    },
+    {
+      "id": "cr-gm-cit-4",
+      "documentId": "cr-doc-interim-financials",
+      "documentName": "Salesforce Inc. — Interim Financial Information",
+      "shortName": "Interim Fin",
+      "page": 3,
+      "section": "Gross Margin Analysis",
+      "exactQuote": "The 190 basis point year-over-year improvement in gross margin was primarily attributable to the continued shift in revenue mix toward higher-margin subscription offerings, infrastructure cost efficiencies from the Hyperforce migration, and operating leverage in employee-related costs of revenue.",
+      "label": "[Interim Fin, p.3]"
+    },
+    {
+      "id": "cr-gm-cit-5",
+      "documentId": "cr-doc-quarterly-income-statements",
+      "documentName": "Salesforce Inc. — Quarterly Income Statements (Q1–Q4 FY2025)",
+      "shortName": "Quarterly IS",
+      "page": 8,
+      "section": "Q4 FY2025 Profitability Metrics",
+      "exactQuote": "Fourth quarter gross margin of 77.1% represented a record high, driven by seasonal strength in subscription renewals and the full-quarter benefit of infrastructure optimization initiatives completed in Q3.",
+      "label": "[Quarterly IS, p.8]"
+    }
+  ],
+  "calculations": [
+    {
+      "label": "Gross Margin (FY2025)",
+      "formula": "Gross Profit / Revenue × 100",
+      "inputs": {
+        "grossProfitB": 26.63,
+        "revenueB": 34.86
+      },
+      "result": "76.4%",
+      "methodology": "Step 1: Calculate gross profit: Revenue ($34.86B) - Cost of Revenue ($8.23B) = $26.63B. Step 2: Divide gross profit by revenue: $26.63B / $34.86B = 0.7639. Step 3: Express as percentage: 76.4%."
+    },
+    {
+      "label": "3-Year Gross Margin Expansion",
+      "formula": "FY2025 Gross Margin - FY2023 Gross Margin",
+      "inputs": {
+        "fy2025GrossMargin": 76.4,
+        "fy2023GrossMargin": 73.2
+      },
+      "result": "320 bps expansion",
+      "methodology": "Step 1: FY2025 gross margin = 76.4%. Step 2: FY2023 gross margin = 73.2%. Step 3: Difference = 76.4% - 73.2% = 3.2 percentage points = 320 basis points improvement over the three-year period."
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "cr-gm-cit-3",
+      "excerpt": "Data center and hosting costs increased 1.9% to $3,183 million despite 11.2% revenue growth, primarily due to continued migration of workloads to Hyperforce public cloud architecture and improved server utilization rates exceeding 78% on average. The company expects to complete the majority of its Hyperforce migration by the end of fiscal 2026, which should yield further cost efficiencies.",
+      "context": "Infrastructure cost growing at a fraction of revenue growth demonstrates significant operating leverage in the cost of revenue structure. This is critical for credit analysis because it indicates gross profit will grow faster than revenue, increasing the cash flow available for debt service."
+    },
+    {
+      "citationId": "cr-gm-cit-2",
+      "excerpt": "Subscription and support cost of revenues was $6,488 million, resulting in a subscription gross margin of 80.1%, compared to 79.2% in the prior fiscal year. Professional services cost of revenues was $1,738 million, resulting in a professional services gross margin of 16.8%. The company continues to shift professional services delivery toward partner-led implementations to improve margins.",
+      "context": "The stark difference between subscription margins (80.1%) and services margins (16.8%) underscores why the ongoing shift toward subscription revenue is structurally positive for overall profitability. From a credit standpoint, a higher subscription mix provides more predictable and higher-quality earnings."
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "Gross margin calculations are derived directly from audited financial statements with clearly disclosed cost of revenue components. Margin bridge analysis uses management commentary to attribute the drivers of change.",
+  "assumptions": [
+    "Cost of revenue component breakdowns are based on disclosed categories; some allocation between components involves management estimates, particularly the split between hosting and employee costs.",
+    "The gross margin bridge attributes causality based on management commentary and disclosed metrics; actual factor contributions may differ from the estimated basis point impacts.",
+    "Professional services gross margin improvement reflects both pricing actions and partner-led delivery shift; the sustainability of this improvement depends on continued partner ecosystem development."
+  ],
+  "relatedQuestions": [
+    "How does Salesforce's 76.4% gross margin compare to enterprise software industry benchmarks and key competitors?",
+    "What is the expected gross margin trajectory as the Hyperforce migration completes, and could margins exceed 80% at the blended level?",
+    "How sensitive is gross margin to changes in revenue mix between subscription and professional services?"
+  ]
+}

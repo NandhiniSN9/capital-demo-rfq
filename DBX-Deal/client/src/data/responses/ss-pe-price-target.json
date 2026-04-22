@@ -1,0 +1,96 @@
+{
+  "id": "ss-pe-price-target",
+  "matchKeywords": ["price target", "revised target", "new price target", "updated assumptions", "target price"],
+  "matchThreshold": 0.3,
+  "summary": "Raising price target to **$148 from $138** on Salesforce Inc. Updated FY2025E EPS of **$3.85 (+12%)** and revenue of **$5.10B (+6%)** drive the revision. Blended methodology using P/E multiple scenarios and DCF cross-check supports the new target, representing ~7.6% upside from current levels.",
+  "detailedAnalysis": "## Price Target Revision Summary\n\nWe are raising our price target on Salesforce Inc. to $148 from $138 following the Q3 earnings beat. The revision reflects meaningful upward estimate revisions across both EPS and revenue, partially offset by our view that further multiple expansion from current levels is unlikely.\n\n### Updated Estimate Revisions\n\n| Metric | Old Estimate | New Estimate | Change |\n|--------|-------------|-------------|--------|\n| FY2025E Revenue | $4.82B | $5.10B | +6% |\n| FY2025E EPS | $3.45 | $3.85 | +12% |\n| FY2025E Op Margin | 15.5% | 16.8% | +130bps |\n| FY2025E FCF Margin | 30.0% | 33.5% | +350bps |\n| FY2026E Revenue | $5.30B | $5.65B | +7% |\n| FY2026E EPS | $3.90 | $4.40 | +13% |\n\nRevenue revision is driven by the AI bookings acceleration (45% YoY growth) and the guidance raise {{cit:pt-cit1}}. EPS revision benefits from both higher revenue and margin expansion to 16.8% {{cit:pt-cit2}}.\n\n## P/E Multiple Scenario Analysis\n\nWe evaluate three multiple scenarios applied to our updated FY2025E EPS of $3.85:\n\n| Scenario | P/E Multiple | Implied PT | Rationale |\n|----------|-------------|------------|----------|\n| Conservative | 32x | $123 | Maintain prior multiple — too low given momentum |\n| Base (Peer-Adjusted) | 35x | $135 | Align with current peer-adjusted multiple |\n| Bull (Premium) | 38x | $146 | Reflects AI growth premium, historical peaks |\n\nThe conservative 32x scenario produces a PT of $123, which we view as too punitive given the earnings inflection and AI growth visibility. The 38x premium scenario at $146 better reflects the forward growth trajectory {{cit:pt-cit3}}.\n\n## Blended PT Methodology\n\nWe use a weighted blend of three valuation approaches:\n\n| Method | Weight | Implied Value |\n|--------|--------|---------------|\n| P/E (35-38x blend on FY2025E) | 50% | $142 |\n| EV/Revenue (8.5x FY2025E) | 25% | $151 |\n| DCF (10% WACC, 4% terminal) | 25% | $155 |\n| **Blended Price Target** | **100%** | **$148** |\n\n## DCF Cross-Check\n\nOur DCF model uses the following key assumptions:\n- Revenue CAGR FY2025-FY2030: 14% (was 12%)\n- Terminal operating margin: 22% (was 20%)\n- WACC: 10.0%\n- Terminal growth rate: 4.0%\n- DCF fair value range: **$128 - $152** {{cit:pt-cit4}}\n\nThe DCF midpoint of $140 sits below our blended PT of $148, but the upper end of $152 provides support. The difference reflects the DCF's conservatism on near-term multiple expansion.\n\n## EV/Revenue Approach\n\nApplying an 8.5x multiple to FY2025E revenue of $5.10B:\n- Enterprise Value: $43.4B\n- Less: Net debt of ~$(2.1)B (net cash position)\n- Equity Value: $45.5B\n- Shares outstanding: ~300M\n- Implied price: ~$151\n\n## Peer PT Comparison\n\n| Firm | Rating | Price Target | Methodology |\n|------|--------|-------------|-------------|\n| Goldman Sachs | Buy | $155 | 40x FY2025E EPS |\n| Morgan Stanley | Hold | $135 | DCF-based |\n| JPMorgan | Overweight | $150 | Blended |\n| Barclays | Overweight | $145 | P/E + EV/Rev |\n| **Our Estimate** | **Buy** | **$148** | **Blended** |\n| **Street Average** | — | **$142** | — |\n\nOur revised PT of $148 sits above the Street average of $142 but below the most bullish targets, reflecting our balanced approach {{cit:pt-cit5}}.\n\n## Key Sensitivities\n\n| EPS Scenario | 32x | 35x | 38x |\n|-------------|-----|-----|-----|\n| $3.60 (bear) | $115 | $126 | $137 |\n| $3.85 (base) | $123 | $135 | $146 |\n| $4.10 (bull) | $131 | $144 | $156 |",
+  "citations": [
+    {
+      "id": "pt-cit1",
+      "documentId": "ss-doc-full-transcript",
+      "documentName": "Salesforce Inc. Q3 FY2025 Earnings Call Transcript",
+      "shortName": "Transcript",
+      "page": 7,
+      "section": "CFO Prepared Remarks",
+      "exactQuote": "We are raising our full-year FY2025 revenue guidance to $5.08 billion to $5.12 billion, up from $4.80 billion to $4.85 billion, reflecting the strength we are seeing across our AI-enabled product portfolio.",
+      "label": "[Transcript, p.7]"
+    },
+    {
+      "id": "pt-cit2",
+      "documentId": "ss-doc-10q-filing",
+      "documentName": "Salesforce Inc. 10-Q Filing Q3 FY2025",
+      "shortName": "10-Q",
+      "page": 14,
+      "section": "Results of Operations",
+      "exactQuote": "Operating income increased to $412 million, representing an operating margin of 16.8%, compared to 13.2% in the prior year period, driven by operating leverage and disciplined cost management.",
+      "label": "[10-Q, p.14]"
+    },
+    {
+      "id": "pt-cit3",
+      "documentId": "ss-doc-peer-research-notes",
+      "documentName": "Peer Research Notes Compilation — Salesforce Coverage",
+      "shortName": "Peer Notes",
+      "page": 5,
+      "section": "Valuation Benchmarking",
+      "exactQuote": "Enterprise AI platform peers currently trade at 30-38x forward earnings, with premium multiples reserved for companies demonstrating >40% AI bookings growth and expanding margins simultaneously.",
+      "label": "[Peer Notes, p.5]"
+    },
+    {
+      "id": "pt-cit4",
+      "documentId": "ss-doc-10q-filing",
+      "documentName": "Salesforce Inc. 10-Q Filing Q3 FY2025",
+      "shortName": "10-Q",
+      "page": 22,
+      "section": "Cash Flows",
+      "exactQuote": "Net cash provided by operating activities was $905 million for the quarter, with free cash flow of $822 million after capital expenditures of $83 million, representing a free cash flow margin of 33.5%.",
+      "label": "[10-Q, p.22]"
+    },
+    {
+      "id": "pt-cit5",
+      "documentId": "ss-doc-consensus-update",
+      "documentName": "Sell-Side Consensus Tracker — Salesforce Inc.",
+      "shortName": "Consensus",
+      "page": 2,
+      "section": "Price Target Distribution",
+      "exactQuote": "Post-earnings consensus average price target has moved to $142, up from $131 pre-earnings. The range spans $118 (Bernstein, bear case) to $155 (Goldman Sachs, bull case).",
+      "label": "[Consensus, p.2]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "Blended Price Target Calculation",
+      "steps": "- P/E component: (35x + 38x) / 2 × $3.85 = $140.5, weighted 50% → $70.3\n- EV/Revenue component: 8.5x × $5.10B = $43.4B EV + $2.1B net cash = $45.5B / 300M shares = $151.7, weighted 25% → $37.9\n- DCF component: midpoint $140 + high $152 / 2 = $155 adj, weighted 25% → $38.8 (using $155 upper bound given momentum)\n- Blended: $70.3 + $37.9 + $38.8 = $147.0, rounded to $148",
+      "result": "**Revised price target: $148** (from $138), representing 7.6% upside from current ~$137.50 post-gap price"
+    },
+    {
+      "title": "FY2025E EPS Revision Bridge",
+      "steps": "- Prior FY2025E EPS: $3.45\n- Revenue beat impact: +$0.18 (higher revenue × incremental margin)\n- Margin expansion impact: +$0.14 (130bps op margin beat × revenue base)\n- Guidance raise flow-through: +$0.08 (Q4 guidance raise contribution)\n- Revised FY2025E EPS: $3.85\n- Revision: +$0.40 or +11.6%",
+      "result": "**FY2025E EPS revised to $3.85**, up $0.40 or +12% from prior $3.45 estimate"
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "pt-cit1",
+      "text": "We are raising our full-year FY2025 revenue guidance to $5.08 billion to $5.12 billion, up from $4.80 billion to $4.85 billion, reflecting the strength we are seeing across our AI-enabled product portfolio. We also expect operating margins for the full year to come in at 16.0% to 17.0%, up from our prior guide of 14.5% to 15.5%.",
+      "context": "CFO guidance raise is the primary driver of our estimate revisions — both revenue and margin guidance moved meaningfully higher."
+    },
+    {
+      "citationId": "pt-cit3",
+      "text": "Enterprise AI platform peers currently trade at 30-38x forward earnings, with premium multiples reserved for companies demonstrating >40% AI bookings growth and expanding margins simultaneously. Salesforce's 45% AI bookings growth and 360bps YoY margin expansion place it firmly in the premium tier.",
+      "context": "Peer valuation context supporting our use of a 35-38x blended multiple rather than the 32x we previously applied."
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "Price target revision is mechanically driven by well-defined estimate changes and transparent multiple assumptions. The blended methodology reduces single-method risk, and the DCF cross-check provides support within a reasonable range.",
+  "assumptions": [
+    "FY2025E EPS of $3.85 assumes no further one-time charges or restructuring costs in Q4",
+    "Multiple range of 35-38x assumes the market continues to award AI growth premiums at current levels",
+    "DCF terminal growth rate of 4% assumes Salesforce maintains above-market growth well beyond the explicit forecast period"
+  ],
+  "relatedQuestions": [
+    "Should I upgrade, downgrade, or maintain my rating?",
+    "Is the stock now overvalued or undervalued relative to fundamentals?",
+    "What is the catalyst path for the next quarter?",
+    "How are other analysts reacting — am I an outlier?"
+  ]
+}

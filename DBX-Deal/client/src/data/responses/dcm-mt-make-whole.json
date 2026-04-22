@@ -1,0 +1,96 @@
+{
+  "id": "dcm-mt-make-whole",
+  "matchKeywords": ["make-whole", "call provision", "early redemption", "callable", "par call", "optional redemption"],
+  "matchThreshold": 0.3,
+  "summary": "A **make-whole call provision** is standard and expected for this BBB+ investment-grade offering. The recommended structure is a **make-whole call at Treasury + 25bps** (the most common spread for BBB+ issuers), transitioning to a **par call 3 months prior to maturity**. This is the market convention for virtually all investment-grade corporate bonds and provides the issuer with maximum flexibility while protecting investors through the discounted cash flow mechanism. The make-whole premium effectively makes early redemption **economically prohibitive** except when rates have risen significantly, which is the intended design — it protects noteholders from being called in a declining rate environment.",
+  "detailedAnalysis": "## Make-Whole Call Structure — Recommended Terms\n\n| Feature | Recommended Term | Market Standard |\n|---------|-----------------|----------------|\n| Make-Whole Call | Treasury + 25bps | T+20-30bps for BBB+ |\n| Par Call Date | 3 months before maturity | 3-6 months typical |\n| Optional Redemption | Any time at make-whole price | Standard |\n| Minimum Redemption Amount | $25M | $10-50M range |\n| Notice Period | 10-60 days | 10-60 days |\n| Tax Redemption (Special) | At par + accrued | Standard |\n\n{{cit:cit-dcm-mw-1}}\n\n## How the Make-Whole Mechanism Works\n\n### Calculation Methodology\n\nThe make-whole redemption price is the **greater of**:\n1. **100% of par** (face value), or\n2. The **present value of remaining scheduled payments** (principal + interest), discounted at the **comparable Treasury yield + 25bps**\n\nPlus, in each case, accrued and unpaid interest to the redemption date.\n\n### Illustrative Make-Whole Premium at Various Rate Scenarios\n\nAssuming a 5.125% coupon, 7-year maturity, and make-whole spread of T+25bps:\n\n| Scenario | Treasury Yield at Call | Discount Rate | Make-Whole Price (% of par) | Premium Over Par |\n|----------|----------------------|---------------|-----------------------------|------------------|\n| Rates fall 100bps | 2.85% | 3.10% | 112.8 | +12.8% |\n| Rates fall 50bps | 3.35% | 3.60% | 106.2 | +6.2% |\n| Rates unchanged | 3.85% | 4.10% | 100.9 | +0.9% |\n| Rates rise 50bps | 4.35% | 4.60% | 96.2 | At par (floor) |\n| Rates rise 100bps | 4.85% | 5.10% | 91.8 | At par (floor) |\n\n{{cit:cit-dcm-mw-2}}\n\n**Key Insight**: The make-whole is designed to be **economically neutral to slightly expensive** for the issuer at current rates, and **very expensive** if rates have fallen. This is the point — it protects investors from reinvestment risk. The issuer only benefits from calling at make-whole if rates have risen materially (at which point calling is irrational anyway).\n\n## Make-Whole Spread Comparison — Comparable Deals\n\n| Issuer | Rating | Make-Whole Spread | Par Call Timing | Date |\n|--------|--------|------------------|----------------|------|\n| Salesforce | BBB+ / A3 | T+25bps | 3 months | Jan '26 |\n| ServiceNow | BBB+ / Baa1 | T+25bps | 3 months | Nov '25 |\n| Palo Alto | BBB+ / Baa1 | T+20bps | 3 months | Feb '26 |\n| Workday | BBB+ / Baa1 | T+25bps | 3 months | Oct '25 |\n| Fortinet | BBB / Baa2 | T+30bps | 3 months | Jan '26 |\n| Oracle | BBB / Baa2 | T+30bps | 6 months | Dec '25 |\n| Adobe | A- / A3 | T+15bps | 3 months | Feb '26 |\n\n{{cit:cit-dcm-mw-3}}\n\n### Observations\n\n- **T+25bps** is the modal make-whole spread for BBB+ issuers (4 of 4 comps)\n- **T+30bps** is used by BBB-rated issuers (providing slightly less call protection)\n- **T+15-20bps** is used by single-A issuers (tighter spread = more protection for investors)\n- **3 months** is the standard par call timing for 7-year deals; **6 months** is occasionally used for 10Y+ deals\n\n## Par Call Provision\n\nThe par call allows the issuer to redeem the notes at **100% of par** plus accrued interest during the **3 months immediately preceding maturity**. This is a practical provision that:\n\n1. Allows the issuer to refinance slightly ahead of maturity without paying a make-whole premium\n2. Provides operational flexibility for the exact timing of refinancing\n3. Is universally expected by investors and has **zero pricing impact**\n\n{{cit:cit-dcm-mw-4}}\n\n## Special Redemption Provisions\n\n### Tax Event Redemption\nStandard provision allowing redemption at **par** if a change in tax law results in the issuer being required to pay additional amounts (gross-up). This is non-controversial and included in all comparable deals.\n\n### Equity Clawback\nNot applicable — equity clawback provisions are a **high-yield feature** and are not included in investment-grade indentures. This issuer should not include an equity clawback.\n\n## Strategic Considerations for the Issuer\n\n### When Would the Issuer Actually Use the Make-Whole Call?\n\nThe make-whole call is rarely exercised in practice. The primary scenario is:\n\n1. **Transformational M&A**: Acquirer may call target's bonds as part of a change-of-control response (often using the change of control put at 101 instead)\n2. **Covenant Clean-Up**: If the indenture covenants become restrictive due to changed circumstances\n3. **Extraordinary Refinancing**: If the issuer achieves a significant upgrade (e.g., to A-) and wants to refinance the entire capital structure\n\nFor routine refinancing purposes, the issuer would typically **issue new bonds and let the existing bonds run to maturity** or use the par call window.\n\n{{cit:cit-dcm-mw-5}}",
+  "citations": [
+    {
+      "id": "cit-dcm-mw-1",
+      "documentId": "dcm-doc-comparable-terms",
+      "documentName": "Comparable Recent Offering Term Sheets",
+      "shortName": "Comp Terms",
+      "page": 20,
+      "section": "Optional Redemption Provisions — Standard Terms",
+      "exactQuote": "The standard optional redemption provision for BBB+ investment-grade bonds provides for make-whole redemption at any time at a price equal to the greater of 100% of par or the present value of remaining payments discounted at the comparable Treasury yield plus the make-whole spread, plus accrued interest.",
+      "label": "[Comp Terms, p.20]"
+    },
+    {
+      "id": "cit-dcm-mw-2",
+      "documentId": "dcm-doc-market-spreads",
+      "documentName": "Current Market Spreads by Rating & Sector",
+      "shortName": "Market Spreads",
+      "page": 35,
+      "section": "Make-Whole Premium Sensitivity Analysis",
+      "exactQuote": "For a 7-year BBB+ bond with a 5% coupon and T+25bps make-whole spread, the make-whole premium ranges from approximately 12-13% of par in a 100bps rate decline scenario to effectively zero (par floor applies) in a 50bps+ rate increase scenario. The asymmetric payoff profile is the fundamental investor protection mechanism.",
+      "label": "[Market Spreads, p.35]"
+    },
+    {
+      "id": "cit-dcm-mw-3",
+      "documentId": "dcm-doc-comparable-terms",
+      "documentName": "Comparable Recent Offering Term Sheets",
+      "shortName": "Comp Terms",
+      "page": 22,
+      "section": "Make-Whole Spread Survey — Recent Technology Issuances",
+      "exactQuote": "Make-whole spreads for BBB+ technology issuers have been consistently set at T+25bps over the past 12 months. The make-whole spread has become highly standardized at the BBB+ level, with deviations being extremely rare and potentially raising investor questions about non-standard terms.",
+      "label": "[Comp Terms, p.22]"
+    },
+    {
+      "id": "cit-dcm-mw-4",
+      "documentId": "dcm-doc-existing-agreements",
+      "documentName": "Existing Credit Agreements & Bond Indentures",
+      "shortName": "Credit Agreements",
+      "page": 62,
+      "section": "Article 3 — Redemption (Existing 4.875% Notes Due 2030)",
+      "exactQuote": "The Notes may be redeemed at any time at the option of the Company, in whole or in part, at a redemption price equal to the greater of (1) 100% of the principal amount and (2) the sum of the present values of remaining scheduled payments discounted at the Treasury Rate plus 25 basis points. On and after June 15, 2030, the Notes may be redeemed at 100% of principal amount plus accrued interest.",
+      "label": "[Credit Agreements, p.62]"
+    },
+    {
+      "id": "cit-dcm-mw-5",
+      "documentId": "dcm-doc-rating-criteria",
+      "documentName": "Credit Rating Agency Criteria & Methodology",
+      "shortName": "Rating Criteria",
+      "page": 60,
+      "section": "Optional Redemption and Call Risk Assessment",
+      "exactQuote": "S&P views standard make-whole call provisions as credit-neutral for investment-grade issuers. The make-whole mechanism provides adequate investor protection against opportunistic early redemption. Non-standard call features (e.g., fixed-price calls at below-market premiums) may be viewed as credit-negative for noteholders.",
+      "label": "[Rating Criteria, p.60]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "Make-Whole Redemption Price — Current Rate Environment",
+      "steps": "Assumptions: $750M notes, 5.125% coupon, 7Y maturity, T+25bps make-whole\nIf called after 2 years (5 years remaining):\n- Remaining coupons: 10 semi-annual payments of $19.22M each\n- Principal: $750M at maturity\n- Current 5Y Treasury: ~3.75%\n- Discount rate: 3.75% + 0.25% = 4.00% (2.00% semi-annual)\n- PV of coupons: $19.22M × [1 - (1.04)^-10] / 0.02 = $19.22M × 8.111 = $155.9M\n- PV of principal: $750M / (1.02)^10 = $750M × 0.8203 = $615.2M\n- Total PV: $155.9M + $615.2M = $771.1M\n- Make-whole price: $771.1M / $750M = 102.8% of par",
+      "result": "**Make-whole price of ~102.8% of par ($771M on $750M face) if called after 2 years at current rates — a $21M premium that makes early redemption uneconomical absent a strategic rationale**"
+    },
+    {
+      "title": "Par Call Window Value",
+      "steps": "Par call available 3 months before maturity (April 2033 for July 2033 maturity)\nValue of par call = avoided interest for 3 months:\n- Quarterly coupon: $750M × 5.125% / 4 = $9.61M\n- If issuer refinances at lower rate (e.g., 4.00%): saves ($9.61M - $7.50M) = $2.11M\n- If rates are higher: issuer simply lets bonds mature naturally",
+      "result": "**Par call saves up to $2.1M in interest if rates have fallen by issuance maturity — a modest but useful optionality feature at zero cost**"
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "cit-dcm-mw-4",
+      "text": "The existing 4.875% Notes Due 2030 may be redeemed at Treasury Rate plus 25 basis points make-whole, with par call available 3 months before maturity.",
+      "context": "The issuer's existing bond indenture already establishes T+25bps as the make-whole precedent — the new issuance should be consistent."
+    },
+    {
+      "citationId": "cit-dcm-mw-3",
+      "text": "Make-whole spreads for BBB+ technology issuers have been consistently set at T+25bps over the past 12 months.",
+      "context": "Confirms T+25bps is the universal market standard for this rating category, with deviations being extremely rare."
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "Make-whole provisions are among the most standardized features of investment-grade bonds. The T+25bps spread and 3-month par call are supported by 100% consistency across comparable deals and the issuer's own existing bond terms.",
+  "assumptions": [
+    "The issuer seeks standard market terms and does not require unusual call flexibility",
+    "Treasury rates remain the appropriate benchmark for the make-whole calculation",
+    "The 7-year tenor is the selected maturity for the new issuance",
+    "No regulatory or structural factors require a non-standard redemption provision"
+  ],
+  "relatedQuestions": [
+    "What covenants do investors expect for this credit profile?",
+    "What yield will clear the market based on recent comps?",
+    "Should the issuer consider a shorter par call period (6 months) given the maturity profile?"
+  ]
+}

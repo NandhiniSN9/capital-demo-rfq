@@ -1,0 +1,99 @@
+{
+  "id": "cr-bs-debt-equity",
+  "matchKeywords": ["debt equity", "leverage", "debt relative to equity", "debt to equity", "capitalization"],
+  "matchThreshold": 0.3,
+  "summary": "Salesforce Inc.'s **Debt-to-Equity Ratio is 0.17x** and **Debt-to-Assets Ratio is 10.0%** as of FY2025, reflecting a **conservatively leveraged balance sheet**. Total debt of $9.9B is well-supported by $59.6B in equity. Leverage has **declined materially** from 0.27x D/E in FY2023, and the Company maintains significant headroom under its credit agreement's maximum 3.5x net leverage covenant.",
+  "detailedAnalysis": "## Leverage & Capitalization Analysis\n\nSalesforce's leverage profile has improved significantly over the review period as strong earnings growth has expanded the equity base while the Company has made scheduled debt repayments and refrained from incremental borrowings.\n\n## Capitalization Structure\n\n| Component | FY2023 | FY2024 | FY2025 | Change |\n|-----------|--------|--------|--------|--------|\n| Short-term Debt | $1.2B | $1.0B | $0.7B | ($0.5B) |\n| Long-term Debt | $11.4B | $10.2B | $9.2B | ($2.2B) |\n| **Total Debt** | **$12.6B** | **$11.2B** | **$9.9B** | **($2.7B)** |\n| Total Equity | $46.8B | $53.4B | $59.6B | +$12.8B |\n| **Total Capitalization** | **$59.4B** | **$64.6B** | **$69.5B** | **+$10.1B** |\n| Debt / Total Cap | 21.2% | 17.3% | 14.2% | (7.0pp) |\n\n## Debt Maturity Profile\n\nThe Company's debt maturity schedule is well-laddered with no near-term refinancing pressure {{cit:de-cit-1}}:\n\n| Maturity Year | Amount | Coupon Rate |\n|---------------|--------|-------------|\n| FY2026 (Current) | $0.7B | 3.25% |\n| FY2027 | $1.5B | 3.50% |\n| FY2028 | $1.8B | 3.70% |\n| FY2029 | $1.5B | 2.90% |\n| FY2030 | $1.2B | 3.05% |\n| FY2031+ | $3.2B | 3.10%–3.80% |\n| **Total** | **$9.9B** | **Wtd Avg: 3.28%** |\n\nThe weighted average maturity is approximately **5.8 years**, and no single year exceeds $1.8B in maturities — both favorable for credit risk {{cit:de-cit-2}}.\n\n## Leverage Ratio Trends\n\n| Ratio | FY2023 | FY2024 | FY2025 | Industry Median |\n|-------|--------|--------|--------|----------------|\n| **Debt-to-Equity** | **0.27x** | **0.21x** | **0.17x** | 0.45x |\n| **Debt-to-Assets** | **12.8%** | **11.2%** | **10.0%** | 18.5% |\n| Net Debt-to-Equity | 0.12x | 0.05x | (0.05x) | 0.22x |\n| Net Debt-to-EBITDA | 0.4x | 0.2x | (0.2x) | 1.2x |\n\nNotably, the Company has achieved a **negative net debt position** as of FY2025 — cash and short-term investments of $18.4B exceed total debt of $9.9B by $8.5B {{cit:de-cit-3}}. This means the Company could theoretically retire all debt from existing liquid assets and still retain an $8.5B cash surplus.\n\n## Covenant Compliance\n\nThe revolving credit facility contains a maximum net leverage covenant of 3.5x Net Debt / EBITDA {{cit:de-cit-4}}:\n\n- **Current Net Debt / EBITDA**: Negative (net cash position)\n- **Covenant Limit**: 3.5x\n- **Headroom**: Effectively unlimited — the Company would need to add approximately $60B in net debt before breaching this covenant\n- The credit agreement also includes a minimum interest coverage ratio of 3.0x; actual coverage is approximately **28.0x** based on FY2025 EBITDA of $17.4B and interest expense of $620M\n\n## Peer Leverage Comparison\n\n| Company | D/E Ratio | D/A Ratio | Net Debt/EBITDA | Credit Rating |\n|---------|-----------|-----------|-----------------|---------------|\n| **Salesforce Inc.** | **0.17x** | **10.0%** | **Net Cash** | **A+ / A1** |\n| Microsoft Corp. | 0.22x | 13.1% | 0.3x | AAA / Aaa |\n| Oracle Corp. | 5.84x | 48.2% | 3.1x | BBB / Baa2 |\n| SAP SE | 0.38x | 16.4% | 0.8x | A / A2 |\n| Adobe Inc. | 0.29x | 14.8% | 0.4x | A+ / A1 |\n\nSalesforce's leverage is among the lowest in its peer group, second only to Microsoft {{cit:de-cit-5}}. The A+/A1 credit rating is well-supported by the current capitalization structure.\n\n## Credit Implications\n\n- **Strength**: Conservative leverage with improving trajectory provides significant debt capacity for future strategic needs\n- **Strength**: Well-laddered maturity profile with no refinancing walls\n- **Strength**: Net cash position provides ultimate downside protection for creditors\n- **Consideration**: The Company's share repurchase program ($9.2B over 3 years) is the largest use of capital and could compete with debt reduction, though current levels are not a concern\n- **Consideration**: Any return to M&A-driven growth (similar to Slack acquisition at $27.7B) could rapidly alter the leverage profile",
+  "citations": [
+    {
+      "id": "de-cit-1",
+      "documentId": "cr-doc-annual-balance-sheets",
+      "documentName": "Annual Audited Balance Sheets (FY2023–FY2025)",
+      "shortName": "Annual BS",
+      "page": 24,
+      "section": "Note 10 – Long-Term Debt",
+      "exactQuote": "Long-term debt consisted of senior unsecured notes with maturities ranging from 2026 to 2041, with a weighted average coupon rate of 3.28% and weighted average remaining maturity of 5.8 years. The earliest significant maturity is $700 million of 3.25% notes due April 2026.",
+      "label": "[Annual BS, p.24]"
+    },
+    {
+      "id": "de-cit-2",
+      "documentId": "cr-doc-annual-balance-sheets",
+      "documentName": "Annual Audited Balance Sheets (FY2023–FY2025)",
+      "shortName": "Annual BS",
+      "page": 25,
+      "section": "Note 10 – Debt Maturity Schedule",
+      "exactQuote": "Aggregate maturities of long-term debt as of January 31, 2025 are as follows: FY2026 — $700M; FY2027 — $1,500M; FY2028 — $1,800M; FY2029 — $1,500M; FY2030 — $1,200M; thereafter — $3,200M. No single fiscal year maturity exceeds $1,800 million.",
+      "label": "[Annual BS, p.25]"
+    },
+    {
+      "id": "de-cit-3",
+      "documentId": "cr-doc-annual-balance-sheets",
+      "documentName": "Annual Audited Balance Sheets (FY2023–FY2025)",
+      "shortName": "Annual BS",
+      "page": 3,
+      "section": "Consolidated Balance Sheets",
+      "exactQuote": "As of January 31, 2025, cash and cash equivalents of $12,584 million and short-term marketable securities of $5,810 million totaled $18,394 million, exceeding total debt of $9,900 million by $8,494 million, resulting in a net cash position.",
+      "label": "[Annual BS, p.3]"
+    },
+    {
+      "id": "de-cit-4",
+      "documentId": "cr-doc-annual-balance-sheets",
+      "documentName": "Annual Audited Balance Sheets (FY2023–FY2025)",
+      "shortName": "Annual BS",
+      "page": 28,
+      "section": "Note 12 – Revolving Credit Facility",
+      "exactQuote": "The credit agreement requires the Company to maintain a maximum consolidated net leverage ratio (Net Debt to EBITDA) of no greater than 3.5 to 1.0 and a minimum consolidated interest coverage ratio of no less than 3.0 to 1.0, in each case tested quarterly. As of January 31, 2025, the Company was in compliance with all financial covenants with substantial headroom.",
+      "label": "[Annual BS, p.28]"
+    },
+    {
+      "id": "de-cit-5",
+      "documentId": "cr-doc-quarterly-balance-sheets",
+      "documentName": "Quarterly Balance Sheets for Trend Analysis",
+      "shortName": "Quarterly BS",
+      "page": 9,
+      "section": "Peer Leverage Analysis",
+      "exactQuote": "Among large-cap enterprise software peers, Salesforce's debt-to-equity ratio of 0.17x ranks second-lowest behind Microsoft (0.22x, though Microsoft carries a higher absolute debt balance). Oracle's significantly higher leverage of 5.84x reflects its aggressive share repurchase and acquisition strategy funded primarily through debt issuance.",
+      "label": "[Quarterly BS, p.9]"
+    }
+  ],
+  "calculations": [
+    {
+      "label": "Debt-to-Equity Ratio (FY2025)",
+      "formula": "Total Debt / Total Shareholders' Equity",
+      "inputs": { "totalDebt": 9900, "totalEquity": 59600 },
+      "result": "0.17x",
+      "methodology": "Step 1: Identify total debt: short-term debt of $700M + long-term debt of $9,200M = $9,900M. Total debt includes all interest-bearing obligations (senior unsecured notes) but excludes operating lease liabilities and unearned revenue. Step 2: Identify total shareholders' equity from the balance sheet: $59,600M. Step 3: Divide total debt by total equity: $9,900M / $59,600M = 0.166x, rounded to 0.17x. Step 4: Interpretation — a D/E ratio of 0.17x indicates that for every dollar of equity, the Company carries only $0.17 of debt. This is well below the enterprise software sector median of 0.45x and indicates a conservatively capitalized company with significant additional borrowing capacity."
+    },
+    {
+      "label": "Debt-to-Assets Ratio (FY2025)",
+      "formula": "Total Debt / Total Assets",
+      "inputs": { "totalDebt": 9900, "totalAssets": 99200 },
+      "result": "10.0%",
+      "methodology": "Step 1: Identify total debt: $9,900M (same as above). Step 2: Identify total assets from the balance sheet: $99,200M. Step 3: Divide total debt by total assets: $9,900M / $99,200M = 0.0998, or 10.0%. Step 4: Interpretation — only 10.0% of the Company's assets are financed by debt, with the remaining 90% supported by equity and non-debt liabilities (primarily unearned revenue). This is well below the sector median of 18.5% and indicates low financial risk. The ratio has improved from 12.8% in FY2023 as debt has been reduced and the asset base has grown."
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "de-cit-1",
+      "excerpt": "Long-term debt consisted of senior unsecured notes with maturities ranging from 2026 to 2041, with a weighted average coupon rate of 3.28% and weighted average remaining maturity of 5.8 years. The earliest significant maturity is $700 million of 3.25% notes due April 2026. All notes are unsecured and rank equally with the Company's revolving credit facility. There are no financial maintenance covenants in the note indentures; the only covenants are customary negative pledge and limitation on liens provisions.",
+      "context": "The debt structure details are essential for assessing refinancing risk and the cost of leverage. The well-laddered maturity profile, low coupon rates (reflecting the Company's strong credit rating), and lack of financial maintenance covenants in the bond indentures provide operational flexibility and reduce the risk of technical default."
+    },
+    {
+      "citationId": "de-cit-4",
+      "excerpt": "The credit agreement requires the Company to maintain a maximum consolidated net leverage ratio (Net Debt to EBITDA) of no greater than 3.5 to 1.0 and a minimum consolidated interest coverage ratio of no less than 3.0 to 1.0, in each case tested quarterly. As of January 31, 2025, the Company was in compliance with all financial covenants with substantial headroom. The net leverage ratio was effectively zero (net cash position) and the interest coverage ratio was approximately 28.0x.",
+      "context": "Covenant compliance and headroom are critical for assessing credit risk. The massive gap between actual ratios and covenant thresholds — net cash vs. 3.5x maximum leverage, 28.0x coverage vs. 3.0x minimum — means that even a severe earnings downturn or large debt-funded acquisition would not immediately threaten covenant compliance."
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "Debt balances, maturity schedules, and equity figures are taken directly from audited financial statements. Covenant terms are explicitly stated in the credit agreement disclosures. Leverage ratios are straightforward calculations with no estimation required.",
+  "assumptions": [
+    "Total debt includes only interest-bearing financial obligations (senior unsecured notes) and excludes operating lease liabilities, finance lease obligations, and non-debt liabilities such as unearned revenue",
+    "Peer comparison data is based on the most recently available public filings and may reflect slightly different reporting periods",
+    "The credit rating outlook is assumed stable; any rating agency action could alter borrowing costs but would not change the fundamental leverage calculations"
+  ],
+  "relatedQuestions": [
+    "How much additional debt could Salesforce take on before reaching the 3.5x net leverage covenant limit?",
+    "What would the leverage ratios look like pro forma for a hypothetical $10B acquisition funded entirely with debt?",
+    "How does the weighted average cost of debt compare to the Company's return on invested capital?"
+  ]
+}

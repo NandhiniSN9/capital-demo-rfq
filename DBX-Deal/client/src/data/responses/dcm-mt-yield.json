@@ -1,0 +1,87 @@
+{
+  "id": "dcm-mt-yield",
+  "matchKeywords": ["yield", "clear the market", "pricing", "coupon", "market clearing", "comparable yield"],
+  "matchThreshold": 0.3,
+  "summary": "Based on a comprehensive comparable deal analysis, a new **7-year senior unsecured offering** for this BBB+ tech issuer would clear the market at an estimated **yield of 5.05-5.20%**, implying a spread of **T+120-135bps** over the interpolated 7-year Treasury (~3.85%). This includes a **new issue concession (NIC) of 10-15bps** over the secondary curve. Recent BBB+ tech comps — Salesforce at T+110, ServiceNow at T+105, and Workday at T+112 — provide a tight cluster of reference points. The likely coupon would be set at **5.125%**, with the bond priced at a slight discount to par.",
+  "detailedAnalysis": "## Yield Build-Up Analysis\n\n| Component | Value (bps) | Source / Rationale |\n|-----------|------------|-------------------|\n| 7-Year UST Benchmark | 3.85% | Current interpolated 7Y Treasury yield |\n| BBB+ Tech Sector Spread | +110-120 | Median of BBB+ tech secondary trading levels |\n| Issuer-Specific Premium | +5-10 | Slightly higher leverage (2.8x vs 2.4x peer median) |\n| New Issue Concession (NIC) | +10-15 | Standard for BBB+ investment-grade |\n| **All-In Yield Estimate** | **5.10-5.30%** | |\n| **Expected Coupon** | **5.125%** | Nearest standard coupon step |\n\n{{cit:cit-dcm-yld-1}}\n\n## Comparable Deal Analysis\n\n### Recent BBB+ Technology New Issues (Last 6 Months)\n\n| Issuer | Rating | Tenor | Size ($M) | Coupon | Reoffer Yield | Spread (bps) | NIC (bps) | Date |\n|--------|--------|-------|----------|--------|--------------|-------------|-----------|------|\n| Salesforce | BBB+ / A3 | 7yr | 1,000 | 4.850% | 4.88% | T+110 | 12 | Jan 2026 |\n| ServiceNow | BBB+ / Baa1 | 7yr | 750 | 4.750% | 4.78% | T+105 | 10 | Nov 2025 |\n| Workday | BBB+ / Baa1 | 5yr | 500 | 4.500% | 4.53% | T+85 | 8 | Oct 2025 |\n| Intuit | A- / A3 | 10yr | 1,000 | 4.650% | 4.68% | T+88 | 10 | Dec 2025 |\n| Palo Alto Networks | BBB+ / Baa1 | 7yr | 600 | 4.875% | 4.90% | T+112 | 15 | Feb 2026 |\n| Fortinet | BBB / Baa2 | 7yr | 500 | 5.125% | 5.15% | T+138 | 13 | Jan 2026 |\n\n{{cit:cit-dcm-yld-2}}\n\n### Spread Comparison to Secondary Trading Levels\n\n| Reference Point | Spread (bps) | Notes |\n|----------------|-------------|-------|\n| Salesforce 4.85% '33 (secondary) | T+98 | Tightened 12bps post-issuance |\n| ServiceNow 4.75% '32 (secondary) | T+92 | Tightened 13bps post-issuance |\n| Palo Alto 4.875% '33 (secondary) | T+100 | Tightened 12bps post-issuance |\n| **BBB+ Tech 7Y Secondary Median** | **T+97** | |\n| **Implied Fair Value for Issuer** | **T+105-110** | +8-13bps issuer premium |\n| **+ NIC** | **T+115-125** | +10-15bps new issue concession |\n\n{{cit:cit-dcm-yld-3}}\n\n## Issuer-Specific Premium Drivers\n\nThe issuer trades **5-10bps wide** of the BBB+ tech peer median due to:\n\n1. **Leverage**: Net Debt / EBITDA of **2.8x** vs. BBB+ tech peer median of **2.4x** {{cit:cit-dcm-yld-4}}\n2. **Maturity Concentration**: 69% of debt matures in a single year (2028), creating refinancing risk perception\n3. **Issue Size Discount**: If sized below $750M, secondary liquidity may be modestly lower, warranting a small concession\n\n**Offsetting Positive Factors**:\n- Strong free cash flow generation ($850M LTM FCF, 22% FCF yield)\n- Recurring revenue model (87% recurring) provides cash flow visibility\n- Positive rating trajectory — S&P outlook revised to positive in Q3 2025\n\n## New Issue Concession (NIC) Analysis\n\n| Issuer | NIC at Pricing (bps) | 30-Day Tightening (bps) | Effective NIC |\n|--------|---------------------|------------------------|---------------|\n| Salesforce 7Y | 12 | 12 | 12 |\n| ServiceNow 7Y | 10 | 13 | 13 |\n| Palo Alto 7Y | 15 | 12 | 12 |\n| Fortinet 7Y | 13 | 10 | 10 |\n| **Median** | **12.5** | **12** | **12** |\n\nThe **12-15bps NIC** for this issuer is appropriate given the issuer premium and likely deal size. A well-executed marketing process could compress NIC to the **10-12bps range**.\n\n{{cit:cit-dcm-yld-2}}\n\n## Recommended Pricing Strategy\n\n| Phase | Spread Guidance | Purpose |\n|-------|----------------|--------|\n| Initial Price Thoughts (IPTs) | T+140 area | Set wide to attract early orders |\n| First Revision | T+130 (+/- 5) | Tighten as book builds |\n| Final Pricing | T+120-125 | Land zone based on order quality |\n\n**Coupon**: 5.125% (standard eighth-point increment)\n**Reoffer Price**: ~99.50-99.75 (slight OID to hit target yield)\n**Reoffer Yield**: 5.15-5.20%\n\n{{cit:cit-dcm-yld-1}}",
+  "citations": [
+    {
+      "id": "cit-dcm-yld-1",
+      "documentId": "dcm-doc-market-spreads",
+      "documentName": "Current Market Spreads by Rating & Sector",
+      "shortName": "Market Spreads",
+      "page": 8,
+      "section": "BBB+ Technology Sector — Primary Market Levels",
+      "exactQuote": "Current BBB+ technology sector new issue spreads range from T+105 to T+130 for 7-year tenors, with the median at T+115bps. The interpolated 7-year Treasury yield stands at 3.85% as of the most recent session, implying all-in yields of 4.90-5.15%.",
+      "label": "[Market Spreads, p.8]"
+    },
+    {
+      "id": "cit-dcm-yld-2",
+      "documentId": "dcm-doc-comparable-terms",
+      "documentName": "Comparable Recent Offering Term Sheets",
+      "shortName": "Comp Terms",
+      "page": 3,
+      "section": "Comparable Transaction Summary",
+      "exactQuote": "Salesforce Inc. 7-year offering (Jan 2026): $1.0B at T+110, 4.850% coupon, priced at 99.875 to yield 4.88%. Book was 3.8x oversubscribed with 180 unique accounts. NIC estimated at 12bps over interpolated secondary curve.",
+      "label": "[Comp Terms, p.3]"
+    },
+    {
+      "id": "cit-dcm-yld-3",
+      "documentId": "dcm-doc-market-spreads",
+      "documentName": "Current Market Spreads by Rating & Sector",
+      "shortName": "Market Spreads",
+      "page": 15,
+      "section": "Secondary Trading Levels — BBB+ Technology",
+      "exactQuote": "BBB+ technology secondary spreads have tightened 8-12bps over the past 30 days, with 7-year paper now trading at a median of T+97bps. Post-issuance tightening for recent deals has averaged 12bps within 30 days of pricing.",
+      "label": "[Market Spreads, p.15]"
+    },
+    {
+      "id": "cit-dcm-yld-4",
+      "documentId": "dcm-doc-rating-criteria",
+      "documentName": "Credit Rating Agency Criteria & Methodology",
+      "shortName": "Rating Criteria",
+      "page": 35,
+      "section": "Technology Sector Financial Risk Assessment",
+      "exactQuote": "For BBB+ rated technology companies, S&P expects Net Debt/EBITDA in the 2.0-3.0x range on a sustained basis. Companies at the higher end of this range may trade at wider spreads relative to peers but remain firmly within the rating category provided free cash flow coverage is adequate.",
+      "label": "[Rating Criteria, p.35]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "Market-Clearing Yield Build-Up",
+      "steps": "- 7-Year Treasury: 3.85%\n- BBB+ Tech Sector Spread (median): +115bps\n- Issuer-Specific Premium: +5-10bps\n- New Issue Concession: +10-15bps\n- Total Spread: +130-140bps (IPTs)\n- Tightening Through Execution: -10-15bps\n- Landing Spread: +120-125bps",
+      "result": "**Market-clearing yield: 5.05-5.10%, coupon likely set at 5.125%**"
+    },
+    {
+      "title": "Annual Coupon Cost Comparison",
+      "steps": "- At T+120 (low end): $750M × 5.05% = $37.9M annual interest\n- At T+135 (high end): $750M × 5.20% = $39.0M annual interest\n- Existing weighted avg cost of debt: 4.35%\n- Blended cost impact: ($37.9M + $113.1M existing) / $3,350M total",
+      "result": "**Pro forma weighted average cost of debt increases from 4.35% to 4.51% (+16bps blended impact)**"
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "cit-dcm-yld-2",
+      "text": "Salesforce 7-year offering: $1.0B at T+110, 4.850% coupon, book 3.8x oversubscribed with 180 unique accounts.",
+      "context": "Primary comparable transaction demonstrating achievable pricing for a well-received BBB+ tech 7-year deal."
+    },
+    {
+      "citationId": "cit-dcm-yld-3",
+      "text": "BBB+ technology secondary spreads have tightened 8-12bps over the past 30 days, with 7-year paper at a median of T+97bps.",
+      "context": "Current secondary market conditions establishing the base spread from which new issue pricing is derived."
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "Yield estimate is anchored by multiple recent comparable transactions with consistent pricing outcomes. The BBB+ tech sector has been active with 6+ relevant data points in the past 6 months, providing a reliable pricing benchmark.",
+  "assumptions": [
+    "Treasury yields remain near current levels through the issuance window",
+    "Credit market conditions remain constructive with no material spread widening events",
+    "Issuer credit fundamentals remain stable with no rating actions prior to pricing",
+    "Deal is sized at $500M-$1B, consistent with comparable deal sizes",
+    "Standard 2-day marketing process with a global investor roadshow"
+  ],
+  "relatedQuestions": [
+    "What is the appropriate maturity given the issuer's debt profile?",
+    "What size can the market absorb without significant concessions?",
+    "Should we consider a fixed-to-floating rate structure to optimize the coupon?"
+  ]
+}

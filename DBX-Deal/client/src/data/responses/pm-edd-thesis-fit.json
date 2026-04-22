@@ -1,0 +1,96 @@
+{
+  "id": "pm-edd-thesis-fit",
+  "matchKeywords": ["thesis fit", "investment thesis", "sector focus", "fund strategy", "fit our fund", "mandate"],
+  "matchThreshold": 0.3,
+  "summary": "Salesforce Inc. presents a **strong thesis fit** for a growth equity mandate. The company is a founder-led B2B SaaS platform generating **$95M ARR growing 27% YoY**, with a **$850M+ TAM** expanding at ~15% annually. The business exhibits capital-efficient growth characteristics — **Rule of 40 score of ~42** (27% growth + ~15% FCF margin) — and has reached a scale where institutional capital can unlock meaningful go-to-market and product expansion. Key thesis alignment: recurring revenue model (95%+ gross retention), large underpenetrated market, and a management team ready for board-level governance but needing operational scaling support.",
+  "detailedAnalysis": "## Investment Thesis Alignment Assessment\n\n### Fund Mandate Checklist\n\n| Criteria | Fund Requirement | Salesforce Inc. | Fit |\n|----------|-----------------|-----------------|-----|\n| Sector | B2B Software / SaaS | Enterprise workflow automation SaaS | Strong |\n| Revenue Model | Recurring (>85% ARR) | 96% recurring (subscription) | Strong |\n| ARR Range | $50M - $200M | $95M | Strong |\n| Growth Rate | >20% YoY | 27% YoY | Strong |\n| Capital Efficiency | Rule of 40 >35 | ~42 | Strong |\n| Market Size (TAM) | >$500M | ~$850M, growing to $1.2B by 2028 | Strong |\n| Founder-Led | Preferred | Yes — CEO/founder with 62% ownership | Strong |\n| Geographic Focus | North America primary | 88% North America, 12% EMEA | Strong |\n| Prior Institutional Capital | Seed/Series A OK | $8M Series A (2018), no follow-on | Fits profile |\n\n{{cit:cit-pm-edd-tf-1}}\n\n## Sector Attractiveness\n\nThe enterprise workflow automation space sits at the intersection of several durable secular trends:\n\n1. **Digital transformation spend** continues to grow at 12-15% annually across mid-market enterprises, with workflow automation identified as a top-3 IT priority by 68% of CIOs surveyed in industry reports {{cit:cit-pm-edd-tf-5}}\n2. **Labor cost inflation** is driving demand for automation — the company's core value proposition of replacing 3-5 FTEs per deployment creates a compelling ROI narrative\n3. **Platform consolidation** — buyers are shifting from point solutions to integrated platforms, benefiting scaled players like Salesforce Inc.\n4. **Low penetration** — management estimates only ~15% of the addressable market has adopted modern workflow automation, suggesting a long runway for greenfield customer acquisition\n\nThe sector has seen robust M&A and growth equity activity, with 14 transactions above $100M in the last 18 months at a median of 12x ARR {{cit:cit-pm-edd-tf-3}}.\n\n## Strategic Fit Analysis\n\n### Why This Opportunity Fits Now\n\nSalesforce Inc. is at an inflection point common in our portfolio — the company has achieved **product-market fit and meaningful scale** ($95M ARR) through capital-efficient organic growth, but is now constrained by:\n\n- **Go-to-market scaling**: Sales team of 42 reps with no VP Sales or structured sales enablement; founder still closes 20% of enterprise deals\n- **International expansion**: EMEA revenue of ~$11.4M is growing 40%+ YoY but lacks dedicated in-region leadership or infrastructure\n- **Product roadmap**: AI/ML capabilities on roadmap but require $8-12M investment that the company has been self-funding slowly\n- **M&A capability**: Three bolt-on targets identified by management but no corporate development function or acquisition experience\n\nThis is precisely the profile where growth equity capital + operational support drives outsized returns {{cit:cit-pm-edd-tf-2}}.\n\n### Portfolio Synergies\n\nSalesforce Inc. would be complementary to two existing portfolio companies:\n- **Potential data integration partnership** with portfolio's data analytics platform\n- **Shared go-to-market learnings** from portfolio's enterprise SaaS playbook (successfully scaled a similar company from $80M to $220M ARR over 4 years)\n\n## Market Tailwinds & Timing\n\n| Tailwind | Impact | Confidence |\n|----------|--------|------------|\n| Enterprise automation spending growth (15% CAGR) | Expands TAM organically | High |\n| Mid-market digital transformation wave | Greenfield customer acquisition | High |\n| AI/ML integration into workflows | Product differentiation opportunity | Medium |\n| Regulatory compliance complexity | Drives demand for standardized workflows | Medium |\n| Competitor consolidation (3 acquisitions in 18 months) | Reduces competition, validates space | High |\n\n{{cit:cit-pm-edd-tf-4}}\n\n## Risks to Thesis\n\n1. **Horizontal platform risk**: Broader platforms (ServiceNow, Monday.com) could move down-market into the company's sweet spot\n2. **Founder transition**: CEO has never worked with a board or institutional investors — cultural adjustment required\n3. **Valuation expectations**: Seller expectations may reflect 2021 SaaS multiples rather than current market\n4. **Growth sustainability**: 27% growth may partially reflect easy comps from a slower FY2023 — need to validate pipeline quality\n\n## Preliminary Recommendation\n\n**Proceed to first meeting.** The opportunity checks every box on our investment mandate and the company is at the ideal stage for our value-add model. Priority diligence items: (1) validate growth sustainability through pipeline analysis, (2) assess founder's willingness to accept governance changes, and (3) confirm competitive positioning versus ServiceNow's SMB push.",
+  "citations": [
+    {
+      "id": "cit-pm-edd-tf-1",
+      "documentId": "pm-doc-executive-summary",
+      "documentName": "Executive Summary / Teaser",
+      "shortName": "Teaser",
+      "page": 2,
+      "section": "Company Overview",
+      "exactQuote": "Salesforce Inc. is a founder-led B2B SaaS platform generating $95M in ARR with 27% year-over-year growth. The company has achieved this scale with minimal outside capital — a single $8M Series A in 2018 — demonstrating exceptional capital efficiency and product-market fit.",
+      "label": "[Teaser, p.2]"
+    },
+    {
+      "id": "cit-pm-edd-tf-2",
+      "documentId": "pm-doc-cim",
+      "documentName": "Confidential Information Memorandum",
+      "shortName": "CIM",
+      "page": 14,
+      "section": "Growth Strategy & Capital Requirements",
+      "exactQuote": "Management has identified four strategic growth vectors requiring institutional capital and operational expertise: (1) enterprise sales team expansion, (2) international go-to-market in EMEA, (3) AI/ML product roadmap acceleration, and (4) tuck-in M&A to expand platform capabilities.",
+      "label": "[CIM, p.14]"
+    },
+    {
+      "id": "cit-pm-edd-tf-3",
+      "documentId": "pm-doc-industry-overview",
+      "documentName": "Industry Overview & Market Research",
+      "shortName": "Industry Report",
+      "page": 8,
+      "section": "Transaction Activity",
+      "exactQuote": "The enterprise workflow automation sector saw 14 transactions exceeding $100M in enterprise value over the trailing 18-month period, at a median valuation of 12.1x ARR, reflecting sustained investor appetite for scaled recurring revenue platforms in this category.",
+      "label": "[Industry Report, p.8]"
+    },
+    {
+      "id": "cit-pm-edd-tf-4",
+      "documentId": "pm-doc-industry-overview",
+      "documentName": "Industry Overview & Market Research",
+      "shortName": "Industry Report",
+      "page": 3,
+      "section": "Market Dynamics",
+      "exactQuote": "The global enterprise workflow automation market is projected to grow from $8.4B in 2024 to $14.2B by 2029, representing a 11.1% CAGR. Mid-market adoption remains at approximately 15% penetration, suggesting significant greenfield opportunity for vendors positioned in the $50K-$250K ACV range.",
+      "label": "[Industry Report, p.3]"
+    },
+    {
+      "id": "cit-pm-edd-tf-5",
+      "documentId": "pm-doc-industry-overview",
+      "documentName": "Industry Overview & Market Research",
+      "shortName": "Industry Report",
+      "page": 5,
+      "section": "Buyer Priorities",
+      "exactQuote": "In a survey of 420 mid-market CIOs, 68% identified workflow automation as a top-3 IT investment priority for the next 24 months, up from 51% in the prior year survey, driven by labor cost pressures and compliance requirements.",
+      "label": "[Industry Report, p.5]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "Rule of 40 Score",
+      "steps": "- ARR growth rate: 27%\n- Estimated FCF margin: ~15% (based on $14.3M FCF on $95M ARR)\n- Rule of 40 = Growth Rate + FCF Margin = 27% + 15%",
+      "result": "**Rule of 40 score: ~42 — above the 40 threshold, indicating healthy growth-profitability balance**"
+    },
+    {
+      "title": "Capital Efficiency Ratio",
+      "steps": "- Total capital raised: $8M (Series A in 2018)\n- Current ARR: $95M\n- ARR generated per $1 invested: $95M / $8M",
+      "result": "**$11.88 ARR per $1 invested — exceptional capital efficiency vs. median of $2-4 for venture-backed SaaS**"
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "cit-pm-edd-tf-1",
+      "text": "Founder-led B2B SaaS platform generating $95M in ARR with 27% year-over-year growth, achieved with minimal outside capital.",
+      "context": "Executive summary establishing the core investment profile — capital-efficient, founder-led SaaS at growth equity scale."
+    },
+    {
+      "citationId": "cit-pm-edd-tf-3",
+      "text": "14 transactions exceeding $100M in enterprise value over the trailing 18-month period, at a median valuation of 12.1x ARR.",
+      "context": "Industry transaction data validating active deal flow and pricing in the sector."
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "Assessment based on executive summary, CIM growth strategy section, and third-party industry research. Fund mandate criteria are well-defined and company metrics are clearly disclosed. Thesis fit evaluation is straightforward at this stage.",
+  "assumptions": [
+    "Fund mandate targets B2B SaaS companies with $50-200M ARR and 20%+ growth",
+    "ARR and growth figures as stated in the teaser are accurate and will be verified in diligence",
+    "TAM estimates from industry reports use consistent methodology and addressable market definitions",
+    "Rule of 40 calculation uses management-reported FCF which may differ from adjusted figures"
+  ],
+  "relatedQuestions": [
+    "Is the company size within our check range?",
+    "Does the valuation make sense preliminarily?",
+    "Are there obvious red flags or deal-breakers?"
+  ]
+}

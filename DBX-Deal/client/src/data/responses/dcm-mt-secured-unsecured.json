@@ -1,0 +1,96 @@
+{
+  "id": "dcm-mt-secured-unsecured",
+  "matchKeywords": ["secured", "unsecured", "collateral", "security", "structure decision", "lien"],
+  "matchThreshold": 0.3,
+  "summary": "For this **BBB+ rated tech issuer**, an **unsecured structure is strongly recommended**. The pricing advantage of secured issuance is modest — only **10-20bps** for investment-grade credits — and is far outweighed by the structural complications. Securing the new notes would trigger **negative pledge restrictions** under the existing $1.8B term loan, potentially require lien-sharing arrangements, and could signal credit deterioration to the market. The issuer's **strong free cash flow ($850M LTM) and asset-light model** also make collateral pledging impractical. All recent comparable BBB+ tech issuances have been **unsecured senior notes**.",
+  "detailedAnalysis": "## Secured vs. Unsecured Trade-Off Matrix\n\n| Factor | Secured | Unsecured | Recommendation |\n|--------|---------|-----------|---------------|\n| Spread Advantage | 10-20bps tighter | Baseline | Modest benefit |\n| Existing Covenant Impact | Triggers negative pledge | No impact | Unsecured |\n| Rating Agency View | Neutral to negative | Expected for IG | Unsecured |\n| Investor Base | Narrower (some IG funds restricted) | Broadest possible | Unsecured |\n| Market Signal | May signal credit stress | Standard for BBB+ | Unsecured |\n| Structural Complexity | High (collateral agent, intercreditor) | Low | Unsecured |\n| Future Flexibility | Encumbers assets | Preserves optionality | Unsecured |\n\n{{cit:cit-dcm-sec-1}}\n\n## Existing Debt Covenant Considerations\n\n### Negative Pledge Analysis\n\nThe existing Term Loan A Credit Agreement contains a **negative pledge covenant** that restricts the Company from granting liens on its assets, subject to certain exceptions:\n\n- **Permitted Liens basket**: Up to the greater of $150M and 15% of Consolidated Total Assets\n- **Equally and ratably securing**: Any secured debt must equally and ratabily secure the existing Term Loan\n- **Consequence**: Securing a $750M new issuance would **exceed the Permitted Liens basket** and require either (a) equally and ratably securing the Term Loan or (b) obtaining a consent/waiver from the Term Loan lenders\n\n{{cit:cit-dcm-sec-2}}\n\nSecuring the new offering would effectively require **converting the entire capital structure to secured**, which:\n1. Requires Term Loan lender consent (costly and time-consuming)\n2. Necessitates an intercreditor agreement between the notes and Term Loan\n3. Adds $2-3M in legal and administrative costs\n4. Creates ongoing collateral monitoring obligations\n\n## Pricing Benefit Analysis: Secured vs. Unsecured\n\n| Rating Category | Avg Secured Spread (bps) | Avg Unsecured Spread (bps) | Differential (bps) |\n|----------------|------------------------|--------------------------|-------------------|\n| A / A2 | T+72 | T+80 | 8 |\n| BBB+ / Baa1 | T+100 | T+115 | 15 |\n| BBB / Baa2 | T+118 | T+140 | 22 |\n| BBB- / Baa3 | T+145 | T+175 | 30 |\n| BB+ / Ba1 | T+210 | T+280 | 70 |\n\n{{cit:cit-dcm-sec-3}}\n\nFor a **BBB+ issuer**, the secured/unsecured differential is approximately **15bps**. On a $750M issuance, this translates to:\n- Annual interest savings: $750M × 0.15% = **$1.125M per year**\n- Over 7-year term: **$7.9M total savings** (undiscounted)\n- This must be weighed against **$2-3M incremental structuring costs** and the intangible costs of market signaling and reduced flexibility\n\n## Rating Agency Implications\n\n### S&P Global Ratings\nS&P does not typically provide notching benefit for secured investment-grade obligations. The issuer rating and issue rating would be **identical** whether secured or unsecured, as the recovery analysis framework primarily applies to speculative-grade issuers {{cit:cit-dcm-sec-4}}.\n\n### Moody's Investors Service\nMoody's methodology for investment-grade technology companies assigns the same instrument rating to both secured and unsecured obligations when the issuer is rated Baa1 or above, absent unusual structural subordination.\n\n## Investor Base Considerations\n\nAn **unsecured structure** accesses the broadest possible investor base:\n\n| Investor Type | Secured Eligible | Unsecured Eligible | Notes |\n|-------------|-----------------|-------------------|-------|\n| Life Insurance | Yes | Yes | Core buyer |\n| P&C Insurance | Some restrictions | Yes | Regulatory preference for unsecured IG |\n| Pension Funds | Yes | Yes | Core buyer |\n| IG Mutual Funds | Yes | Yes | Index inclusion easier for unsecured |\n| Bank Portfolios | Yes | Yes | No differentiation |\n| SWFs / Foreign CBs | Some restrictions | Yes | Prefer simplicity of unsecured |\n\nSecured structures can **exclude 10-15% of the potential investor base** due to mandate restrictions and operational preferences.\n\n{{cit:cit-dcm-sec-5}}\n\n## Recommendation: Senior Unsecured Notes\n\nThe issuer should proceed with a **senior unsecured structure** for the following reasons:\n\n1. **Covenant compatibility**: Avoids triggering negative pledge provisions and the need for Term Loan lender consent\n2. **Market convention**: 100% of comparable BBB+ tech issuances in the past 12 months have been unsecured\n3. **Investor access**: Maximizes the addressable investor base\n4. **Flexibility**: Preserves the option to use secured structures if credit profile deteriorates in the future\n5. **Cost-benefit**: The ~15bps spread saving does not justify the structural complexity and signaling risk",
+  "citations": [
+    {
+      "id": "cit-dcm-sec-1",
+      "documentId": "dcm-doc-comparable-terms",
+      "documentName": "Comparable Recent Offering Term Sheets",
+      "shortName": "Comp Terms",
+      "page": 2,
+      "section": "Structure Summary",
+      "exactQuote": "All six comparable BBB+ technology issuances in the review period (Oct 2025 - Feb 2026) were structured as senior unsecured notes. No investment-grade technology issuer rated BBB or above has issued secured bonds in the U.S. market in the trailing twelve months.",
+      "label": "[Comp Terms, p.2]"
+    },
+    {
+      "id": "cit-dcm-sec-2",
+      "documentId": "dcm-doc-existing-agreements",
+      "documentName": "Existing Credit Agreements & Bond Indentures",
+      "shortName": "Credit Agreements",
+      "page": 45,
+      "section": "Section 7.01 — Negative Pledge",
+      "exactQuote": "The Company shall not, and shall not permit any Subsidiary to, create, incur, or suffer to exist any Lien upon any of its properties or assets, except Permitted Liens. Permitted Liens include Liens securing Indebtedness not exceeding, in the aggregate, the greater of $150,000,000 and 15% of Consolidated Total Assets.",
+      "label": "[Credit Agreements, p.45]"
+    },
+    {
+      "id": "cit-dcm-sec-3",
+      "documentId": "dcm-doc-market-spreads",
+      "documentName": "Current Market Spreads by Rating & Sector",
+      "shortName": "Market Spreads",
+      "page": 22,
+      "section": "Secured vs. Unsecured Spread Differentials",
+      "exactQuote": "Investment-grade secured/unsecured spread differentials range from 8bps at the single-A level to 30bps at BBB-. The differential widens materially below investment grade, reaching 70bps at BB+ and 120bps at B+, where recovery analysis drives meaningful notching.",
+      "label": "[Market Spreads, p.22]"
+    },
+    {
+      "id": "cit-dcm-sec-4",
+      "documentId": "dcm-doc-rating-criteria",
+      "documentName": "Credit Rating Agency Criteria & Methodology",
+      "shortName": "Rating Criteria",
+      "page": 42,
+      "section": "Issue-Level Rating Methodology",
+      "exactQuote": "For investment-grade issuers (BBB- and above), S&P typically rates senior unsecured obligations at the issuer credit rating level. Notching for security interest is generally not applied unless structural subordination or unusual collateral arrangements materially alter recovery prospects.",
+      "label": "[Rating Criteria, p.42]"
+    },
+    {
+      "id": "cit-dcm-sec-5",
+      "documentId": "dcm-doc-comparable-terms",
+      "documentName": "Comparable Recent Offering Term Sheets",
+      "shortName": "Comp Terms",
+      "page": 18,
+      "section": "Investor Distribution Analysis",
+      "exactQuote": "Investor allocation for recent BBB+ technology unsecured offerings shows broad-based demand: insurance companies (35-40%), asset managers (25-30%), pension/retirement funds (15-20%), banks (5-10%), and other institutional (5-10%). Secured structures in the IG space have historically attracted 10-15% fewer unique accounts.",
+      "label": "[Comp Terms, p.18]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "Secured vs. Unsecured Cost-Benefit Analysis",
+      "steps": "Annual interest saving (secured): $750M × 15bps = $1.125M/yr\nTotal savings over 7Y life (undiscounted): $1.125M × 7 = $7.875M\nPV of savings (discounted at 5%): ~$6.5M\nLess: Incremental structuring costs: ($2.5M)\nLess: Annual collateral monitoring: ($0.2M × 7 = $1.4M)\nNet economic benefit: $6.5M - $2.5M - $1.4M",
+      "result": "**Net PV benefit of secured: ~$2.6M — immaterial on a $750M transaction and far outweighed by qualitative costs**"
+    },
+    {
+      "title": "Permitted Liens Capacity Check",
+      "steps": "Permitted Liens basket: Greater of $150M or 15% of Consolidated Total Assets\nConsolidated Total Assets (LTM): ~$8.2B\n15% of CTA: $8.2B × 15% = $1.23B\nBasket available: $1.23B\nProposed secured amount: $750M\nRemaining capacity: $1.23B - $750M = $480M",
+      "result": "**While the Permitted Liens basket ($1.23B) technically accommodates $750M, it would consume 61% of the basket and require equally and ratably securing the Term Loan**"
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "cit-dcm-sec-2",
+      "text": "The Company shall not create, incur, or suffer to exist any Lien upon any of its properties or assets, except Permitted Liens not exceeding the greater of $150M and 15% of Consolidated Total Assets.",
+      "context": "Key covenant language from the existing Term Loan that constrains the issuer's ability to issue secured debt without lender consent or equal-and-ratable provisions."
+    },
+    {
+      "citationId": "cit-dcm-sec-4",
+      "text": "For investment-grade issuers, S&P typically rates senior unsecured obligations at the issuer credit rating level. Notching for security interest is generally not applied.",
+      "context": "Confirms that securing the debt would not result in a higher instrument rating, eliminating one of the primary benefits of a secured structure."
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "The recommendation for unsecured issuance is strongly supported by market convention (100% of comparable BBB+ tech deals are unsecured), existing covenant restrictions, and clear cost-benefit analysis showing immaterial economic benefit from a secured structure.",
+  "assumptions": [
+    "The existing Term Loan negative pledge covenant remains in effect without amendment",
+    "No unusual structural features (e.g., significant subsidiary-level debt) that would create subordination concerns",
+    "The issuer does not anticipate a near-term rating downgrade that would make secured issuance more advantageous",
+    "Consolidated Total Assets remain at approximately $8.2B for purposes of the Permitted Liens calculation"
+  ],
+  "relatedQuestions": [
+    "What covenants do investors expect for this credit profile?",
+    "How does this offering fit within the issuer's broader capital structure?",
+    "Would a secured structure become more attractive if the issuer's rating were downgraded to BBB?"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "ss-ep-variance-drivers",
+  "matchKeywords": ["variance", "driving", "revenue margins", "one-time", "what drove"],
+  "matchThreshold": 0.3,
+  "summary": "The Q3 beat was primarily revenue-driven — **Enterprise Solutions delivered $625M vs. $590M expected**, accounting for the bulk of upside. Gross margin of **43.1%** added incremental EPS benefit. However, **$42M in pull-forward revenue** from contract modifications and **$85M in SBC** warrant close scrutiny.",
+  "detailedAnalysis": "## Variance Decomposition Overview\n\nThe Q3 earnings beat can be decomposed into three primary buckets: organic revenue upside, margin expansion, and below-the-line items. Critically, not all of the beat is created equal — the $42M pull-forward from contract modifications introduces a quality-of-earnings question that needs to be addressed in our note {{cit:ss-ep-vd-1}}.\n\n## Revenue Variance by Segment\n\n| Segment | Expected | Actual | Variance | Driver |\n|---------|----------|--------|----------|--------|\n| Enterprise Solutions | $590M | $625M | **+$35M** | AI platform deals, pull-forward |\n| Consumer Products | $310M | $295M | **-$15M** | SMB weakness |\n| Professional Services | $240M | $230M | **-$10M** | Project deferrals |\n| **Total Revenue** | **$1.14B** | **$1.15B** | **+$10M** | Net positive |\n\nEnterprise Solutions was the clear standout, delivering $35M of upside. However, management disclosed that approximately **$42M of Enterprise revenue** was attributable to contract modifications where multi-year deals were restructured with accelerated payment and delivery terms {{cit:ss-ep-vd-2}}. This means the underlying organic beat in Enterprise was actually negative ($625M - $42M = $583M vs. $590M expected) unless you believe these contract mods represent genuine demand acceleration.\n\n## Margin Variance Analysis\n\n| Margin Metric | Our Model | Actual | Variance |\n|---------------|-----------|--------|----------|\n| Gross Margin | 42.0% | 43.1% | **+110bps** |\n| Operating Margin | 16.5% | 17.8% | **+130bps** |\n| EBITDA Margin | 18.0% | 19.0% | **+100bps** |\n| Net Margin | 7.5% | 8.2% | **+70bps** |\n\nGross margin expansion of 110bps was driven by favorable revenue mix — Enterprise Solutions carries approximately 52% gross margins vs. 35% for Consumer Products and 28% for Professional Services {{cit:ss-ep-vd-3}}. The mix shift toward Enterprise mechanically lifted blended margins. Operating margin benefited from the gross margin flow-through plus modest OpEx discipline.\n\n## One-Time and Non-Recurring Items\n\nSeveral items deserve flagging:\n\n- **Contract modification pull-forward ($42M)**: Revenue recognized from restructured enterprise deals. Need to assess whether this is truly incremental or borrowed from future quarters\n- **Stock-based compensation ($85M)**: SBC represented 7.4% of revenue, up from 6.8% in Q2. The gap between GAAP EPS ($0.82) and Non-GAAP EPS ($0.92) is $0.10, with SBC being the largest reconciling item {{cit:ss-ep-vd-4}}\n- **Restructuring charges ($12M)**: Related to the ongoing workforce optimization program announced in Q1\n- **Tax rate benefit**: Effective tax rate came in at 19.2% vs. our modeled 21.0%, contributing approximately $0.02 to EPS\n\n## Quality of Earnings Assessment\n\nOn a scale of quality, we would rank this beat as **7 out of 10**:\n\n- **High quality**: Gross margin expansion from mix (sustainable), operating leverage\n- **Medium quality**: Enterprise Solutions growth (strong but pull-forward clouds the picture)\n- **Lower quality**: Tax rate benefit (non-recurring), contract modification revenue (timing)\n\n## Non-GAAP Reconciliation Watch Items\n\nThe Non-GAAP adjustments totaled $0.10 per share this quarter {{cit:ss-ep-vd-5}}:\n\n| Adjustment | Amount | Per Share Impact |\n|------------|--------|------------------|\n| Stock-based compensation | $85M | $0.07 |\n| Restructuring charges | $12M | $0.01 |\n| Amortization of intangibles | $18M | $0.02 |\n| **Total Non-GAAP Adjustments** | **$115M** | **$0.10** |\n\nSBC at $85M is elevated and trending higher. If this continues to grow faster than revenue, it becomes a meaningful overhang on the equity story. We flag this as a watch item for the model update.",
+  "citations": [
+    {
+      "id": "ss-ep-vd-1",
+      "documentId": "ss-doc-8k-release",
+      "documentName": "8-K Press Release",
+      "shortName": "8-K Release",
+      "page": 2,
+      "section": "Revenue Discussion",
+      "exactQuote": "Revenue growth was broad-based across our Enterprise Solutions portfolio, with particular strength in AI-enabled platform deals and contract expansions among existing customers.",
+      "label": "[8-K Release, p.2]"
+    },
+    {
+      "id": "ss-ep-vd-2",
+      "documentId": "ss-doc-earnings-deck",
+      "documentName": "Earnings Deck",
+      "shortName": "Earnings Deck",
+      "page": 10,
+      "section": "Enterprise Solutions Revenue Bridge",
+      "exactQuote": "Contract modifications contributed approximately $42 million to Enterprise Solutions revenue in Q3, as several large customers restructured multi-year agreements to accelerate deployment of AI capabilities.",
+      "label": "[Earnings Deck, p.10]"
+    },
+    {
+      "id": "ss-ep-vd-3",
+      "documentId": "ss-doc-earnings-deck",
+      "documentName": "Earnings Deck",
+      "shortName": "Earnings Deck",
+      "page": 12,
+      "section": "Margin Analysis",
+      "exactQuote": "Gross margin of 43.1% expanded 210 basis points year-over-year, primarily driven by favorable revenue mix shift toward Enterprise Solutions, which carries segment-level gross margins of approximately 52%.",
+      "label": "[Earnings Deck, p.12]"
+    },
+    {
+      "id": "ss-ep-vd-4",
+      "documentId": "ss-doc-non-gaap-reconciliation",
+      "documentName": "Non-GAAP Reconciliation",
+      "shortName": "Non-GAAP Recon",
+      "page": 1,
+      "section": "GAAP to Non-GAAP Reconciliation",
+      "exactQuote": "Stock-based compensation expense of $85 million in Q3 FY26, compared to $72 million in Q2 FY26 and $65 million in Q3 FY25, reflecting increased equity grants associated with the AI talent acquisition program.",
+      "label": "[Non-GAAP Recon, p.1]"
+    },
+    {
+      "id": "ss-ep-vd-5",
+      "documentId": "ss-doc-non-gaap-reconciliation",
+      "documentName": "Non-GAAP Reconciliation",
+      "shortName": "Non-GAAP Recon",
+      "page": 2,
+      "section": "Per Share Impact",
+      "exactQuote": "Total Non-GAAP adjustments of $115 million, or $0.10 per diluted share, comprising stock-based compensation ($85M), restructuring ($12M), and amortization of acquired intangibles ($18M).",
+      "label": "[Non-GAAP Recon, p.2]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "Enterprise Solutions Organic vs. Pull-Forward Revenue",
+      "steps": "- Reported Enterprise Solutions Revenue: $625M\n- Contract modification pull-forward: $42M\n- Organic Enterprise Revenue: $625M - $42M = $583M\n- Our estimate for Enterprise Solutions: $590M\n- Organic variance vs. estimate: $583M - $590M = -$7M\n- Pull-forward adjusted, Enterprise actually missed by $7M",
+      "result": "**Excluding the $42M pull-forward, Enterprise Solutions was $7M below our estimate — the organic business did not actually beat**"
+    },
+    {
+      "title": "SBC as Percentage of Revenue Trend",
+      "steps": "- Q3 FY26 SBC: $85M / $1,150M revenue = 7.4%\n- Q2 FY26 SBC: $72M / $1,080M revenue = 6.7%\n- Q3 FY25 SBC: $65M / $1,008M revenue = 6.4%\n- Sequential increase: +70bps\n- Year-over-year increase: +100bps",
+      "result": "**SBC intensity rising at 7.4% of revenue, up 100bps YoY — warrants monitoring as a potential headwind to GAAP earnings quality**"
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "ss-ep-vd-2",
+      "text": "Contract modifications contributed approximately $42 million to Enterprise Solutions revenue in Q3, as several large customers restructured multi-year agreements to accelerate deployment of AI capabilities. These modifications typically involved expanded scope and compressed delivery timelines, resulting in earlier revenue recognition under ASC 606.",
+      "context": "This is the critical disclosure for assessing beat quality. The $42M pull-forward means a significant portion of the Enterprise Solutions beat was timing-related, not incremental demand."
+    },
+    {
+      "citationId": "ss-ep-vd-4",
+      "text": "Stock-based compensation expense of $85 million in Q3 FY26, compared to $72 million in Q2 FY26 and $65 million in Q3 FY25, reflecting increased equity grants associated with the AI talent acquisition program. The company expects SBC to remain elevated in Q4 as retention grants vest.",
+      "context": "Rising SBC is widening the gap between GAAP and Non-GAAP earnings, which is a quality-of-earnings concern we should flag for clients."
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "Variance decomposition is based on reported segment data and disclosed Non-GAAP reconciliation items. The pull-forward disclosure was explicitly provided in the earnings deck.",
+  "assumptions": [
+    "Contract modification revenue of $42M is treated as pull-forward rather than purely incremental demand, based on the ASC 606 language in the disclosure",
+    "Segment-level gross margins used for mix analysis are based on disclosed figures and may not reflect allocated corporate costs",
+    "Tax rate variance assumed to be non-recurring absent specific guidance from management on go-forward effective rate"
+  ],
+  "relatedQuestions": [
+    "Is guidance raised, lowered, or maintained?",
+    "What will my clients ask me about immediately?",
+    "How sustainable is the Enterprise Solutions growth trajectory?",
+    "Should the rising SBC concern us from a valuation perspective?"
+  ]
+}

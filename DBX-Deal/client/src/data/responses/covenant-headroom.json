@@ -1,0 +1,107 @@
+{
+  "id": "covenant-headroom",
+  "matchKeywords": ["total debt/ebitda", "debt/ebitda", "covenant headroom", "leverage ratio", "headroom exists", "total debt ebitda"],
+  "matchThreshold": 0.25,
+  "summary": "Meridian Healthcare's **Total Debt/EBITDA ratio is 2.85x** as of Q3 2024, against a **maximum covenant of 3.50x**, providing **0.65x of headroom** (~$182M of incremental debt capacity or ~$117M of EBITDA cushion before breach). The company has been de-leveraging from 3.20x at year-end FY 2023, with management targeting 2.50x by FY 2025 year-end.",
+  "detailedAnalysis": "## Current Leverage Position\n\n| Metric | Amount | Source |\n|--------|--------|--------|\n| Total Funded Debt | $1,100M | Credit Agreement, Sec. 6.1 |\n| Revolving Draw | $125M of $750M | 10-Q, p.14 |\n| Total Debt Outstanding | $1,225M | Calculated |\n| LTM Adjusted EBITDA | $430M | 10-K MD&A |\n| **Total Debt / EBITDA** | **2.85x** | Calculated |\n\n{{cit:cit-cov-1}}\n\n## Covenant Analysis\n\n### Maximum Total Leverage Ratio: 3.50x\n\nPer Section 7.11(a) of the Senior Secured Credit Agreement, the Total Leverage Ratio shall not exceed the following levels {{cit:cit-cov-2}}:\n\n| Test Period | Maximum Ratio | Current Ratio | Headroom |\n|-------------|--------------|--------------|----------|\n| Through Q4 2024 | 3.50x | 2.85x | 0.65x |\n| Q1-Q2 2025 | 3.25x | — | 0.40x (projected) |\n| Q3 2025 onwards | 3.00x | — | 0.15x (projected) |\n\n**The covenant steps down over time**, which narrows available headroom. This is a critical consideration for any incremental debt capacity analysis.\n\n## Headroom Analysis\n\n### Incremental Debt Capacity\n\nAt the current 3.50x maximum:\n- Maximum allowable debt = $430M × 3.50x = **$1,505M**\n- Current debt = $1,225M\n- **Incremental debt capacity = $280M** before covenant breach\n\nHowever, at the Q1 2025 step-down to 3.25x:\n- Maximum allowable debt = $430M × 3.25x = **$1,398M**\n- **Incremental capacity drops to $173M** {{cit:cit-cov-3}}\n\n### EBITDA Cushion (Downside Sensitivity)\n\nHow much can EBITDA decline before breaching the 3.50x covenant:\n- Breach EBITDA = $1,225M / 3.50x = **$350M**\n- Current LTM EBITDA = $430M\n- **EBITDA can decline $80M (18.6%) before breach**\n\nAt the 3.25x step-down:\n- Breach EBITDA = $1,225M / 3.25x = **$377M**\n- **EBITDA cushion narrows to $53M (12.3%)** {{cit:cit-cov-4}}\n\n## Leverage Trend\n\n| Period | Total Debt ($M) | EBITDA ($M) | Leverage |\n|--------|----------------|------------|----------|\n| FY 2022 | 1,350 | 385 | 3.51x |\n| FY 2023 | 1,280 | 400 | 3.20x |\n| Q1 2024 | 1,250 | 410 | 3.05x |\n| Q2 2024 | 1,240 | 420 | 2.95x |\n| Q3 2024 (Current) | 1,225 | 430 | 2.85x |\n| FY 2025E (Mgmt Target) | 1,100 | 440 | 2.50x |\n\nThe de-leveraging trajectory is positive, driven by both debt repayment (~$55M in FY 2024) and EBITDA growth (+7.5% YoY) {{cit:cit-cov-5}}.\n\n## Key Risk: Covenant Step-Down\n\nThe step-down from 3.50x to 3.00x by Q3 2025 creates a tightening window. If EBITDA growth stalls or the company draws further on the revolver, the headroom compresses rapidly:\n\n| Scenario | FY 2025 EBITDA | Debt Level | Leverage | Headroom vs 3.00x |\n|----------|---------------|------------|----------|-------------------|\n| Base Case | $440M | $1,100M | 2.50x | 0.50x |\n| Downside (-10% EBITDA) | $396M | $1,100M | 2.78x | 0.22x |\n| Stress (-20% EBITDA) | $352M | $1,100M | 3.13x | **Breach risk** |\n\n{{cit:cit-cov-6}}",
+  "citations": [
+    {
+      "id": "cit-cov-1",
+      "documentId": "doc-10q",
+      "documentName": "10-Q Q3 2024",
+      "shortName": "10-Q",
+      "page": 14,
+      "section": "Debt and Financing",
+      "exactQuote": "As of Q3 2024, total funded debt was $1,100 million under term loans and $125 million drawn on the revolving credit facility, for total debt outstanding of $1,225 million.",
+      "label": "[10-Q, p.14]"
+    },
+    {
+      "id": "cit-cov-2",
+      "documentId": "doc-credit",
+      "documentName": "Senior Secured Credit Agreement",
+      "shortName": "Credit Agreement",
+      "page": 48,
+      "section": "Financial Covenants",
+      "exactQuote": "Total Leverage Ratio shall not exceed 3.50x through Q4 2024, stepping down to 3.25x for Q1-Q2 2025, and 3.00x from Q3 2025 onwards.",
+      "label": "[Credit Agreement, p.48]"
+    },
+    {
+      "id": "cit-cov-3",
+      "documentId": "doc-credit",
+      "documentName": "Senior Secured Credit Agreement",
+      "shortName": "Credit Agreement",
+      "page": 50,
+      "section": "Financial Covenants",
+      "exactQuote": "The Borrower shall maintain a Total Leverage Ratio, tested quarterly on a trailing four-quarter basis, not to exceed the applicable maximum ratio for such period.",
+      "label": "[Credit Agreement, p.50]"
+    },
+    {
+      "id": "cit-cov-4",
+      "documentId": "doc-10k",
+      "documentName": "10-K FY2024",
+      "shortName": "10-K",
+      "page": 52,
+      "section": "Financial Statements",
+      "exactQuote": "Adjusted EBITDA for the trailing twelve months ended Q3 2024 was $430 million, calculated in accordance with the definition in the Senior Secured Credit Agreement.",
+      "label": "[10-K, p.52]"
+    },
+    {
+      "id": "cit-cov-5",
+      "documentId": "doc-10k",
+      "documentName": "10-K FY2024",
+      "shortName": "10-K",
+      "page": 38,
+      "section": "MD&A - Liquidity",
+      "exactQuote": "During fiscal year 2024, the company repaid $55 million of term loan principal, reducing total funded debt from $1,155 million to $1,100 million.",
+      "label": "[10-K, p.38]"
+    },
+    {
+      "id": "cit-cov-6",
+      "documentId": "doc-credit",
+      "documentName": "Senior Secured Credit Agreement",
+      "shortName": "Credit Agreement",
+      "page": 52,
+      "section": "Financial Covenants",
+      "exactQuote": "In the event of a breach of the Total Leverage Ratio, the Administrative Agent may declare all outstanding obligations immediately due and payable.",
+      "label": "[Credit Agreement, p.52]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "Total Debt / EBITDA Ratio",
+      "steps": "- Total Debt: $1,100M (term loans) + $125M (revolver) = $1,225M\n- LTM Adjusted EBITDA: $430M\n- Ratio = $1,225M / $430M",
+      "result": "**2.85x Total Debt / EBITDA**"
+    },
+    {
+      "title": "Covenant Headroom (Current 3.50x Max)",
+      "steps": "- Maximum leverage: 3.50x\n- Current leverage: 2.85x\n- Headroom = 3.50x - 2.85x = 0.65x\n- Incremental debt capacity: 0.65x × $430M = $280M\n- EBITDA cushion: $430M - ($1,225M / 3.50x) = $430M - $350M = $80M",
+      "result": "**0.65x headroom = $280M incremental debt capacity or $80M EBITDA cushion**"
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "cit-cov-2",
+      "text": "Total Leverage Ratio shall not exceed 3.50x through Q4 2024, stepping down to 3.25x for Q1-Q2 2025, and 3.00x from Q3 2025 onwards.",
+      "context": "The step-down schedule from the credit agreement — critical for forward-looking headroom analysis."
+    },
+    {
+      "citationId": "cit-cov-1",
+      "text": "Total funded debt was $1,100 million under term loans and $125 million drawn on the revolving credit facility.",
+      "context": "Current debt position from the most recent quarterly filing."
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "Leverage ratio calculated from audited financial statements and credit agreement definitions. Covenant thresholds sourced directly from the executed credit agreement.",
+  "assumptions": [
+    "EBITDA is calculated per the credit agreement definition including permitted add-backs",
+    "Total debt includes drawn revolver but excludes letters of credit and undrawn commitments",
+    "Covenant step-down schedule assumes no amendments have been obtained",
+    "Stress scenarios assume constant debt levels with no mandatory amortization"
+  ],
+  "relatedQuestions": [
+    "What are the permitted add-backs to Adjusted EBITDA under the credit agreement?",
+    "Has the company ever sought a covenant amendment or waiver?",
+    "What is the interest coverage ratio trend?",
+    "How does the leverage compare to rated peers?"
+  ]
+}

@@ -1,0 +1,1139 @@
+openapi: 3.0.3
+info:
+  title: RFQ Intelligence Agent — KPI Dashboard API
+  description: |
+    Five endpoints powering the RFQ Intelligence Agent:
+    - **POST /session** — Create or continue a chat session
+    - **GET /session/{session_id}/conversations** — Get all conversations for a session
+    - **GET /conversation/{conversation_id}** — Poll for a conversation response
+    - **GET /performance** — KPI cards, win rate trend, spread vs market scatter
+    - **POST /trade-blotter** — Trade blotter with search and filters
+  version: 1.0.0
+  contact:
+    name: FICC RFQ Platform Team
+
+servers:
+  - url: https://api.rfq-intel.internal/api/v1/dashboard
+    description: Production
+  - url: https://api.rfq-intel-staging.internal/api/v1/dashboard
+    description: Staging
+
+security:
+  - BearerAuth: []
+
+tags:
+  - name: Session
+    description: Chat session creation and continuation with the RFQ Intelligence Agent
+  - name: Conversation
+    description: Retrieve conversation history and poll for agent responses
+  - name: Performance
+    description: KPI metrics, trend charts, scatter data
+  - name: Trade Blotter
+    description: Paginated trade list with search and filters
+
+paths:
+  # ──────────────────────────────────────────────
+  # ENDPOINT 1: Session (POST)
+  # ──────────────────────────────────────────────
+  /session:
+    post:
+      operationId: createOrContinueSession
+      summary: Create a new chat session or continue an existing one
+      description: |
+        Handles two flows:
+
+        **1. Create session (no `session_id`):**
+        Opens a new chat session for the given user, persona, intelligence type, and simulation.
+        A `default_message` is auto-attached based on the simulation context to invoke the agent
+        and return initial insights — the user does not need to type anything.
+        The agent responds with proactive intelligence relevant to the simulation.
+
+        **2. Continue session (`session_id` provided):**
+        Sends the user's `chat_message` within an existing session. The agent responds
+        in the context of the ongoing conversation history.
+      tags: [Session]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/SessionRequest'
+            examples:
+              create_session:
+                summary: Create new session — default chat_message auto-invokes agent
+                value:
+                  user_id: "23wsq"
+                  intelligence: "rfq"
+                  user_persona: "sales_trader"
+                  simulation: "Pre-Market Preparation"
+                  chat_message: "Provide initial Pre-Market Preparation insights for sales_trader"
+              continue_session:
+                summary: Continue existing session — user sends a follow-up
+                value:
+                  session_id: "q121ewd"
+                  user_id: "23wsq"
+                  intelligence: "rfq"
+                  user_persona: "sales_trader"
+                  simulation: "Pre-Market Preparation"
+                  chat_message: "Which clients were active yesterday and might trade again today?"
+      responses:
+        '200':
+          description: Session created or message accepted — agent is generating response
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SessionAckResponse'
+              example:
+                status: success
+                session_id: "q121ewd"
+                conversation_id: "cnv_20260326_001"
+                response_status: "InProgress"
+                timestamp: "2026-03-26T08:00:00Z"
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '500':
+          $ref: '#/components/responses/InternalError'
+
+  # ──────────────────────────────────────────────
+  # ENDPOINT 2: Get Conversations by Session (GET)
+  # ──────────────────────────────────────────────
+  /session/{session_id}/conversations:
+    get:
+      operationId: getConversationsBySession
+      summary: Get all conversations for a session
+      description: |
+        Returns the full conversation history for a given session, ordered chronologically.
+        Each conversation entry uses the same response structure as the session endpoint.
+      tags: [Conversation]
+      parameters:
+        - name: session_id
+          in: path
+          required: true
+          description: Session identifier
+          schema:
+            type: string
+            example: "q121ewd"
+      responses:
+        '200':
+          description: Conversation history returned successfully
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ConversationListResponse'
+              example:
+                status: success
+                session_id: "q121ewd"
+                conversations:
+                  - session_id: "q121ewd"
+                    conversation_id: "cnv_20260326_001"
+                    user_message: "Provide initial Pre-Market Preparation insights for sales_trader"
+                    response_payload:
+                      content: "Good morning. Here is your pre-market RFQ intelligence briefing. Your win rate over the last 7 days is **62.4%** across 148 RFQs, up from **58.1%** last week."
+                      confidence: "HIGH"
+                      is_briefing: true
+                      sections:
+                        - title: "Win Rate Summary"
+                          icon: "bar-chart"
+                          content: "Overall win rate improved week-over-week, driven by tighter IG pricing."
+                          table:
+                            headers: ["Asset Class", "Win Rate", "RFQs", "vs. Last Week"]
+                            rows:
+                              - ["IG Corporate (AAA-A)", "74%", "52", "+6%"]
+                              - ["IG Corporate (BBB)", "41%", "38", "-3%"]
+                              - ["HY Corporate", "55%", "31", "+2%"]
+                        - title: "Top Loss Drivers"
+                          icon: "alert-triangle"
+                          content: "**Pricing** accounts for 68% of losses. **Response time** accounts for the remaining 32%."
+                          table:
+                            headers: ["Root Cause", "Lost Trades", "Avg Impact", "Missed P&L"]
+                            rows:
+                              - ["Spread too wide", "34", "+1.4 bps avg", "$284K"]
+                              - ["Slow response", "16", "+1.9s avg", "$132K"]
+                        - title: "Priority Actions for Today"
+                          icon: "target"
+                          content: "Three actions with highest estimated P&L recovery for today's session."
+                          table:
+                            headers: ["Action", "Priority", "Est. Recovery", "Trades Impacted"]
+                            rows:
+                              - ["Tighten BBB 7-10Y by 1.5 bps", "HIGH", "$98K", "~12 trades"]
+                              - ["Pre-stage HY quotes (sub-2s)", "HIGH", "$67K", "~8 trades"]
+                              - ["Client-specific pricing: BlackRock", "MEDIUM", "$44K", "~5 trades"]
+                      recommendations:
+                        - "Tighten BBB 7-10Y spreads by 1.5 bps before morning flow"
+                        - "Pre-stage quotes for your top 20 names to get response time under 2 seconds"
+                      citations:
+                        - id: 1
+                          source: "Internal RFQ Database"
+                          detail: "148 trades, last 7 days"
+                          category: "Trade Execution"
+                          page: "Live"
+                          excerpt: "Win rate analysis across all asset classes for the trailing 7-day period."
+                    response_status: "Completed"
+                    timestamp: "2026-03-26T08:00:00Z"
+                  - session_id: "q121ewd"
+                    conversation_id: "cnv_20260326_002"
+                    user_message: "Show me my win rate against BlackRock this week"
+                    response_payload:
+                      content: "You won **7 out of 25** RFQs with BlackRock this week (**28% win rate**). This is below your 30-day average of 45%."
+                      confidence: "HIGH"
+                      is_briefing: false
+                      sections:
+                        - title: "Win Rate Summary"
+                          icon: "bar-chart"
+                          content: "BlackRock win rate declined significantly week-over-week."
+                          table:
+                            headers: ["Period", "Win Rate", "RFQs"]
+                            rows:
+                              - ["This Week", "28%", "25"]
+                              - ["30-Day Avg", "45%", "98"]
+                      recommendations:
+                        - "Tighten BBB 7-10Y spreads by 1.5 bps to target 60% win rate with BlackRock"
+                      citations:
+                        - id: 1
+                          source: "Internal RFQ Database"
+                          detail: "25 BlackRock trades, last 7 days"
+                          category: "Trade Execution"
+                          page: "Live"
+                          excerpt: "Win rate analysis for BlackRock counterparty over the trailing 7-day period."
+                    response_status: "Completed"
+                    timestamp: "2026-03-26T08:01:30Z"
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '500':
+          $ref: '#/components/responses/InternalError'
+
+  # ──────────────────────────────────────────────
+  # ENDPOINT 3: Poll Conversation Response (GET)
+  # ──────────────────────────────────────────────
+  /conversation/{conversation_id}:
+    get:
+      operationId: pollConversationResponse
+      summary: Poll for a conversation response by conversation_id
+      description: |
+        Polls the agent response for a specific conversation turn.
+        Use this to check if the agent has finished processing.
+        Returns the same response structure as the POST /session continuation flow.
+        - `status: processing` — agent is still working, poll again
+        - `status: completed` — response is ready with full payload
+      tags: [Conversation]
+      parameters:
+        - name: conversation_id
+          in: path
+          required: true
+          description: Conversation turn identifier
+          schema:
+            type: string
+            example: "cnv_20260326_002"
+      responses:
+        '200':
+          description: Conversation response returned
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ConversationResponse'
+              examples:
+                processing:
+                  summary: Agent is still processing
+                  value:
+                    session_id: "q121ewd"
+                    conversation_id: "cnv_20260326_003"
+                    user_message: "Which clients should I focus on today?"
+                    response_message: null
+                    response_status: "InProgress"
+                    timestamp: "2026-03-26T08:02:00Z"
+                completed:
+                  summary: Agent response is ready
+                  value:
+                    session_id: "q121ewd"
+                    conversation_id: "cnv_20260326_002"
+                    user_message: "Show me my win rate against BlackRock this week"
+                    response_payload:
+                      content: "Your win rate with BlackRock this week is **28%** (7 of 25 RFQs). This is below your 30-day average of **45%**. The biggest gap is on BBB 7-10Y bonds where you are **1.7 bps** too wide."
+                      confidence: "HIGH"
+                      is_briefing: false
+                      sections:
+                        - title: "Win Rate Summary"
+                          icon: "bar-chart"
+                          content: "Win rate declined week-over-week, driven by BBB corporate underperformance."
+                          table:
+                            headers: ["Period", "Win Rate", "RFQs", "vs. Average"]
+                            rows:
+                              - ["This Week", "28%", "25", "-17%"]
+                              - ["Last Week", "41%", "22", "-4%"]
+                              - ["30-Day Avg", "45%", "98", "—"]
+                        - title: "Top Loss Drivers"
+                          icon: "alert-triangle"
+                          content: "BBB 7-10Y bonds account for **60%** of losses. You are consistently 1.7 bps wide vs. Street on this bucket."
+                          table:
+                            headers: ["Asset Class", "Lost", "Avg Gap", "Missed P&L"]
+                            rows:
+                              - ["BBB 7-10Y Corp", "11", "+1.7 bps", "$187K"]
+                              - ["HY Corp", "5", "+2.1 bps", "$74K"]
+                              - ["IG Corp (A)", "2", "+0.8 bps", "$21K"]
+                        - title: "Priority Actions for Today"
+                          icon: "target"
+                          content: "Three actions with highest estimated P&L recovery."
+                          table:
+                            headers: ["Action", "Priority", "Est. Recovery"]
+                            rows:
+                              - ["Tighten BBB 7-10Y by 1.5 bps", "HIGH", "$98K"]
+                              - ["Pre-stage HY quotes (sub-2s)", "HIGH", "$67K"]
+                              - ["Client-specific pricing: BlackRock", "MEDIUM", "$44K"]
+                      recommendations:
+                        - "Tighten BBB 7-10Y spreads by 1.5 bps before morning flow — highest single P&L recovery action"
+                        - "Pre-stage quotes for your top 20 names to get response time under 2 seconds"
+                        - "Schedule a QBR call with BlackRock this week — win rate has dropped to 28%"
+                      citations:
+                        - id: 1
+                          source: "Internal RFQ Database"
+                          detail: "25 BlackRock trades, last 7 days"
+                          category: "Trade Execution"
+                          page: "Live"
+                          excerpt: "Win rate analysis for BlackRock counterparty over the trailing 7-day period."
+                        - id: 2
+                          source: "TRACE Post-Trade Data"
+                          detail: "Market benchmarks, Mar 2026"
+                          category: "Market Data"
+                          page: "EOD"
+                          excerpt: "TRACE data shows competitors pricing 1.5-2.1 bps tighter on BlackRock BBB corporate RFQs."
+                    response_status: "Completed"
+                    timestamp: "2026-03-26T08:01:30Z"
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '500':
+          $ref: '#/components/responses/InternalError'
+
+  # ──────────────────────────────────────────────
+  # ENDPOINT 4: Performance Overview (GET)
+  # ──────────────────────────────────────────────
+  /performance:
+    get:
+      operationId: getPerformanceOverview
+      summary: Fetch KPI cards, win rate trend, and spread vs market data
+      description: |
+        Returns live-aggregated performance metrics for the authenticated trader for the current date.
+        No filters — returns the full-scope daily snapshot.
+        - **KPI cards**: win rate, total P&L, avg spread, total volume, avg response time, hit ratio (with week-over-week change)
+        - **Win rate trend**: daily data points over the last 30 days (from `wallet_share_snapshots`)
+        - **Spread vs market**: scatter data joining `rfq_trades` with `trace_data`, enriched with tooltip details
+        Server uses current date implicitly — no date range params needed.
+      tags: [Performance]
+      parameters:
+        - $ref: '#/components/parameters/TraderIdParam'
+      responses:
+        '200':
+          description: Performance data returned successfully
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PerformanceResponse'
+              example:
+                status: success
+                timestamp: "2026-03-26T08:15:02Z"
+                trader_id: TRD_001
+                date: "2026-03-26"
+                metrics:
+                  - label: "Win Rate"
+                    value: 72.5
+                    unit: "%"
+                    delta: 6.3
+                    deltaLabel: "vs last week"
+                    trend: "up"
+                    format: "percent"
+                  - label: "Total P&L"
+                    value: 1500000
+                    unit: "$"
+                    delta: 18.7
+                    deltaLabel: "vs last week"
+                    trend: "up"
+                    format: "currency"
+                  - label: "Avg Spread"
+                    value: 3.8
+                    unit: "bps"
+                    delta: -1.2
+                    deltaLabel: "vs last week"
+                    trend: "down"
+                    format: "bps"
+                  - label: "Total Volume"
+                    value: 8750000000
+                    unit: "$"
+                    delta: 12.4
+                    deltaLabel: "vs last week"
+                    trend: "up"
+                    format: "currency"
+                  - label: "Avg Response"
+                    value: 1850
+                    unit: "ms"
+                    delta: -8.5
+                    deltaLabel: "vs last week"
+                    trend: "down"
+                    format: "ms"
+                  - label: "Hit Ratio"
+                    value: 68.3
+                    unit: "%"
+                    delta: 4.1
+                    deltaLabel: "vs last week"
+                    trend: "up"
+                    format: "percent"
+                winRateTrend:
+                  - date: "2026-01-28"
+                    winRate: 55
+                  - date: "2026-01-29"
+                    winRate: 58
+                  - date: "2026-01-30"
+                    winRate: 52
+                  - date: "2026-02-24"
+                    winRate: 75
+                  - date: "2026-02-25"
+                    winRate: 79
+                  - date: "2026-02-26"
+                    winRate: 76
+                scatterData:
+                  - tradeId: "T-SC-001"
+                    spreadVsMarket: -3.10
+                    tradeOutcomeScore: 0.85
+                    notional: 25000000
+                    status: "WON"
+                    security: "AAPL 4.50 03/15/2030"
+                    counterparty: "Vanguard"
+                  - tradeId: "T-SC-002"
+                    spreadVsMarket: -0.38
+                    tradeOutcomeScore: 0.52
+                    notional: 50000000
+                    status: "WON"
+                    security: "PFE 4.00 12/15/2029"
+                    counterparty: "Jefferies"
+                  - tradeId: "T-SC-003"
+                    spreadVsMarket: 1.61
+                    tradeOutcomeScore: -0.40
+                    notional: 10000000
+                    status: "LOST"
+                    security: "FORD 6.625 02/15/2028"
+                    counterparty: "BlackRock"
+                  - tradeId: "T-SC-004"
+                    spreadVsMarket: -2.62
+                    tradeOutcomeScore: 0.70
+                    notional: 50000000
+                    status: "WON"
+                    security: "GS 4.75 10/21/2032"
+                    counterparty: "Wellington"
+                  - tradeId: "T-SC-005"
+                    spreadVsMarket: 2.50
+                    tradeOutcomeScore: -0.25
+                    notional: 12000000
+                    status: "LOST"
+                    security: "JPM 5.00 01/15/2033"
+                    counterparty: "BlackRock"
+                  - tradeId: "T-SC-006"
+                    spreadVsMarket: -1.57
+                    tradeOutcomeScore: 0.60
+                    notional: 25000000
+                    status: "WON"
+                    security: "C 5.00 06/01/2034"
+                    counterparty: "PIMCO"
+                  - tradeId: "T-SC-007"
+                    spreadVsMarket: 3.20
+                    tradeOutcomeScore: -0.55
+                    notional: 5000000
+                    status: "LOST"
+                    security: "UST 4.50 05/15/2036"
+                    counterparty: "Citadel"
+                  - tradeId: "T-SC-008"
+                    spreadVsMarket: 0.90
+                    tradeOutcomeScore: -0.25
+                    notional: 12000000
+                    status: "LOST"
+                    security: "JPM 5.00 01/15/2033"
+                    counterparty: "BlackRock"
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '500':
+          $ref: '#/components/responses/InternalError'
+
+  # ──────────────────────────────────────────────
+  # ENDPOINT 5: Trade Blotter (POST)
+  # ──────────────────────────────────────────────
+  /trade-blotter:
+    post:
+      operationId: searchTradeBlotter
+      summary: Search and filter the trade blotter
+      description: |
+        Returns paginated trade blotter data with advanced filtering and free-text search.
+        POST method used because the search payload can be complex (multi-field filters, sort, search text).
+        Data sourced from `rfq_trades` joined with `bonds` and `firms`.
+      tags: [Trade Blotter]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/TradeBlotterRequest'
+            example:
+              trader_id: TRD_001
+              search: "Ford"
+              filters:
+                status: [WON, PENDING]
+                asset_class: [IG_CORP]
+              sort:
+                field: time
+                direction: desc
+
+      responses:
+        '200':
+          description: Trade blotter data returned successfully
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/TradeBlotterResponse'
+              example:
+                status: success
+                timestamp: "2026-03-26T08:15:02Z"
+                trader_id: TRD_001
+                search_applied: "Ford"
+                filters_applied:
+                  status: [WON, PENDING]
+                  asset_class: [IG_CORP]
+                trades:
+                  - rfq_id: RFQ_20260226_001
+                    time: "2026-02-26T16:26:00Z"
+                    security:
+                      bond_display: "FORD 6.625 02/15/2028"
+                      bond_id: BOND_FORD_6625_2028
+                      asset_class: IG_CORP
+                    side: BUY
+                    notional:
+                      value: 2000000
+                      display: "$2.0M"
+                    spread: 182.1
+                    vs_mkt:
+                      value: 1.61
+                      direction: above
+                    counterparty:
+                      firm_id: FIRM_JEFF
+                      name: Jefferies
+                    venue: MARKETAXESS
+                    status: pending
+                    pnl:
+                      value: 0
+                      display: "$0"
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '500':
+          $ref: '#/components/responses/InternalError'
+
+# ════════════════════════════════════════════════
+# COMPONENTS
+# ════════════════════════════════════════════════
+components:
+
+  securitySchemes:
+    BearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+      description: JWT must carry `trader_id` and `firm_id` claims. Data isolation enforced server-side.
+
+  # ── Shared Parameters ──
+  parameters:
+    TraderIdParam:
+      name: trader_id
+      in: query
+      required: true
+      description: Trader identifier from `users` table
+      schema:
+        type: string
+        example: TRD_001
+    DateFromParam:
+      name: date_from
+      in: query
+      required: false
+      description: Start of date range (defaults to 30 days ago)
+      schema:
+        type: string
+        format: date
+        example: "2026-02-24"
+    DateToParam:
+      name: date_to
+      in: query
+      required: false
+      description: End of date range (defaults to today)
+      schema:
+        type: string
+        format: date
+        example: "2026-03-26"
+
+  # ── Schemas ──
+  schemas:
+
+    # ── Session Request (POST /session) ──
+    SessionRequest:
+      type: object
+      required: [user_id, intelligence, user_persona, simulation]
+      properties:
+        session_id:
+          type: string
+          description: |
+            Omit to create a new session (agent auto-invoked with default message).
+            Provide to continue an existing session with a follow-up `chat_message`.
+          example: "q121ewd"
+        user_id:
+          type: string
+          description: Trader/user identifier from `users` table
+          example: "23wsq"
+        intelligence:
+          type: string
+          description: Intelligence domain context
+          enum: [rfq]
+          example: "rfq"
+        user_persona:
+          type: string
+          description: Role-based persona driving agent behavior and prompt context
+          enum: [sales_trader, credit_trader, portfolio_manager]
+          example: "sales_trader"
+        simulation:
+          type: string
+          description: |
+            Simulation context that determines the default message and initial insights.
+            When a new session is created, the agent uses this to auto-generate the first response.
+          enum: [Pre-Market Preparation, Post-Trade Analysis, Client Review, Axes Optimization]
+          example: "Pre-Market Preparation"
+        chat_message:
+          type: string
+          description: |
+            User's message to the agent.
+            On session creation: defaults to a system-generated prompt based on simulation + persona
+            (e.g. "Provide initial Pre-Market Preparation insights for sales_trader").
+            On session continuation: the user's actual follow-up message.
+          default: "Provide initial {simulation} insights for {user_persona}"
+          example: "Which clients were active yesterday and might trade again today?"
+
+    # ── Session Ack Response (POST /session) ──
+    SessionAckResponse:
+      type: object
+      required: [status, session_id, conversation_id, response_status, timestamp]
+      properties:
+        status:
+          type: string
+          enum: [success]
+        session_id:
+          type: string
+          description: Session identifier (generated on creation, echoed on continuation)
+        conversation_id:
+          type: string
+          description: Conversation turn ID — use this to poll for the agent response via GET /conversation/{conversation_id}
+        response_status:
+          type: string
+          enum: [InProgress]
+          description: Always `InProgress` — poll GET /conversation/{conversation_id} for the completed response
+        timestamp:
+          type: string
+          format: date-time
+          description: When the session was created or message was accepted
+          example: "2026-03-26T08:00:00Z"
+
+    # ── Response Section (one collapsible accordion in the agent response) ──
+    ResponseSection:
+      type: object
+      required: [title, content]
+      properties:
+        title:
+          type: string
+          description: Accordion header — dynamic but always present
+          example: "Win Rate Summary"
+        content:
+          type: string
+          description: |
+            Body text for the section. Supports **bold** via double-asterisk markdown.
+            Always a plain paragraph — never HTML.
+          example: "Your win rate improved to **62.4%** this week, up from 58.1% last week."
+        icon:
+          type: string
+          description: |
+            Icon for the section header. Must be one of the supported values.
+            If omitted, no icon is shown.
+          enum: [bar-chart, alert-triangle, calendar, lightbulb, users, trending-up, shield-check, target, activity, briefcase, zap, clock]
+          example: "bar-chart"
+        table:
+          type: object
+          description: Optional data table rendered inside the accordion when present
+          properties:
+            headers:
+              type: array
+              items:
+                type: string
+              example: ["Asset Class", "Win Rate", "RFQs", "vs. Last Week"]
+            rows:
+              type: array
+              items:
+                type: array
+                items:
+                  type: string
+              example:
+                - ["IG Corporate (AAA-A)", "74%", "52", "+6%"]
+                - ["IG Corporate (BBB)", "41%", "38", "-3%"]
+                - ["HY Corporate", "55%", "31", "+2%"]
+
+    # ── Response Citation (source reference shown below the agent response) ──
+    ResponseCitation:
+      type: object
+      required: [id, source, detail]
+      properties:
+        id:
+          type: integer
+          description: Citation number shown as [1], [2] in the UI
+          example: 1
+        source:
+          type: string
+          description: Data source name
+          example: "Internal RFQ Database"
+        detail:
+          type: string
+          description: Short description of what was queried
+          example: "148 trades, last 7 days"
+        category:
+          type: string
+          description: Source category label shown in the tooltip
+          example: "Trade Execution"
+        page:
+          type: string
+          description: Freshness indicator — Live, EOD, or a date string
+          example: "Live"
+        excerpt:
+          type: string
+          description: One-sentence excerpt shown in the citation tooltip on hover
+          example: "Win rate analysis across all asset classes for the trailing 7-day period."
+
+    # ── Response Payload (structured agent response — replaces raw HTML) ──
+    ResponsePayload:
+      type: object
+      required: [content]
+      properties:
+        content:
+          type: string
+          description: |
+            Main response text. Supports **bold** via double-asterisk markdown.
+            This is the primary paragraph shown at the top of the agent message bubble.
+          example: "Your win rate over the last 7 days is **62.4%** across 148 RFQs, up from **58.1%** last week."
+        confidence:
+          type: string
+          enum: [HIGH, MEDIUM, LOW]
+          description: Confidence level shown as a badge below the main content
+          example: "HIGH"
+        is_briefing:
+          type: boolean
+          description: |
+            When true, renders a briefing header (e.g. "Morning Briefing") above the message bubble.
+            Used for the auto-invoked initial session message only.
+          default: false
+          example: true
+        sections:
+          type: array
+          description: |
+            Collapsible accordion sections rendered below the main content.
+            Structure is fixed (title + content + optional table) but titles and data are dynamic.
+            The UI always renders these as expandable accordions regardless of content.
+          items:
+            $ref: '#/components/schemas/ResponseSection'
+        recommendations:
+          type: array
+          description: |
+            Bullet list of actionable recommendations shown below sections.
+            Each item is a plain string — supports **bold** markdown.
+          items:
+            type: string
+          example:
+            - "Tighten BBB 7-10Y spreads by 1.5 bps before morning flow"
+            - "Pre-stage quotes for your top 20 names to get response time under 2 seconds"
+        citations:
+          type: array
+          description: Source references shown as clickable chips at the bottom of the message
+          items:
+            $ref: '#/components/schemas/ResponseCitation'
+
+    # ── Conversation Response ──
+    ConversationResponse:
+      type: object
+      required: [session_id, conversation_id, user_message, response_payload, response_status, timestamp]
+      properties:
+        session_id:
+          type: string
+          description: Session identifier
+          example: "q121ewd"
+        conversation_id:
+          type: string
+          description: Unique ID for this conversation turn
+          example: "cnv_20260326_002"
+        user_message:
+          type: string
+          description: The user's original message for this turn
+          example: "Show me my win rate against BlackRock this week"
+        response_payload:
+          nullable: true
+          description: |
+            Structured agent response. Null while `response_status` is `InProgress`.
+            When `Completed`, contains the full structured message ready to bind to the UI.
+          allOf:
+            - $ref: '#/components/schemas/ResponsePayload'
+        response_status:
+          type: string
+          enum: [InProgress, Completed]
+          description: "`InProgress` = agent still processing (poll again), `Completed` = response ready"
+        timestamp:
+          type: string
+          format: date-time
+          description: When this conversation turn was created
+          example: "2026-03-26T08:01:30Z"
+
+    # ── Conversation List Response (GET /session/{session_id}/conversations) ──
+    ConversationListResponse:
+      type: object
+      required: [status, session_id, conversations]
+      properties:
+        status:
+          type: string
+          enum: [success]
+        session_id:
+          type: string
+        conversations:
+          type: array
+          description: Chronologically ordered conversation turns for the session
+          items:
+            $ref: '#/components/schemas/ConversationResponse'
+
+    # ── Metric Card (KPI card in Performance Overview) ──
+    MetricCard:
+      type: object
+      required: [label, value, unit, delta, deltaLabel, trend, format]
+      properties:
+        label:
+          type: string
+          description: Display label for the KPI card
+          example: "Win Rate"
+        value:
+          type: number
+          description: Current metric value
+          example: 72.5
+        unit:
+          type: string
+          description: "Unit of measure (%, $, bps, ms)"
+          example: "%"
+        delta:
+          type: number
+          description: Change value compared to prior period (positive = improvement for up-trend metrics)
+          example: 6.3
+        deltaLabel:
+          type: string
+          description: Human-readable label for the delta comparison period
+          example: "vs last week"
+        trend:
+          type: string
+          enum: [up, down, flat]
+          description: Direction of change — drives arrow icon and color (green for favorable, red for unfavorable)
+          example: "up"
+        format:
+          type: string
+          enum: [percent, currency, bps, ms]
+          description: Formatting hint for the frontend renderer
+          example: "percent"
+
+    # ── Win Rate Trend Point ──
+    WinRateTrendPoint:
+      type: object
+      required: [date, winRate]
+      properties:
+        date:
+          type: string
+          format: date
+          description: Date of the data point
+          example: "2026-02-24"
+        winRate:
+          type: number
+          description: Win rate percentage on that date
+          example: 75
+
+    # ── Scatter Data Point (Spread vs Market × Execution Quality tooltip) ──
+    ScatterDataPoint:
+      type: object
+      required: [tradeId, spreadVsMarket, tradeOutcomeScore, notional, status, security, counterparty]
+      properties:
+        tradeId:
+          type: string
+          description: Trade identifier shown on hover (e.g. T-SC-001, T-00065)
+          example: "T-SC-001"
+        spreadVsMarket:
+          type: number
+          description: "X-axis: Quoted spread minus TRACE benchmark (bps). Negative = tighter than market."
+          example: -3.10
+        tradeOutcomeScore:
+          type: number
+          description: "Y-axis: Execution quality / trade outcome score (range -1 to 1)"
+          example: 0.85
+        notional:
+          type: number
+          description: Trade notional in USD — drives bubble size on scatter plot
+          example: 25000000
+        status:
+          type: string
+          enum: [WON, LOST, PENDING, CANCELLED]
+          description: "Determines dot color — green (WON), red (LOST)"
+          example: "WON"
+        security:
+          type: string
+          description: "Bond display name shown on hover: TICKER COUPON MM/DD/YYYY"
+          example: "AAPL 4.50 03/15/2030"
+        counterparty:
+          type: string
+          description: Counterparty firm name shown on hover
+          example: "Vanguard"
+
+    # ── Performance Response (GET /performance) ──
+    PerformanceResponse:
+      type: object
+      required: [status, timestamp, trader_id, date, metrics, winRateTrend, scatterData]
+      properties:
+        status:
+          type: string
+          enum: [success]
+        timestamp:
+          type: string
+          format: date-time
+        trader_id:
+          type: string
+        date:
+          type: string
+          format: date
+          description: Current date used for the snapshot (server-determined)
+          example: "2026-03-26"
+        metrics:
+          type: array
+          description: "Array of 6 KPI metric cards: Win Rate, Total P&L, Avg Spread, Total Volume, Avg Response, Hit Ratio"
+          items:
+            $ref: '#/components/schemas/MetricCard'
+        winRateTrend:
+          type: array
+          description: "Daily win rate trend data points (30 days). Each point includes date, winRate %, and volume (RFQ count)."
+          items:
+            $ref: '#/components/schemas/WinRateTrendPoint'
+        scatterData:
+          type: array
+          description: "Scatter plot data for Spread vs Market × Execution Quality chart. Bubble size = notional, color = status."
+          items:
+            $ref: '#/components/schemas/ScatterDataPoint'
+
+    # ── Trade Blotter Request (POST body) ──
+    TradeBlotterRequest:
+      type: object
+      required: [trader_id]
+      properties:
+        trader_id:
+          type: string
+          description: Trader identifier
+          example: TRD_001
+        search:
+          type: string
+          description: |
+            Free-text search across security name, counterparty name, rfq_id.
+            Matches partial strings (e.g. "Ford" matches "FORD 6.625 02/15/2028").
+          example: "Ford"
+        filters:
+          type: object
+          description: |
+            Toggle-chip filters matching the UI bar. Multiple chips can be active simultaneously.
+            Empty array or omitted = no filter applied (show all).
+          properties:
+            status:
+              type: array
+              description: "Chip toggles: WON, LOST, PENDING, CANCELLED"
+              items:
+                type: string
+                enum: [WON, LOST, PENDING, CANCELLED]
+              example: [WON, PENDING]
+            asset_class:
+              type: array
+              description: "Chip toggles: IG_CORP, HY_CORP, GOVT, MBS, ABS"
+              items:
+                type: string
+                enum: [IG_CORP, HY_CORP, GOVT, MBS, ABS]
+              example: [IG_CORP]
+        sort:
+          type: object
+          description: Sort configuration (column header click)
+          properties:
+            field:
+              type: string
+              description: Any column header in the blotter is sortable
+              enum: [time, security, side, notional, spread, vs_mkt, counterparty, venue, status, pnl]
+              default: time
+            direction:
+              type: string
+              enum: [asc, desc]
+              default: desc
+
+
+    # ── Trade Object (shared) ──
+    Trade:
+      type: object
+      required: [rfq_id, time, security, side, notional, spread, vs_mkt, counterparty, venue, status, pnl]
+      properties:
+        rfq_id:
+          type: string
+          example: RFQ_20260226_001
+        time:
+          type: string
+          format: date-time
+          example: "2026-02-26T16:26:00Z"
+        security:
+          type: object
+          required: [bond_display, bond_id, asset_class]
+          properties:
+            bond_display:
+              type: string
+              description: "Formatted: TICKER COUPON MM/DD/YYYY"
+              example: "FORD 6.625 02/15/2028"
+            bond_id:
+              type: string
+              description: FK to `bonds` table
+              example: BOND_FORD_6625_2028
+            asset_class:
+              type: string
+              enum: [IG_CORP, HY_CORP, GOVT, MBS, ABS]
+        side:
+          type: string
+          enum: [BUY, SELL]
+        notional:
+          type: object
+          properties:
+            value:
+              type: number
+              description: Raw USD value
+              example: 2000000
+            display:
+              type: string
+              description: Human-readable
+              example: "$2.0M"
+        spread:
+          type: number
+          description: Quoted spread (bps)
+          example: 182.1
+        vs_mkt:
+          type: object
+          description: Spread vs TRACE market benchmark
+          properties:
+            value:
+              type: number
+              example: 1.61
+            direction:
+              type: string
+              enum: [above, below]
+              description: Whether quoted spread is above or below market
+        counterparty:
+          type: object
+          properties:
+            firm_id:
+              type: string
+              description: FK to `firms` table
+              example: FIRM_JEFF
+            name:
+              type: string
+              example: Jefferies
+        venue:
+          type: string
+          enum: [MARKETAXESS, DIRECT, BLOOMBERG, TRADEWEB]
+        status:
+          type: string
+          enum: [won, lost, pending, cancelled]
+        pnl:
+          type: object
+          properties:
+            value:
+              type: number
+              example: 0
+            display:
+              type: string
+              example: "$0"
+
+    # ── Trade Blotter Response (POST /trade-blotter) ──
+    TradeBlotterResponse:
+      type: object
+      required: [status, timestamp, trader_id, trades]
+      properties:
+        status:
+          type: string
+          enum: [success]
+        timestamp:
+          type: string
+          format: date-time
+        trader_id:
+          type: string
+        search_applied:
+          type: string
+          nullable: true
+          description: Echo of the search term used (null if none)
+        filters_applied:
+          type: object
+          description: Echo of active chip filters
+          properties:
+            status:
+              type: array
+              items:
+                type: string
+              nullable: true
+            asset_class:
+              type: array
+              items:
+                type: string
+              nullable: true
+        trades:
+          type: array
+          items:
+            $ref: '#/components/schemas/Trade'
+
+    # ── Error Response ──
+    ErrorResponse:
+      type: object
+      required: [status, error]
+      properties:
+        status:
+          type: string
+          enum: [error]
+        error:
+          type: object
+          required: [code, message]
+          properties:
+            code:
+              type: string
+              example: INVALID_PARAMS
+            message:
+              type: string
+              example: "date_from must be ISO 8601 format (YYYY-MM-DD)"
+            details:
+              type: object
+              additionalProperties: true
+
+  # ── Shared Responses ──
+  responses:
+    BadRequest:
+      description: Invalid request parameters
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorResponse'
+          example:
+            status: error
+            error:
+              code: INVALID_PARAMS
+              message: "date_from must be ISO 8601 format (YYYY-MM-DD)"
+              details:
+                param: date_from
+                received: "26-03-2026"
+    InternalError:
+      description: Server-side failure
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorResponse'
+          example:
+            status: error
+            error:
+              code: INTERNAL_ERROR
+              message: "Unexpected error — please contact support"

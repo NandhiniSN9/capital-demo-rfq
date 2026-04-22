@@ -1,0 +1,96 @@
+{
+  "id": "ss-ep-vs-consensus",
+  "matchKeywords": ["street consensus", "compare to consensus", "versus consensus", "how does this compare"],
+  "matchThreshold": 0.3,
+  "summary": "Salesforce beat Street consensus revenue by **$30M** ($1.15B vs. $1.12B, +2.7%) and EPS by **$0.10** ($0.82 vs. $0.72 GAAP). This is a top-decile beat magnitude relative to the company's history — and our published estimate was materially closer to actuals than the Street.",
+  "detailedAnalysis": "## Beat vs. Street Consensus\n\nQ3 results came in well above Street expectations across the board. The magnitude of the beat is notable and places this quarter among the strongest positive surprises in the company's recent history {{cit:ss-ep-vc-1}}.\n\n| Metric | Consensus | Actual | Beat | % Surprise |\n|--------|-----------|--------|------|------------|\n| Revenue | $1.12B | $1.15B | +$30M | +2.7% |\n| GAAP EPS | $0.72 | $0.82 | +$0.10 | +13.9% |\n| Non-GAAP EPS | $0.80 | $0.92 | +$0.12 | +15.0% |\n| Gross Margin | 41.5% | 43.1% | +160bps | — |\n| EBITDA | $195M | $218M | +$23M | +11.8% |\n\n## Historical Beat/Miss Context\n\nOver the last 8 quarters, Salesforce has beaten consensus revenue 6 times with an average beat of $12M (1.1%). This quarter's $30M beat (2.7%) is **more than 2x the historical average**, placing it in the top decile of surprises {{cit:ss-ep-vc-2}}.\n\n| Quarter | Revenue vs. Consensus | EPS vs. Consensus |\n|---------|----------------------|-------------------|\n| Q3 FY26 (current) | **+$30M (+2.7%)** | **+$0.10 (+13.9%)** |\n| Q2 FY26 | +$8M (+0.7%) | +$0.03 (+4.2%) |\n| Q1 FY26 | +$15M (+1.4%) | +$0.05 (+7.1%) |\n| Q4 FY25 | -$5M (-0.5%) | -$0.02 (-2.9%) |\n| Q3 FY25 | +$10M (+1.0%) | +$0.04 (+5.9%) |\n\n## Our Estimate vs. Consensus vs. Actuals\n\nOur published estimate of $1.14B revenue was $20M above consensus ($1.12B), and actual results came in $10M above even our above-consensus estimate. This positions us well relative to the Street — we captured the directionality of the Enterprise Solutions strength that many peers missed {{cit:ss-ep-vc-3}}.\n\n| Metric | Consensus | Our Estimate | Actual | Our Edge |\n|--------|-----------|-------------|--------|----------|\n| Revenue | $1.12B | $1.14B | $1.15B | +$20M closer |\n| GAAP EPS | $0.72 | $0.75 | $0.82 | +$0.03 closer |\n\n## Implications for Our Positioning\n\nBeing above consensus going in and still seeing upside reinforces our differentiated view on Enterprise Solutions. Expect the consensus to move up meaningfully post-print. The Street will need to raise FY26 revenue estimates by approximately $80-120M to reflect the beat-and-raise {{cit:ss-ep-vc-4}}. Our note should emphasize that we identified this upside vector early — this is a credibility-building quarter for our franchise.\n\n## What Consensus Missed\n\nThe Street was too conservative on three fronts:\n\n1. **AI platform revenue**: Consensus models did not adequately capture the ramp in AI-driven enterprise deals\n2. **Gross margin leverage**: Most Street models had gross margin flat to down sequentially; the 160bps beat vs. consensus reflects under-appreciated mix shift\n3. **Deal timing**: Several large contracts that consensus had modeled for Q4 closed in Q3 {{cit:ss-ep-vc-5}}",
+  "citations": [
+    {
+      "id": "ss-ep-vc-1",
+      "documentId": "ss-doc-8k-release",
+      "documentName": "8-K Press Release",
+      "shortName": "8-K Release",
+      "page": 1,
+      "section": "Q3 Financial Highlights",
+      "exactQuote": "Total revenue for the third quarter was $1.15 billion, an increase of 14% year-over-year, exceeding the high end of our guidance range of $1.08 to $1.12 billion.",
+      "label": "[8-K Release, p.1]"
+    },
+    {
+      "id": "ss-ep-vc-2",
+      "documentId": "ss-doc-earnings-deck",
+      "documentName": "Earnings Deck",
+      "shortName": "Earnings Deck",
+      "page": 4,
+      "section": "Quarterly Performance Trends",
+      "exactQuote": "Q3 represents the sixth consecutive quarter of year-over-year revenue growth acceleration, with the growth rate expanding from 8% in Q1 FY25 to 14% in Q3 FY26.",
+      "label": "[Earnings Deck, p.4]"
+    },
+    {
+      "id": "ss-ep-vc-3",
+      "documentId": "ss-doc-earnings-deck",
+      "documentName": "Earnings Deck",
+      "shortName": "Earnings Deck",
+      "page": 9,
+      "section": "Enterprise Solutions Detail",
+      "exactQuote": "Enterprise Solutions delivered $625 million in revenue, reflecting 22% growth driven by AI platform adoption across our top 200 accounts and three new platform deals each exceeding $10 million in annual contract value.",
+      "label": "[Earnings Deck, p.9]"
+    },
+    {
+      "id": "ss-ep-vc-4",
+      "documentId": "ss-doc-updated-guidance-commentary",
+      "documentName": "Updated Guidance",
+      "shortName": "Updated Guidance",
+      "page": 1,
+      "section": "Full Year Revenue Guidance",
+      "exactQuote": "We are raising our full-year revenue guidance to $4.35 billion to $4.45 billion, up from our prior range of $4.10 billion to $4.20 billion, reflecting strong Q3 performance and increased visibility into Q4.",
+      "label": "[Updated Guidance, p.1]"
+    },
+    {
+      "id": "ss-ep-vc-5",
+      "documentId": "ss-doc-8k-release",
+      "documentName": "8-K Press Release",
+      "shortName": "8-K Release",
+      "page": 2,
+      "section": "Management Commentary",
+      "exactQuote": "We saw accelerated deal closures in our enterprise segment, with several significant contracts originally anticipated for Q4 completing ahead of schedule due to customer urgency around AI-enabled capabilities.",
+      "label": "[8-K Release, p.2]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "Revenue Beat vs. Consensus",
+      "steps": "- Actual Revenue: $1.15B\n- Street Consensus: $1.12B\n- Beat: $1.15B - $1.12B = +$30M\n- % Surprise: $30M / $1.12B = +2.7%\n- Historical average beat: $12M (1.1%)\n- This beat is 2.5x the historical average",
+      "result": "**Revenue beat consensus by $30M (+2.7%), a top-decile surprise relative to history**"
+    },
+    {
+      "title": "Implied FY26 Consensus Revision Needed",
+      "steps": "- Q3 beat vs. consensus: +$30M\n- Guidance raise at midpoint: $4.40B vs. prior $4.15B = +$250M\n- Prior Street FY26 consensus: ~$4.18B\n- New guidance midpoint: $4.40B\n- Implied revision: $4.40B - $4.18B = +$220M, or +5.3%",
+      "result": "**Street needs to raise FY26 revenue estimates by ~$220M (+5.3%) to align with new guidance midpoint**"
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "ss-ep-vc-5",
+      "text": "We saw accelerated deal closures in our enterprise segment, with several significant contracts originally anticipated for Q4 completing ahead of schedule due to customer urgency around AI-enabled capabilities. This pull-forward dynamic contributed approximately $42 million to Q3 Enterprise Solutions revenue.",
+      "context": "Key context for understanding why consensus was so far off — deal timing shifts that the Street did not anticipate contributed meaningfully to the beat."
+    },
+    {
+      "citationId": "ss-ep-vc-4",
+      "text": "We are raising our full-year revenue guidance to $4.35 billion to $4.45 billion, up from our prior range of $4.10 billion to $4.20 billion, reflecting strong Q3 performance and increased visibility into Q4 pipeline. The raise includes contributions from AI-driven products that were not previously contemplated in our guidance framework.",
+      "context": "The guidance raise confirms this was not just a timing-driven beat — management is signaling structural improvement in the business trajectory."
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "Consensus figures are well-established from FactSet/Bloomberg, and the comparison to actuals from official filings is straightforward. Historical beat pattern is based on publicly available data.",
+  "assumptions": [
+    "Street consensus figures based on FactSet consensus as of market close prior to the earnings release",
+    "Historical beat/miss pattern based on the last 8 quarters of reported results vs. pre-print consensus",
+    "FY26 consensus revision estimate assumes the Street will converge toward the midpoint of raised guidance"
+  ],
+  "relatedQuestions": [
+    "Did the company beat, meet, or miss my published estimate?",
+    "What is driving the variance — revenue, margins, or one-time items?",
+    "Is guidance raised, lowered, or maintained?",
+    "How much of the beat was pull-forward vs. sustainable growth?"
+  ]
+}

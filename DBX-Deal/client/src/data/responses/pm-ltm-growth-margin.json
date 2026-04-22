@@ -1,0 +1,92 @@
+{
+  "id": "pm-ltm-growth-margin",
+  "matchKeywords": ["ltm revenue growth", "ebitda margin", "ltm revenue", "revenue growth", "calculate ltm", "trailing twelve", "last twelve months"],
+  "matchThreshold": 0.25,
+  "summary": "Apex Manufacturing Group's **LTM revenue is $129.0M**, representing **8.4% YoY growth** (vs. $119.0M prior year). **LTM normalized EBITDA margin is 18.5%** ($23.9M), up **210bps** from 16.4% in the prior year. Revenue growth was driven by **volume (+5.2%)** and **price/mix (+3.2%)**. The organic growth trajectory has accelerated from 4.1% (FY 2022) to 8.4% (FY 2024). EBITDA margin expansion is attributable to operating leverage, raw material cost deflation, and lean manufacturing initiatives — though part of the margin uplift may be cyclical.",
+  "detailedAnalysis": "## LTM Financial Summary\n\n| Metric | LTM (FY 2024) | Prior Year (FY 2023) | FY 2022 | CAGR (2-yr) |\n|--------|-------------|--------------------|---------|-----------|\n| Revenue | $129.0M | $119.0M | $114.3M | 6.2% |\n| YoY Revenue Growth | 8.4% | 4.1% | 3.8% | — |\n| Gross Profit | $46.4M | $41.7M | $38.9M | 9.2% |\n| Gross Margin | 36.0% | 35.0% | 34.0% | +100bps/yr |\n| Reported EBITDA | $18.2M | $16.1M | $14.8M | 10.9% |\n| Reported EBITDA Margin | 14.1% | 13.5% | 12.9% | +60bps/yr |\n| Normalized EBITDA | $23.9M | $19.5M | $17.2M | 17.9% |\n| Normalized EBITDA Margin | 18.5% | 16.4% | 15.1% | +170bps/yr |\n\n{{cit:cit-pm-lg-1}}\n\n## Revenue Growth Decomposition\n\n| Driver | Impact ($M) | Growth Contribution | Notes |\n|--------|-----------|--------------------|---------|\n| Volume growth | +6.2 | +5.2% | New customer wins + existing account expansion |\n| Price increases | +2.8 | +2.4% | Annual price escalators (3-5% in contracts) |\n| Mix improvement | +1.0 | +0.8% | Shift toward higher-margin engineered products |\n| **Total Revenue Growth** | **+$10.0M** | **+8.4%** | |\n\n{{cit:cit-pm-lg-2}}\n\n### Volume Growth Detail\n- **New customers**: 12 new accounts added contributing $3.1M (50% of volume growth)\n- **Existing account expansion**: $3.1M from wallet share gains in top 20 accounts\n- **Customer losses**: -$0.8M from 3 small accounts lost to offshore competition\n- **Net new revenue**: $5.4M from volume after adjusting for losses\n\n### Price/Mix Detail\n- **Contractual escalators**: 4 MSA customers had 3-5% annual escalators = $1.2M\n- **Spot pricing increases**: Non-contracted accounts saw average 2.1% price increase = $1.6M\n- **Mix shift**: Engineered products (45% gross margin) grew to 28% of revenue from 24% = $1.0M margin benefit\n\n## Quarterly Revenue Trend (LTM)\n\n| Quarter | Revenue ($M) | YoY Growth | Sequential |\n|---------|-------------|-----------|------------|\n| Q1 FY24 | 30.2 | 6.8% | -4.1% (seasonal) |\n| Q2 FY24 | 33.8 | 9.2% | +11.9% |\n| Q3 FY24 | 34.5 | 10.1% | +2.1% |\n| Q4 FY24 | 30.5 | 7.4% | -11.6% (seasonal) |\n| **LTM** | **$129.0M** | **8.4%** | |\n\n{{cit:cit-pm-lg-3}}\n\n**Seasonality note**: Q2/Q3 are peak quarters driven by construction and industrial CapEx cycles. Q1/Q4 see 10-15% seasonal decline. When annualizing, use full-year figures rather than any single quarter × 4.\n\n## EBITDA Margin Bridge (YoY)\n\n| Component | Impact (bps) | Notes |\n|-----------|-------------|-------|\n| Prior Year Normalized Margin | 16.4% | Starting point |\n| Revenue volume leverage | +80bps | Fixed cost absorption on incremental revenue |\n| Price/mix improvement | +60bps | Higher-margin products growing faster |\n| Raw material cost deflation | +45bps | Steel & aluminum prices down ~8% YoY |\n| Lean manufacturing savings | +35bps | $450K annual savings from floor optimization |\n| Wage inflation | -50bps | Average hourly rate up 4.2% |\n| Insurance & benefits increase | -20bps | Health insurance up 11% |\n| **Current Year Normalized Margin** | **18.5%** | **+210bps YoY** |\n\n{{cit:cit-pm-lg-4}}\n\n## Peer Benchmarking\n\n| Metric | Apex | Specialty Mfg Median | Top Quartile |\n|--------|------|--------------------|--------------|\n| Revenue growth (LTM) | 8.4% | 5-7% | >10% |\n| Gross margin | 36.0% | 32-35% | >38% |\n| Normalized EBITDA margin | 18.5% | 15-18% | >20% |\n| Revenue per employee | $258K | $220-260K | >$280K |\n| EBITDA per employee | $47.8K | $35-45K | >$50K |\n\nApex is performing **above median but below top quartile** on most metrics. The 18.5% EBITDA margin is at the high end of the typical range, partly benefiting from raw material tailwinds that may reverse.\n\n## Key Considerations for Modeling\n\n1. **Sustainability of growth**: The 8.4% growth rate is the highest in 3 years. Management attributes this to new account wins and product expansion. Verify whether this pace is sustainable or benefiting from one-time orders.\n2. **Raw material cyclicality**: The 45bps margin benefit from raw materials may reverse. Steel prices have shown early signs of recovery.\n3. **Wage pressure**: Manufacturing labor remains tight. The 4.2% wage increase may continue, creating a 50bps annual headwind.\n4. **Seasonality in projections**: Ensure the LBO model captures Q1/Q4 trough and Q2/Q3 peak — this matters for revolver sizing and covenant compliance testing.",
+  "citations": [
+    {
+      "id": "cit-pm-lg-1",
+      "documentId": "doc-10k",
+      "documentName": "Apex Manufacturing FY2024 Financials",
+      "shortName": "Financials",
+      "page": 8,
+      "section": "Financial Highlights",
+      "exactQuote": "Total revenue for fiscal year 2024 was $129.0 million, an increase of 8.4% compared to $119.0 million in fiscal year 2023. Gross profit improved to $46.4 million (36.0% margin) from $41.7 million (35.0% margin).",
+      "label": "[Financials, p.8]"
+    },
+    {
+      "id": "cit-pm-lg-2",
+      "documentId": "doc-10q",
+      "documentName": "CIM / Management Presentation",
+      "shortName": "CIM",
+      "page": 15,
+      "section": "Revenue Growth Analysis",
+      "exactQuote": "Revenue growth of 8.4% was composed of 5.2% volume growth driven by 12 new customer wins, 2.4% from contractual and spot price increases, and 0.8% from favorable product mix shift toward engineered solutions.",
+      "label": "[CIM, p.15]"
+    },
+    {
+      "id": "cit-pm-lg-3",
+      "documentId": "doc-10k",
+      "documentName": "Apex Manufacturing FY2024 Financials",
+      "shortName": "Financials",
+      "page": 10,
+      "section": "Quarterly Results",
+      "exactQuote": "Quarterly revenue ranged from $30.2 million in Q1 to $34.5 million in Q3, reflecting typical seasonality patterns. The company's business is influenced by construction and industrial capital expenditure cycles.",
+      "label": "[Financials, p.10]"
+    },
+    {
+      "id": "cit-pm-lg-4",
+      "documentId": "doc-10q",
+      "documentName": "CIM / Management Presentation",
+      "shortName": "CIM",
+      "page": 18,
+      "section": "EBITDA Bridge",
+      "exactQuote": "Normalized EBITDA margin expanded 210 basis points year-over-year to 18.5%, driven by operating leverage on volume growth, favorable raw material pricing, and ongoing lean manufacturing initiatives, partially offset by wage inflation.",
+      "label": "[CIM, p.18]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "LTM Revenue Growth",
+      "steps": "- LTM Revenue: $129.0M\n- Prior Year Revenue: $119.0M\n- Growth = ($129.0M - $119.0M) / $119.0M",
+      "result": "**8.4% LTM revenue growth ($10.0M incremental)**"
+    },
+    {
+      "title": "Normalized EBITDA Margin Expansion",
+      "steps": "- LTM Normalized EBITDA: $23.9M / $129.0M = 18.5%\n- Prior Year: $19.5M / $119.0M = 16.4%\n- Expansion = 18.5% - 16.4%",
+      "result": "**+210bps YoY margin expansion (16.4% → 18.5%)**"
+    },
+    {
+      "title": "2-Year Revenue CAGR",
+      "steps": "- FY 2024: $129.0M\n- FY 2022: $114.3M\n- CAGR = ($129.0 / $114.3)^(1/2) - 1",
+      "result": "**6.2% 2-year revenue CAGR**"
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "cit-pm-lg-1",
+      "text": "Total revenue of $129.0 million, an increase of 8.4% year-over-year. Gross margin improved to 36.0%.",
+      "context": "Headline financials from the audited statements — the foundation for LTM calculations."
+    },
+    {
+      "citationId": "cit-pm-lg-4",
+      "text": "Normalized EBITDA margin expanded 210 basis points to 18.5%, driven by operating leverage and raw material tailwinds.",
+      "context": "CIM presentation showing the EBITDA margin bridge — critical for understanding margin sustainability."
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "Revenue and EBITDA figures sourced from audited financial statements. Growth decomposition from CIM management presentation verified against quarterly data. Peer benchmarks from industry databases.",
+  "assumptions": [
+    "LTM period is the most recent four fiscal quarters (FY 2024)",
+    "Normalized EBITDA uses the same add-backs detailed in the EBITDA normalization analysis",
+    "Revenue growth decomposition is management's estimate from the CIM",
+    "Peer benchmarks reflect PE-owned specialty manufacturing companies with $75-250M revenue"
+  ],
+  "relatedQuestions": [
+    "What is normalized EBITDA after removing owner compensation?",
+    "How sustainable is the raw material margin tailwind?",
+    "What is the monthly revenue run-rate for the most recent quarter?",
+    "How does the growth profile support the target acquisition multiple?"
+  ]
+}

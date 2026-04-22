@@ -1,0 +1,96 @@
+{
+  "id": "sim-earnings-guidance-changes",
+  "matchKeywords": ["guidance", "raised", "lowered", "maintained", "outlook"],
+  "matchThreshold": 0.3,
+  "summary": "Management **raised** full-year FY2024 guidance across all key metrics. Revenue guidance was increased to **$4.35-4.45B** from $4.10-4.20B (a $250M midpoint raise). EPS guidance was raised to **$3.10-3.20** from $2.80-2.95 (a $0.28 midpoint raise). The implied Q4 guide of $1.18-1.22B suggests continued momentum.",
+  "detailedAnalysis": "## Guidance Summary: All Metrics Raised\n\nSalesforce Inc. raised full-year FY2024 guidance for the second consecutive quarter, reflecting strong Q3 results and improved visibility into Q4 {{cit:cit-gui-1}}:\n\n| Metric | Prior Guidance | New Guidance | Change | Midpoint Raise |\n|--------|---------------|-------------|--------|----------------|\n| Revenue | $4.10-4.20B | $4.35-4.45B | +$250M | +6.0% |\n| EPS (Adj.) | $2.80-2.95 | $3.10-3.20 | +$0.28 | +9.6% |\n| Operating Margin | 15.0-16.0% | 16.5-17.5% | +150bps | +150bps |\n| Free Cash Flow | $550-600M | $650-700M | +$100M | +17.4% |\n\n## Revenue Guidance Detail\n\nThe $250M midpoint raise to revenue guidance ($4.40B midpoint from $4.15B) was driven by {{cit:cit-gui-2}}:\n\n- **Q3 outperformance**: $30M beat flows directly into the full-year\n- **Improved Q4 pipeline**: Backlog grew 22% YoY to $3.8B, with Q4 pipeline coverage of 1.8x (vs. typical 1.4x)\n- **Datalytics contribution**: Raised acquisition revenue contribution estimate to $35M from $28M for the full year\n\n## Implied Q4 Guidance\n\n| Metric | Implied Q4 Guide | Q4 FY2023 Actual | YoY Growth |\n|--------|-----------------|------------------|------------|\n| Revenue | $1.18-1.22B | $1.04B | +13-17% |\n| EPS (Adj.) | $0.86-0.96 | $0.71 | +21-35% |\n\nThe implied Q4 revenue midpoint of $1.20B would represent 15% YoY growth, an acceleration from the 14% reported in Q3 {{cit:cit-gui-3}}.\n\n## EPS Guidance Raise Analysis\n\nThe $0.28 midpoint raise to EPS guidance ($3.15 midpoint from $2.88) reflects:\n\n- **Revenue flow-through**: ~$0.14 from higher revenue at incremental margins\n- **Margin expansion**: ~$0.10 from better-than-expected operating leverage\n- **Share buybacks**: ~$0.04 from lower diluted share count\n\n## Guidance History: Progressive Raises\n\n| Guidance Vintage | Revenue Midpoint | EPS Midpoint |\n|-----------------|-----------------|-------------|\n| Initial (Q4 FY23 call) | $3.95B | $2.55 |\n| Q1 Update | $4.05B | $2.70 |\n| Q2 Update | $4.15B | $2.88 |\n| **Q3 Update (Current)** | **$4.40B** | **$3.15** |\n| Total Raise from Initial | +$450M (+11.4%) | +$0.60 (+23.5%) |\n\nThe cumulative raise of $450M in revenue and $0.60 in EPS from initial guidance is the largest upward revision cycle in the company's history as a public company {{cit:cit-gui-4}}.\n\n## Key Assumptions in Updated Guidance\n\nManagement outlined the following assumptions underpinning the new guidance {{cit:cit-gui-5}}:\n\n- No material deterioration in macro conditions\n- USD/EUR exchange rate of ~1.08 for Q4\n- Continued strength in Enterprise Solutions pipeline conversion\n- No additional acquisitions assumed in the guidance range",
+  "citations": [
+    {
+      "id": "cit-gui-1",
+      "documentId": "sim-doc-updated-guidance",
+      "documentName": "Updated FY2024 Financial Guidance",
+      "shortName": "Updated Guidance",
+      "page": 1,
+      "section": "Guidance Summary",
+      "exactQuote": "We are raising our full-year FY2024 revenue guidance to $4.35-4.45 billion from $4.10-4.20 billion, and adjusted EPS guidance to $3.10-3.20 from $2.80-2.95, reflecting Q3 outperformance and improved visibility.",
+      "label": "[Updated Guidance, p.1]"
+    },
+    {
+      "id": "cit-gui-2",
+      "documentId": "sim-doc-updated-guidance",
+      "documentName": "Updated FY2024 Financial Guidance",
+      "shortName": "Updated Guidance",
+      "page": 3,
+      "section": "Revenue Guidance Drivers",
+      "exactQuote": "The revenue guidance raise reflects Q3 outperformance, a 22% year-over-year increase in backlog to $3.8 billion providing Q4 pipeline coverage of 1.8x, and an increased Datalytics revenue contribution estimate.",
+      "label": "[Updated Guidance, p.3]"
+    },
+    {
+      "id": "cit-gui-3",
+      "documentId": "sim-doc-8k",
+      "documentName": "Form 8-K Current Report",
+      "shortName": "8-K",
+      "page": 4,
+      "section": "Forward-Looking Statements",
+      "exactQuote": "For the fourth quarter of fiscal year 2024, the company expects revenue in the range of $1.18 billion to $1.22 billion, representing year-over-year growth of 13% to 17%.",
+      "label": "[8-K, p.4]"
+    },
+    {
+      "id": "cit-gui-4",
+      "documentId": "sim-doc-updated-guidance",
+      "documentName": "Updated FY2024 Financial Guidance",
+      "shortName": "Updated Guidance",
+      "page": 5,
+      "section": "Historical Guidance Comparison",
+      "exactQuote": "The cumulative full-year revenue guidance raise of $450 million from our initial outlook represents the largest upward revision cycle since the company's IPO.",
+      "label": "[Updated Guidance, p.5]"
+    },
+    {
+      "id": "cit-gui-5",
+      "documentId": "sim-doc-8k",
+      "documentName": "Form 8-K Current Report",
+      "shortName": "8-K",
+      "page": 7,
+      "section": "Guidance Assumptions",
+      "exactQuote": "Updated guidance assumes no material deterioration in macroeconomic conditions, a USD/EUR exchange rate of approximately 1.08, continued Enterprise Solutions pipeline strength, and no additional acquisitions.",
+      "label": "[8-K, p.7]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "Implied Q4 Revenue Calculation",
+      "steps": "- New FY2024 Revenue Guidance Midpoint: $4,400M\n- Q1 Actual Revenue: $1,050M\n- Q2 Actual Revenue: $1,100M\n- Q3 Actual Revenue: $1,150M\n- YTD Revenue (Q1-Q3): $3,300M\n- Implied Q4 Revenue = $4,400M - $3,300M = $1,100M (midpoint)\n- Guidance Range: $4,350M - $4,450M → Implied Q4: $1,050M to $1,150M\n- Note: Management guided Q4 to $1,180-1,220M, above the simple residual, suggesting conservatism in early-quarter guidance",
+      "result": "**Implied Q4 revenue midpoint of ~$1,200M, representing ~15% YoY growth**"
+    },
+    {
+      "title": "Cumulative Guidance Raise from Initial Outlook",
+      "steps": "- Initial Revenue Midpoint: $3,950M\n- Current Revenue Midpoint: $4,400M\n- Raise: $4,400M - $3,950M = $450M\n- Raise %: $450M / $3,950M = 11.4%\n- Initial EPS Midpoint: $2.55\n- Current EPS Midpoint: $3.15\n- Raise: $3.15 - $2.55 = $0.60 (+23.5%)",
+      "result": "**$450M cumulative revenue raise (+11.4%) and $0.60 cumulative EPS raise (+23.5%) from initial guidance**"
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "cit-gui-1",
+      "text": "We are raising our full-year FY2024 revenue guidance to $4.35-4.45 billion from $4.10-4.20 billion, and adjusted EPS guidance to $3.10-3.20 from $2.80-2.95, reflecting Q3 outperformance and improved visibility.",
+      "context": "From the updated guidance document summarizing the headline changes to full-year outlook."
+    },
+    {
+      "citationId": "cit-gui-3",
+      "text": "For the fourth quarter of fiscal year 2024, the company expects revenue in the range of $1.18 billion to $1.22 billion, representing year-over-year growth of 13% to 17%.",
+      "context": "From the 8-K filing providing explicit Q4 guidance alongside the full-year update."
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "Guidance figures are directly sourced from the official updated guidance document and 8-K filing, with clear comparisons to prior guidance ranges.",
+  "assumptions": [
+    "Prior guidance referenced is from the Q2 FY2024 earnings update; initial guidance is from the Q4 FY2023 earnings call",
+    "EPS guidance uses adjusted (non-GAAP) figures consistent with management's reporting framework",
+    "Implied Q4 calculations assume no material intra-quarter guidance revisions or one-time events"
+  ],
+  "relatedQuestions": [
+    "Did revenue and EPS beat, meet, or miss consensus?",
+    "What drove the variance—organic growth, acquisitions, or FX effects?",
+    "Is the implied Q4 guidance achievable given current pipeline?",
+    "How does the guidance raise compare to peer company trends?"
+  ]
+}

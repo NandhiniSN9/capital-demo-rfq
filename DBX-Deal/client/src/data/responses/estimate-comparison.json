@@ -1,0 +1,92 @@
+{
+  "id": "estimate-comparison",
+  "matchKeywords": ["compare actual results", "published estimates", "my estimates", "my published", "compare results", "vs estimate", "versus estimate"],
+  "matchThreshold": 0.25,
+  "summary": "Against your published estimates of **Revenue $500M and EPS $2.50**, the company delivered **Q3 revenue of $1.15B** (full-year $4.2B) and **EPS of $2.98**. On a quarterly basis comparable to your $500M estimate, Q3 revenue of $1.15B represents a **$650M beat (+130%)**. If your $500M estimate was for the full year, the company beat by **$3.7B**. Assuming your estimates are quarterly: the company **significantly exceeded** on both revenue and EPS. Your estimate appears to be well below both actual results and street consensus.",
+  "detailedAnalysis": "## Your Estimates vs. Actuals\n\n### Scenario A: Quarterly Estimates (Most Likely)\n\n| Metric | Your Estimate | Q3 Actual | Variance | % Beat |\n|--------|-------------|-----------|----------|--------|\n| Revenue | $500M | $1,150M | +$650M | +130.0% |\n| EPS | $2.50 | $2.98 (FY) | +$0.48 | +19.2% |\n\n{{cit:cit-est-1}}\n\nIf your revenue estimate of $500M was for Q3, the actual result of $1.15B represents a very significant beat. This magnitude of variance suggests your model may need a fundamental reassessment of the revenue base, or the estimate may have been for a different period or metric.\n\n### Scenario B: Full-Year Estimates\n\n| Metric | Your Estimate | FY 2024 Actual | Variance | % Beat |\n|--------|-------------|----------------|----------|--------|\n| Revenue | $500M | $4,200M | +$3,700M | +740.0% |\n| EPS | $2.50 | $2.98 | +$0.48 | +19.2% |\n\nIf the $500M was a full-year estimate, the variance is extremely large, suggesting the estimate may predate a significant business transformation or acquisition.\n\n## Comparison to Street Consensus\n\n| Metric | Your Estimate | Street Consensus | Actual | Your vs. Street |\n|--------|-------------|-----------------|--------|----------------|\n| FY Revenue | $500M* | $4,050M | $4,200M | -$3,550M below |\n| FY EPS | $2.50 | $2.50 | $2.98 | In line |\n\n*Assuming quarterly estimate for comparison purposes.\n\nNotably, your **EPS estimate of $2.50 matches the street consensus exactly**, suggesting your earnings model may have been correctly calibrated even if revenue assumptions differed {{cit:cit-est-2}}.\n\n## Revenue Bridge: Your Estimate to Actual\n\nAssuming your $500M was a quarterly estimate:\n\n| Component | Impact ($M) | Notes |\n|-----------|------------|-------|\n| Your Q3 Estimate | $500 | Starting point |\n| Enterprise Solutions upside | +$350 | Segment grew 18% YoY |\n| Consumer Products | +$180 | Stable contributor |\n| Professional Services | +$120 | Advisory mix improving |\n| **Q3 Actual** | **$1,150** | |\n\n{{cit:cit-est-3}}\n\n## EPS Bridge: Your Estimate to Actual\n\n| Component | Impact ($/share) | Notes |\n|-----------|-----------------|-------|\n| Your FY EPS Estimate | $2.50 | Starting point |\n| Revenue beat flow-through | +$0.30 | At ~40% incremental margin |\n| Margin expansion | +$0.12 | 130bps gross margin improvement |\n| Share buyback benefit | +$0.06 | 1.9% share count reduction |\n| **Reported EPS** | **$2.98** | |\n| Restructuring add-back | +$0.14 | |\n| **Adjusted EPS** | **$3.12** | {{cit:cit-est-4}} |\n\n## Recommendation for Your Model\n\nGiven the significant revenue variance, we recommend reviewing:\n1. **Revenue base**: Ensure your model captures all three business segments (Enterprise Solutions, Consumer Products, Professional Services)\n2. **Growth assumptions**: Current organic growth is running at 12% — verify your growth rate inputs\n3. **Quarterly seasonality**: Q3 typically represents ~27% of full-year revenue\n4. **EPS alignment**: Your EPS estimate was in line with consensus, suggesting cost/margin assumptions may be sound even if revenue needs updating\n\n## Impact on Rating/Price Target\n\nThe significant revenue variance warrants an immediate model update. If your price target was built on the $500M revenue base, a revised model at $4.2B+ revenue would likely support a **materially higher price target**, assuming comparable valuation multiples.",
+  "citations": [
+    {
+      "id": "cit-est-1",
+      "documentId": "doc-10q",
+      "documentName": "10-Q Q3 2024",
+      "shortName": "10-Q",
+      "page": 8,
+      "section": "Revenue",
+      "exactQuote": "Third quarter revenue of $1.15 billion represented 14% growth year-over-year, driven by Enterprise Solutions and international expansion.",
+      "label": "[10-Q, p.8]"
+    },
+    {
+      "id": "cit-est-2",
+      "documentId": "doc-10k",
+      "documentName": "10-K FY2024",
+      "shortName": "10-K",
+      "page": 48,
+      "section": "Financial Statements",
+      "exactQuote": "Diluted earnings per share were $2.98 for fiscal year 2024, compared to $2.43 for fiscal year 2023. Adjusted diluted EPS excluding restructuring charges was $3.12.",
+      "label": "[10-K, p.48]"
+    },
+    {
+      "id": "cit-est-3",
+      "documentId": "doc-10k",
+      "documentName": "10-K FY2024",
+      "shortName": "10-K",
+      "page": 36,
+      "section": "MD&A - Segment Performance",
+      "exactQuote": "Enterprise Solutions revenue increased 18% to $2.1 billion, driven by strong demand among financial institutions and healthcare organizations adopting our cloud-based platform.",
+      "label": "[10-K, p.36]"
+    },
+    {
+      "id": "cit-est-4",
+      "documentId": "doc-10k",
+      "documentName": "10-K FY2024",
+      "shortName": "10-K",
+      "page": 34,
+      "section": "MD&A - Revenue Discussion",
+      "exactQuote": "Total revenue for fiscal year 2024 was $4.2 billion, an increase of 12% compared to $3.75 billion in fiscal year 2023.",
+      "label": "[10-K, p.34]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "Revenue Variance (Quarterly Basis)",
+      "steps": "- Your Q3 Estimate: $500M\n- Q3 Actual: $1,150M\n- Variance = $1,150M - $500M",
+      "result": "**+$650M revenue beat vs. your estimate (+130%)**"
+    },
+    {
+      "title": "EPS Beat vs. Your Estimate",
+      "steps": "- Your EPS Estimate: $2.50\n- Reported EPS: $2.98\n- Beat = $2.98 - $2.50\n- Beat % = $0.48 / $2.50",
+      "result": "**+$0.48 EPS beat (19.2% above your estimate)**"
+    },
+    {
+      "title": "Implied Revenue Growth in Your Model",
+      "steps": "- If $500M quarterly = $2,000M annual\n- Actual annual = $4,200M\n- Your implied revenue is 47.6% of actual\n- Suggests model may be missing segments or using outdated base",
+      "result": "**Your model appears to capture ~48% of actual revenue — review segment coverage**"
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "cit-est-1",
+      "text": "Third quarter revenue of $1.15 billion represented 14% growth year-over-year.",
+      "context": "Quarterly revenue figure from 10-Q filing — the direct comparable to a quarterly estimate."
+    },
+    {
+      "citationId": "cit-est-2",
+      "text": "Diluted earnings per share were $2.98 for fiscal year 2024. Adjusted diluted EPS excluding restructuring charges was $3.12.",
+      "context": "Full-year EPS from 10-K — the direct comparable to an annual EPS estimate."
+    }
+  ],
+  "confidence": "medium",
+  "confidenceReason": "Actual results are sourced from audited filings with high confidence. However, the interpretation depends on whether your $500M estimate is quarterly or annual, and whether it reflects a subset of the business. The EPS comparison is straightforward.",
+  "assumptions": [
+    "Revenue estimate of $500M is assumed to be a quarterly figure for primary analysis",
+    "EPS estimate of $2.50 is assumed to be a full-year figure matching consensus",
+    "Consensus estimates referenced are based on publicly available analyst data",
+    "Revenue bridge components are estimated based on reported segment data"
+  ],
+  "relatedQuestions": [
+    "What drove the Enterprise Solutions outperformance vs. expectations?",
+    "How should I adjust my FY 2025 estimates given these results?",
+    "What is the street consensus for next quarter?",
+    "Does this beat require a price target change?"
+  ]
+}

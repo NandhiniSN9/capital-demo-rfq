@@ -1,0 +1,97 @@
+{
+  "id": "dcm-bs-capital-structure",
+  "matchKeywords": ["capital structure", "secured unsecured", "subordinated", "priority of claims", "lien position", "seniority"],
+  "matchThreshold": 0.3,
+  "summary": "Salesforce's capital structure is **entirely unsecured**, with all $2.3B of outstanding debt consisting of **senior unsecured notes** ranking pari passu. There is **no secured debt, no subordinated debt, and no structural subordination** — the company has no subsidiary-level borrowings. The $3.0B undrawn revolving credit facility is also unsecured. A new debt issuance would slot in as **senior unsecured**, ranking equally with existing notes. This clean, single-tier structure is favorable for new bondholders as there are no prior-ranking claims or lien encumbrances on the $99.8B asset base.",
+  "detailedAnalysis": "## Capital Structure Waterfall\n\nSalesforce maintains one of the cleanest capital structures among large-cap technology issuers — all obligations sit at the same priority level with no structural complexity:\n\n| Priority | Instrument | Amount | Rate | Maturity | Security |\n|----------|-----------|--------|------|----------|----------|\n| 1 (Pari Passu) | Senior Unsecured Notes | $1,000M | 3.700% | Apr 2028 | None |\n| 1 (Pari Passu) | Senior Unsecured Notes | $800M | 3.050% | Jul 2031 | None |\n| 1 (Pari Passu) | Senior Unsecured Notes | $500M | 3.500% | Jan 2034 | None |\n| 1 (Pari Passu) | Revolving Credit Facility | $0M drawn ($3.0B capacity) | SOFR + 100bps | 2028 | None |\n| **Total Debt** | | **$2,300M** | | | |\n| Equity | Common Stock & APIC | $59,612M | | | |\n| **Total Capitalization** | | **$61,912M** | | | |\n\n{{cit:cit-dcm-bscs-1}}\n\n## Priority of Claims Analysis\n\n### No Secured Debt\n\nSalesforce has **zero secured obligations**. The entire $99.8B asset base (including $48.6B of goodwill and intangibles) is **unencumbered**. This means:\n- No first-lien or second-lien tranches exist ahead of unsecured creditors\n- No collateral packages have been pledged\n- Full asset recovery is available to all creditors on a pari passu basis in a hypothetical distress scenario\n\n### No Structural Subordination\n\nAll debt is issued at the **parent company level** (Salesforce, Inc.). There are no material subsidiary-level borrowings that would create structural subordination. Key subsidiary observations:\n\n| Entity | Role | External Debt | Guarantees |\n|--------|------|--------------|------------|\n| Salesforce, Inc. (Parent) | Issuer | $2.3B Sr. Unsecured | — |\n| Salesforce.com, Inc. | Operating Sub | None | None |\n| Tableau Software, LLC | Operating Sub | None | None |\n| Slack Technologies, LLC | Operating Sub | None | None |\n| MuleSoft, LLC | Operating Sub | None | None |\n\n{{cit:cit-dcm-bscs-2}}\n\n## Where New Debt Would Slot In\n\nA new issuance would be positioned as **Senior Unsecured Notes**, ranking:\n\n```\n┌─────────────────────────────────────────────────┐\n│           SECURED DEBT: $0 (None)               │\n├─────────────────────────────────────────────────┤\n│        SENIOR UNSECURED (All Pari Passu)        │\n│  ┌─────────────────────────────────────────┐    │\n│  │ 3.700% Notes due 2028      $1,000M     │    │\n│  │ 3.050% Notes due 2031        $800M     │    │\n│  │ 3.500% Notes due 2034        $500M     │    │\n│  │ ★ NEW ISSUANCE             $XXX M  ★   │    │\n│  │ Revolver (undrawn)         $3,000M     │    │\n│  └─────────────────────────────────────────┘    │\n├─────────────────────────────────────────────────┤\n│        SUBORDINATED DEBT: $0 (None)             │\n├─────────────────────────────────────────────────┤\n│        EQUITY: $59,612M                         │\n└─────────────────────────────────────────────────┘\n```\n\n{{cit:cit-dcm-bscs-3}}\n\n## Negative Pledge and Covenant Framework\n\nThe existing senior unsecured notes contain standard **negative pledge covenants** that protect bondholders:\n\n| Covenant | Description | Impact on New Issuance |\n|----------|-------------|----------------------|\n| Negative Pledge | Limits ability to create liens on assets | New debt must also be unsecured (or existing notes must be equally secured) |\n| Limitation on Sale-Leaseback | Restricts sale-leaseback transactions | Prevents structural subordination via off-balance-sheet arrangements |\n| Merger/Consolidation | Successor must assume obligations | Protects bondholders in M&A scenarios |\n| **No Financial Maintenance Covenants** | No leverage or coverage tests | Provides issuer flexibility for new issuance |\n\n{{cit:cit-dcm-bscs-4}}\n\n## Recovery Analysis (Hypothetical)\n\nIn a theoretical distress scenario, the clean capital structure provides strong recovery prospects for unsecured creditors:\n\n| Component | Value ($B) |\n|-----------|----------|\n| Total Assets | $99.8B |\n| Less: Goodwill & Intangibles (50% haircut) | ($24.3B) |\n| Less: Operating Liabilities | ($19.4B) |\n| **Estimated Recovery Base** | **$56.1B** |\n| Total Debt Claims | $2.3B |\n| **Recovery Rate** | **100%+** |\n\nEven under severe stress assumptions with a 50% haircut to intangible assets, total debt is covered **24x by the recovery base**. Adding $1B of new issuance would reduce coverage to ~17x — still implying **full recovery** for all creditors. {{cit:cit-dcm-bscs-5}}\n\n## DCM Structuring Considerations\n\nThe single-tier unsecured structure offers flexibility in how new debt is positioned:\n- **Senior Unsecured Notes** (most likely) — rank pari passu with existing notes, simplest execution\n- **No incentive for secured issuance** — unencumbered asset base does not require pledging; secured structure would trigger negative pledge provisions\n- **Subordinated issuance unnecessary** — leverage is too low to warrant structural enhancement for senior creditors\n- **Hybrid/convertible possible** — but equity credit from rating agencies would be limited given already-low leverage",
+  "citations": [
+    {
+      "id": "cit-dcm-bscs-1",
+      "documentId": "dcm-doc-debt-schedule",
+      "documentName": "Existing Debt Schedule",
+      "shortName": "Debt Schedule",
+      "page": 1,
+      "section": "Summary of Outstanding Obligations",
+      "exactQuote": "All outstanding senior unsecured notes rank pari passu with each other and with obligations under the $3.0 billion unsecured revolving credit facility. The Company has no secured indebtedness and no subordinated debt obligations.",
+      "label": "[Debt Schedule, p.1]"
+    },
+    {
+      "id": "cit-dcm-bscs-2",
+      "documentId": "dcm-doc-annual-balance-sheets",
+      "documentName": "Salesforce Inc. Audited Balance Sheets FY2022-FY2024",
+      "shortName": "Annual BS",
+      "page": 8,
+      "section": "Notes to Financial Statements — Debt",
+      "exactQuote": "All debt obligations are issued by Salesforce, Inc. (the parent company). No subsidiaries have issued debt or provided guarantees of parent company indebtedness. The Company's operating subsidiaries, including Slack Technologies, LLC and Tableau Software, LLC, have no external borrowing arrangements.",
+      "label": "[Annual BS, p.8]"
+    },
+    {
+      "id": "cit-dcm-bscs-3",
+      "documentId": "dcm-doc-debt-schedule",
+      "documentName": "Existing Debt Schedule",
+      "shortName": "Debt Schedule",
+      "page": 3,
+      "section": "Indenture Summary — Ranking",
+      "exactQuote": "The Notes are senior unsecured obligations of the Company and rank equally in right of payment with all of the Company's existing and future senior unsecured indebtedness, and senior in right of payment to any future subordinated indebtedness.",
+      "label": "[Debt Schedule, p.3]"
+    },
+    {
+      "id": "cit-dcm-bscs-4",
+      "documentId": "dcm-doc-debt-schedule",
+      "documentName": "Existing Debt Schedule",
+      "shortName": "Debt Schedule",
+      "page": 4,
+      "section": "Indenture Summary — Covenants",
+      "exactQuote": "The indenture governing the Notes contains covenants limiting the Company's ability to create liens, enter into sale-leaseback transactions, and merge or consolidate. The Notes do not contain financial maintenance covenants, minimum net worth requirements, or limitations on incurrence of additional indebtedness.",
+      "label": "[Debt Schedule, p.4]"
+    },
+    {
+      "id": "cit-dcm-bscs-5",
+      "documentId": "dcm-doc-quarterly-balance-sheets",
+      "documentName": "Quarterly Balance Sheets Q1-Q3 FY2025",
+      "shortName": "Quarterly BS",
+      "page": 1,
+      "section": "Condensed Consolidated Balance Sheet — Total Assets",
+      "exactQuote": "Total assets as of October 31, 2024 were $99,823 million, including goodwill of $48,620 million, finite-lived intangible assets of $3,418 million, and cash and cash equivalents of $12,636 million.",
+      "label": "[Quarterly BS, p.1]"
+    }
+  ],
+  "calculations": [
+    {
+      "title": "Unencumbered Asset Coverage Ratio",
+      "steps": "- Total assets: $99.8B\n- Less goodwill haircut (50%): $48.6B × 50% = ($24.3B)\n- Less operating liabilities: ($19.4B)\n- Recovery base: $56.1B\n- Total debt claims: $2.3B\n- Coverage = $56.1B / $2.3B",
+      "result": "**Asset coverage: 24.4x total debt — exceptional recovery profile**"
+    },
+    {
+      "title": "Pro Forma Recovery Coverage with $1B New Issue",
+      "steps": "- Recovery base: $56.1B (unchanged)\n- Pro forma total debt: $2.3B + $1.0B = $3.3B\n- Coverage = $56.1B / $3.3B",
+      "result": "**Pro forma coverage: 17.0x — still implies 100% recovery for all creditors**"
+    }
+  ],
+  "sourceExcerpts": [
+    {
+      "citationId": "cit-dcm-bscs-1",
+      "text": "The Company has no secured indebtedness and no subordinated debt obligations. All outstanding notes rank pari passu.",
+      "context": "Confirms the single-tier unsecured structure with no priority claims ahead of bondholders."
+    },
+    {
+      "citationId": "cit-dcm-bscs-4",
+      "text": "The Notes do not contain financial maintenance covenants, minimum net worth requirements, or limitations on incurrence of additional indebtedness.",
+      "context": "The absence of debt incurrence covenants means new issuance does not require bondholder consent."
+    }
+  ],
+  "confidence": "high",
+  "confidenceReason": "Capital structure analysis is based on audited financial statements and publicly available indenture terms. The single-tier unsecured structure is clearly disclosed and verified across multiple documents. Recovery analysis uses conservative assumptions with significant margin of safety.",
+  "assumptions": [
+    "No off-balance-sheet arrangements create structural subordination not reflected in reported financials",
+    "Operating leases and contingent liabilities are not treated as priority claims in recovery analysis",
+    "Goodwill haircut of 50% is a conservative distress assumption; actual recovery could be higher or lower",
+    "Negative pledge covenants are standard and do not contain unusual carve-outs",
+    "No change of control or acquisition activity alters the structure before new issuance"
+  ],
+  "relatedQuestions": [
+    "Should the new issuance include subsidiary guarantees to enhance credit quality?",
+    "How do the negative pledge covenants specifically define permitted liens?",
+    "Would a secured structure offer meaningful pricing benefit given current leverage levels?"
+  ]
+}
