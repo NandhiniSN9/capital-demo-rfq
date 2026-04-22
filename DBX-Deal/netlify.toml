@@ -1,9 +1,0 @@
-[build]
-  command = "npm run build --workspace=client"
-  publish = "client/dist"
-
-# SPA routing — redirect all paths to index.html
-[[redirects]]
-  from = "/*"
-  to = "/index.html"
-  status = 200
